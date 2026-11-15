@@ -1,0 +1,29 @@
+**Right folio (flyleaf/pastedown):**
+*Honzō Zufu* (Illustrated Compendium of Materia Medica)
+
+**Pasted label (library classification slip):**
+Category: Natural History (*Hakubutsu*)
+Division: Plants (*Shokubutsu*)
+Volume number: 91
+Case number: 11
+
+**Left folio (table of contents, with ruled lines):**
+*Honzō Zufu*, Volume 66 — Table of Contents
+　　　Fruit Section: Mountain Fruits (*Sankajui*)
+
+| Entry | Japanese name | Folio | Notes |
+|---|---|---|---|
+| 枇杷 (*Pipa*) | Biwa (loquat) | 1 | 1 variety |
+| 楊梅 (*Yōbai*) | Yamamomo (Japanese bayberry) | 3 | 1 variety; white variety: folio 4 |
+| 桜桃 (*Ōtō*) | Yusuraume (Nanking cherry) | 5 | — |
+| 山嬰桃 (*San'ōtō*) | Akakawazakura (red-barked cherry) | 7 | — |
+| — (one variety) | Yamazakura (mountain cherry) | 8 | — |
+| 銀杏 (*Ginkō*) | Ichō (ginkgo) | 9 | — |
+| 胡桃 (*Kotō*) | Kurumi (walnut) | 11 | — |
+| 山胡桃 (*Sankotō*) [from *Jijie* section] | Kurumi (walnut) | — | — |
+| — (one variety) | Hime-kurumi (small walnut) | 12 | — |
+| — (one variety) | Gonroku-kurumi | — | — |
+
+**Seals:**
+- Seal of the Tayasu Domain (*Tayasu-fu*) Library (*Geidai*)
+- "Collection of the Tokyo Library" (*Tōkyō Toshokan zō*), etc.

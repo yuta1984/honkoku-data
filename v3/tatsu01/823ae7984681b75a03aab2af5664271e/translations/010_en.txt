@@ -1,44 +1,42 @@
-## Diagram of Kamigoryō Shrine (*Kamigoryō no Yashiro*)
+## Kamigoryō Shrine (上御霊社)
 
-### Record of the Goryō Shrine (*Goryōsha Ki*)
+### Record of the Goryō Shrine (御霊社記)
 
-**【Waka Poem】**
+*A waka poem:*
 
-> To protect the reign of our sovereign,
-> how fitting that eight deities
-> have come to dwell
-> so close to the ninefold palace
-> of the imperial court.
+To protect
+　　the reign of our lord —
+　　　is it for this purpose
+That, so close
+　　to the ninefold palace,
+　　　eight shrines
+Have been enshrined here?
 
-*(Composed by: Kōsei / Takakiyo)*
+— Takakiyo (高清)
 
-*[Meaning: The eight enshrined deities reside near the imperial palace (the "ninefold" court) in order to guard and protect the Emperor's reign.]*
-
----
-
-### Labels in the diagram:
+【Buildings and Facilities Labeled in the Map】
 
 **Right page:**
-- Sannō-sha (Mountain King Shrine)
-- Awashima-sha (Awashima Shrine)
-- Ryōtai Jingū (Shrine of Both Grand Imperial Shrines)
-- Tenmangū (Shrine of Tenjin / Sugawara no Michizane)
-- Inari (Inari Shrine)
-- Honsha (Main Shrine)
-- Sessha gokasho (Five auxiliary shrines)
-- Ekifuku-sha (Plague-suppressing Shrine)
-- Emaden (Votive Tablet Hall)
-- Hōzō (Treasure House)
-- Haiden (Worship Hall)
+- Sannō Shrine (山王社)
+- Awashima Shrine (淡嶋社)
+- Ryō Daijingū — Shrines of both Ise Grand Shrines (両太神宮)
+- Tenmangū (天満宮)
+- Inari Shrine (稲荷)
+- Main Shrine (本社)
+- Five subsidiary shrines (摂社五ヶ所)
+- Ekifuku Shrine (疫伏社)
+- Ema Hall (絵馬殿)
+- Treasure House (宝蔵)
+- Worship Hall (拝殿)
 
 **Left page:**
-- Sanjūbanjin (Hall of the Thirty Guardian Deities)
-- Kagura-sho (Sacred Music and Dance Hall)
-- Shōdō (Bell Tower)
-- Rōmon (Two-storied Gate)
-- Kannondō (Kannon Hall)
-- Kitō-sho (Prayer/Ritual Hall)
-- Shashi (Shrine Administrator's Office)
-- Genkan (Entrance Hall)
-- Okumono-sho (Offerings Preparation Hall)
-- Nakagawa (Naka River)
+- Sanjūbanjin Hall (三十番神)
+- Kagura Hall (神楽所)
+- Bell Tower (鐘堂)
+- Two-storied Gate (楼門)
+- Kannon Hall (観音堂)
+- Prayer Hall (祈禱所)
+- Shrine Administrator's Office (社司)
+- Entrance (玄関)
+- Offering Preparation Hall (御供所)
+- Nakagawa (River) (中川)

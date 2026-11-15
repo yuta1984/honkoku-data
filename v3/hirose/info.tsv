@@ -16,7 +16,7 @@ id	label	manifestUrl	projectId	size	progress	attribution	thumbnail
 1F22261DB2091E98FDFCCBB31CDA2F68	大地震記事	https://www.dheq.org/repo/iiif/5705/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/37873fcd633c9364165c27fad91d8cdd3fb44ed1.jpg
 21664F452BAACF4D3C7311952B312E77	嘉永七年十一月大阪大地震大津波	https://www.dheq.org/repo/iiif/5504/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/f5e6fa7b0dd144f3178da1b1d51170761ac46c9d.jpg
 223C97CCDE8C2DAC749206A8C4BEB9E1	諸国珍事末代記録鑑	https://www.dheq.org/repo/iiif/5498/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/51069e8b7f2abba7a4f41d204036541ed27e3600.jpg
-23439CA477D894C1B26A697B3ED6A4F1	大阪大火之図	https://www.dheq.org/repo/iiif/5525/manifest	hirose	1	0	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/810f56fbd96ccb27e407ff3efe77450b4fa449ec.jpg
+23439CA477D894C1B26A697B3ED6A4F1	大阪大火之図	https://www.dheq.org/repo/iiif/5525/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/810f56fbd96ccb27e407ff3efe77450b4fa449ec.jpg
 2589A23F3C5A8D573F02B01457D523FB	大阪今昔四度の大火	https://www.dheq.org/repo/iiif/5528/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/cf6f109f2678cac76371ecfa807a7096144d98fe.jpg
 27C25EB3243AA4D032041811963EAD65	疫癘速かに治する妙薬法	https://www.dheq.org/repo/iiif/5795/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/427cd3763dc8ea15987c27895d22f5872c0b38b0.jpg
 2874DF588F76C0A12CBBD32B47CF3DC5	京洛中大焼節届の次第	https://www.dheq.org/repo/iiif/5488/manifest	hirose	2	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/28032aca6d2e42156a8741a863d2825ff721fc12.jpg
@@ -80,7 +80,7 @@ A7F720C2C8357F41174DF25D58B5A52B	嘉永七年大和外二か国大地震	https:/
 A9FF483F8C708C5753BB0FC360E6730F	鯰と職人たち／鯰大尽の遊び	https://www.dheq.org/repo/iiif/5726/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/3ed7bf9c2a50e16b29254993a75385c948793352.jpg
 AFEE59AEBBA18B2627DAFE5814213343	弘化四年信州地方大地震	https://www.dheq.org/repo/iiif/5746/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/e6fb0fee406b504175a34f820c822310366ffe1f.jpg
 B42CFA9129670CA90A425EEF2958731B	明暦大火の図	https://www.dheq.org/repo/iiif/5697/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/ed4aea1fd7ddf38abfdd05d51760007d0e5fe905.jpg
-B4ED7BF14DA32BE7CC469A851E0CBA9E	京都所々図絵	https://www.dheq.org/repo/iiif/5495/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/b418a20fa58eac2ae84949cfebdba586ecb5c548.jpg
+B4ED7BF14DA32BE7CC469A851E0CBA9E	京都所々図絵	https://www.dheq.org/repo/iiif/5495/manifest	hirose	1	0	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/b418a20fa58eac2ae84949cfebdba586ecb5c548.jpg
 B6BF98247211261DA6BF9ED0FC6FB508	流行暴瀉病療治方	https://www.dheq.org/repo/iiif/5797/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/cb3724c6ad7ebb283a9ba9ddcc1299ba27a7ccdb.jpg
 BA14510A843F10943A93BF855EE81E12	安芸国大水図	https://www.dheq.org/repo/iiif/5751/manifest	hirose	1	0	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/8c18f13084cb11cccd8e1c7d8cbdc2e6b10e041e.jpg
 BCD19153AD31BB05A65B032875247838	しんぱんない物づくし	https://www.dheq.org/repo/iiif/5801/manifest	hirose	1	1	あいおいニッセイ同和損保株式会社	https://www.dheq.org/repo/files/medium/dfc588303576b5601616fe02a235419ed390dd70.jpg

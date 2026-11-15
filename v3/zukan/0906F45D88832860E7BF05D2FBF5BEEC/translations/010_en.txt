@@ -1,18 +1,33 @@
-【Right folio】
+**Right Folio**
 
-　　　　　榕樹 (yōju / ako, Ficus microcarpa)　[From the Nanfang Caomu Zhuang]
+**榕樹 (*Yōngshù* / *Akō*, *Ficus superba*)** [Source: *Nanfang Caomu Zhuang* (南方草木状)]
 
-A plant of southern regions, it is sensitive to cold. In winter it should be stored in a heated greenhouse (muro). Its leaves are deep green and glossy, and they wither and fall in winter. In summer, new leaves sprout from the tips of the branches, which then elongate. During the summer months, it is uncommon, but the plant will occasionally and suddenly produce numerous fruits along its branches without first flowering. The fruit is initially blue-green with white spots; when it ripens in late autumn, it becomes reddish-purple with yellowish spots. The inside of the fruit is purple and hollow — without flesh — and is entirely like a fig (ichijiku). When a branch is broken, white sap exudes. The plant propagates readily through cuttings. Occasionally it produces roots from the base, but unless the soil is proper for it, it cannot generate many roots, producing only one or two at most. Also, "gatsumaru" (Japanese name; Chinese name unknown) is likewise a variety of this group, a product of the southern lands, and is quite sensitive to cold. Its nature closely resembles that of the榕樹 (ako), and—
+This tree is native to southern lands and is sensitive to cold. In winter, it should be stored in a warm greenhouse (*muro*). Its leaves are deep green and lustrous. In winter, the leaves wither and fall; in summer, new leaves sprout from the tips of the branches, and the branches elongate accordingly. During summer, it occasionally and suddenly (*futto*) produces many fruits directly from the branches without first flowering. The fruits are initially blue-green with white spots. As deep autumn arrives and they ripen, they turn reddish-purple with yellow spots. The inside of the fruit is purple and hollow (*donkara*), lacking flesh — entirely like a fig (*ichijiku*, *Ficus carica*). When a branch is broken, white sap flows out. It propagates well by cuttings. Occasionally, it also sends out roots from the base. However, unless one is in its native southern habitat, it is difficult to cultivate many; only one or two plants can be grown.
 
-【Left folio】
+Furthermore, "gatsu-maru" [Chinese name: unknown] is a variety of the same kind, native to southern regions, and extremely sensitive to cold. Its nature closely resembles that of *akō* (榕樹).
 
-—in summer it too suddenly produces fruits along its branches without flowering. The shape of the fruit resembles that of the榕樹 (ako). It propagates well by cuttings. It generates roots from the base and also from among the branches. Although it is said to root more easily than the榕樹 (ako), if the soil is not suited to it, it is difficult for the plant to grow. Below, one or two species that produce fruit without flowering are listed:
+---
 
-**天仙果 (tensenpka / inubiwa, Ficus erecta)**　[Listed under "Appendix to the Ichijiku entry" in the Bencao Gangmu]
-It grows no taller than one jō (approx. 3 meters). Its leaves are arranged alternately, without serrations. In summer it bears fruit among the leaves without flowering. The fruit resembles a fig but is smaller.
+**Left Folio**
 
-**木蓮 (mokulen / itabikadzura, Ficus pumila / creeping fig)**　[From the Bencao Gangmu]
-It climbs over trees and rocks (spreading along them). Its leaves are thick, hard, slender, and long, arranged alternately, and do not wither even through winter. In summer it bears fruit among the leaves without flowering.
+In summer, it suddenly (*futto*) produces fruit directly on the branches without flowering. The shape of its fruit resembles that of the *akō* (榕樹). It propagates well through cuttings. It sends out roots from the base and from between the branches. Although it roots more readily than the *akō*, it is still difficult to cultivate unless one is in its native habitat.
 
-**無花果 (mukwaika / ichijiku, Ficus carica / common fig)**　[From the Bencao Gangmu]
-The tree reaches more than one jō in height; its leaves are arranged alternately with branching lobes. When a branch is broken, white sap exudes.
+The following one or two species that bear fruit without flowering are listed below.
+
+---
+
+**天仙果 (*Tensenkwa* / *Inubiwa*, *Ficus erecta*)** [Appended to the entry on *Mukukwa* (無花果, fig)]
+
+The tree does not exceed one *jō* (approx. 3 meters) in height. The leaves are alternate (*gosei*), without serrations (*kizami*). In summer, fruits form among the leaves without flowering. They resemble figs (*ichijiku*) but are smaller.
+
+---
+
+**木蓮 (*Mokuren* / *Itabikadzura*, *Ficus pumila*)** [Source: *Bencao Gangmu* (本草綱目)]
+
+It climbs and spreads (*habikoru*) over rocks and trees. The leaves are thick and hard, slender and long, arranged alternately (*gosei*), and do not wither through winter. In summer, fruits form among the leaves without flowering.
+
+---
+
+**無花果 (*Mukukwa* / *Ichijiku*, *Ficus carica*, the common fig)** [Source: *Bencao Gangmu* (本草綱目)]
+
+The tree reaches over one *jō* in height; the leaves are alternate (*gosei*) and lobed (*mata*, forked). When a branch is broken, white sap flows out.

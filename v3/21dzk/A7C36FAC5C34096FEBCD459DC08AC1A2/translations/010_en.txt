@@ -1,98 +1,81 @@
-**Page 142 (Sequential number: 18)**
+## [Right Page, Upper Section]
 
-**Upper Section:**
+The chapter headings are now listed based on the following sources: the *Chūshinroku* (注進録, Submitted Catalogue) of Zōshun (藏俊) of Kōfukuji; the *Tōiki Dentōroku* (東域伝燈録, Record of the Lamp Transmission in the Eastern Regions) by Eichō (永超); the *Catalogue* (*Mokuroku*) of Enchō (圓超) of Tōdaiji; the *Chūshinroku* of Heiso (平祚); and the *Kaitō Genkōroku* (海東現行録, Record of Texts Presently in Circulation in the Eastern Sea [Korea]) by Ŭich'ŏn (義天).
 
-The chapter headings are listed here based on the following sources: Zōshun's *Chūshin-roku* (注進録) of Kōfukuji; Yōchō's *Tōiki dentō-roku* (東域傳燈錄); the *Mokuroku* (目録) of Enshō of Tōdaiji; Heiso's *Chūshin-roku*; and Ŭich'ŏn's *Haedong hyŏnhaeng-nok* (海東現行錄).
+### The Six Sūtras and Eleven Treatises Cited as Evidence in the *Vijñaptimātratāsiddhi-śāstra*
 
----
+The commentary (*shū* 疏) states: "Furthermore, in this treatise, six sūtras are here cited as evidence. These are, namely: the *Huayan* (華厳), *Shenmì* (深密), *Rúlái chūxiàn* (如来出現), *Gōngdé zhuāngyán* (功徳荘厳), *Abhidharma* (阿毘達磨), *Laṅkāvatāra* (楞伽), and *Hòuyán* (厚厳). And eleven treatises: the *Yogācāra* (瑜伽), *Xiǎnyáng* (顕揚), *Zhuāngyán* (荘厳), *Pramāṇasamuccaya* (集量), *Shèlùn* (摂論), *Daśabhūmika* (十地), *Fēnbié Yújiā* (分別瑜伽), *Guān suǒyuányuán* (観所縁縁), *Viṃśatikā* (二十唯識), *Madhyāntavibhāga* (弁中辺), and *Abhidharmasamuccaya* (集論), and so on."
 
-#### The Six Sūtras and Eleven Treatises Cited as Evidence in the *Vijñaptimātratāsiddhi-śāstra*
+**I. The *Dafangguang fo Huayan jing* (大方広仏華厳経, *Buddhāvataṃsaka-sūtra*)**
 
-The commentary states: "Furthermore, this treatise here cites six sūtras, namely: *Avataṃsaka*, *Saṃdhinirmocana*, *Tathāgatotpatti-saṃbhava-guṇālaṃkāra*, *Abhidharma*, *Laṅkāvatāra*, and *Ghanavyūha*; and eleven treatises: *Yogācārabhūmi*, *Prakaraṇāryavācā*, *Mahāyānasūtrālaṃkāra*, *Pramāṇasamuccaya*, *Mahāyānasaṃgraha*, *Daśabhūmika*, *Madhyāntavibhāga*[-bhāṣya], *Ālambana-parīkṣā*, *Viṃśikā*, *Madhyāntavibhāga*, and *Abhidharmasamuccaya* — as textual evidence."
+　1. In the fourteenth year of Yixi (義熙) of [the Eastern] Jin dynasty (418), the North Indian Tripiṭaka Master Buddhabhadra (仏度跋陀羅; translated as *Juéxián* 覚賢, "Awakened Worthy") translated a Sanskrit text of 30,060 verses at the Xie Sikong Temple (謝司空寺) in Yangzhou (which is the same as the Daochang Temple [道場寺]; the name derives from the patron who sponsored it), producing the Jin edition in 50 fascicles (or 60 fascicles). The śramaṇa Faye (法業) served as transcriber (*bishu* 筆受), and Huiyan (慧厳) and Huiguan (慧観) polished the text.
 
----
+　2. In the first year of Yonglong (永隆) of the Great Tang (680), the Central Indian Tripiṭaka Master Divākara (地婆訶羅; translated as *Rìzhào* 日照, "Sunlight") translated two passages missing (*tuōwén* 脱文) from within the *Entering the Dharmadhātu* chapter at the Taiyuan Temple (太原寺) in the Western Capital.
 
-**I. The Great Vaipulya Buddha Avataṃsaka Sūtra (大方廣佛華嚴經)**
+　3. In the first year of Zhengsheng (証聖, 695), the Khotanese Tripiṭaka Master Śikṣānanda (実叉難陀; translated as *Xǐxué* 喜学, "Joyful in Learning") re-translated the old text at the Foshouji Temple (仏授記寺) in the Eastern Capital, and also supplemented various lacunae, adding 9,000 verses. Together with the old [translation], the total came to 45,000 verses.
 
-1. In the fourteenth year of Yixi of the Jin dynasty (418 CE), the Tripiṭaka master Buddhabhadra from Northern India (translated as "Juéxián" / 覚賢, "Awakened Worthy") translated the Sanskrit text of 36,000 verses at the Xie Sikong Monastery in Yangzhou (i.e., Daochang Monastery, named after its patron donor), producing the Jin recension of 50 fascicles (or 60 fascicles). The śramaṇa Faye served as scribe, and Huiyan and Huiguan polished the literary style.
+## [Right Page, Lower Section]
 
-2. In the first year of Yonglong of the Great Tang (680 CE), the Tripiṭaka master Divākara from Central India (translated as "Rìzhào" / 日照, "Sunlight") translated two passages missing from the "Entering the Dharmadhātu" chapter (*Gaṇḍavyūha*) at Taiyuan Monastery in the western capital.
+　　This was compiled into the Tang edition of 80 fascicles. Co-translators included Tripiṭaka Master Yijing (義浄), the Vinaya Master Hongjing (弘景), Dharma Master Yuance (圓測), Dharma Master Shenying (神英), Dharma Master Fabao (法宝), and Dharma Master Xianshou (賢首), among others; Dharma Master Fuli (復礼) composed the prose.
 
-3. In the first year of Zhengsheng (695 CE), the Tripiṭaka master Śikṣānanda from Khotan (translated as "Xǐxué" / 喜學, "Rejoicing in Learning") re-translated the old text at Foushoji Monastery in the eastern capital, while also supplementing various lacunae, adding 9,000 verses. Combined with the old text, the total came to 45,000 verses.
+　4. Although several passages were added in the third [translation] mentioned above, a passage added by Tripiṭaka Master Rìzhào (日照)—depicting Mañjuśrī pressing the crown of Sudhana's head—was inadvertently omitted. Thereupon, Dharma Master Xianshou (賢首) collated the two new and old editions against the Sanskrit text, and placed the supplemental text of Rìzhào into the place where it had been omitted in the Śikṣānanda translation. The result was that the text flowed continuously and the meaning was coherent.
 
-**Lower Section:**
+　5. The Tripiṭaka Master Prajñā (般若金剛) of Kaśmīr (罽賓国) in the Tang dynasty (translated the *Samantabhadra's Vows* chapter [普賢行願品], forming 40 fascicles).
 
-This produced the Tang recension of 80 fascicles. Tripiṭaka master Yijing, Vinaya master Hongjing, Dharma master Wŏnch'ŭk, Dharma master Shenying, Dharma master Fabao, and Dharma master Xianshou (Fazang) all participated in the translation, while Dharma master Fuli edited the literary composition.
+**II. *Jiě shēnmì jīng* (解深密経, *Saṃdhinirmocana-sūtra*), 5 fascicles** (annotation: The *Jiéjié jīng* [解節経], 1 fascicle, translated by the Chen dynasty Tripiṭaka Master Paramārtha [眞諦], is an alternative translation of the first five chapters of the *Saṃdhinirmocana-sūtra*. Also, the *Xiāngsù jiětuō jīng* [相続解脱経], 1 fascicle, translated by Guṇabhadra [求那跋陀羅], is an alternative translation of the last two chapters.) Translated by Tang Tripiṭaka Master Xuanzang on the 18th day of the 5th month of the 11th year of Zhenguan (貞観, 637) at Hongfu Temple (弘福寺), completed on the 13th day of the 7th month. The śramaṇa Dasheng Guang (大乗光) served as transcriber.
 
-4. Although several passages were added to the third recension above (Śikṣānanda's), the text of Tripiṭaka master Divākara's supplemented passage — describing "Mañjuśrī pressing the crown of Sudhana's head" — had been omitted. Dharma master Xianshou (Fazang) therefore collated the new and old recensions against the Sanskrit original, inserted Divākara's supplementary passage into the lacuna in Śikṣānanda's translation, and thus achieved a text in which the wording and meaning flow continuously.
+**III. *Rúlái chūxiàn gōngdé zhuāngyán jīng* (如来出現功徳荘厳経)** — The scriptural text has not yet been translated.
 
-5. The Tripiṭaka master Prajñā from Kaśmīr in the Tang dynasty (translated the *Samantabhadracarya-praṇidhāna*, producing 40 fascicles).
+**IV. *Dàchéng Āpídámó jīng* (大乗阿毘達磨経, *Mahāyāna Abhidharma-sūtra*)** — The scriptural text has not yet been translated.
 
----
+**V. *Rù Léngqié jīng* (入楞伽経, *Laṅkāvatāra-sūtra*)** (This sūtra has in total four translations; three texts survive today.)
 
-**II. *Saṃdhinirmocana-sūtra*, 5 fascicles**
-*(The Jiějié jīng [解節経], 1 fascicle, translated by Tripiṭaka master Paramārtha of the Chen dynasty, is an alternate translation of the first five chapters of the Saṃdhinirmocana-sūtra. The Xiāngsù jiětuō jīng [相續解脱経], 1 fascicle, translated by Guṇabhadra, is an alternate translation of the last two chapters.)*
+　1. In the twentieth year of Yuanjia (元嘉) of the [Liu] Song dynasty (443), the Indian [monk] Guṇabhadra (求那跋陀羅) translated [it] at Daochang Temple (道場寺), producing 4 fascicles. Huiguan and others served as transcribers. It is entitled *Léngqié Āpóduōluó bǎojīng* (楞伽阿跋多羅宝経).
 
-The Tang Tripiṭaka master Xuanzang began translation at Hongfu Monastery on the eighteenth day of the fifth month of the eleventh year of Zhenguan (637 CE), completing it on the thirteenth day of the seventh month. The śramaṇa Dasheng Guang served as scribe.
+　2. In the second year of Yanchang (延昌) of the Northern Wei (513), the Indian [monk] Bodhiruci (菩提流支) translated [it], producing 10 fascicles. Senglang (僧朗) and Daozhan (道湛) served as transcribers. It is entitled *Rù Léngqié jīng* (入楞伽経).
 
-**III. *Tathāgatotpatti-saṃbhava-guṇālaṃkāra-sūtra***　　　Not yet translated.
+## [Left Page, Upper Section]
 
-**IV. *Mahāyānābhidharma-sūtra***　　　　　　　　　　　Not yet translated.
+　3. In the Tang dynasty, the Khotanese Śikṣānanda (実叉難陀), together with Fuli (復礼) and others, began translating on the 5th day of the 5th month of the first year of Jiushi (久視, 700) at the Sanyang Palace (三陽宮) in the Eastern Capital, completing [the work] on the 5th day of the 1st month of the fourth year of Chang'an (長安, 704). It was produced in 7 fascicles and is entitled *Dàchéng rù Léngqié jīng* (大乗入楞伽経).
 
-**V. *Laṅkāvatāra-sūtra***
-*(This sūtra has four translations in total, of which three recensions are currently extant.)*
+**VI. *Hòuyán jīng* (厚厳経, *Ghanavyūha-sūtra*)** — The scriptural text has not yet been translated.
 
-1. In the twentieth year of Yuanjia of the Liu-Song dynasty (443 CE), Guṇabhadra from India translated it at Daochang Monastery, producing 4 fascicles. Huiguan and others served as scribes. It is titled *Lengqie Abaduo Luo Bao Jing* (楞伽阿跋多羅寶経).
-
-2. In the second year of Yanchang of the Northern Wei (513 CE), Bodhiruci from India translated it, producing 10 fascicles. Senglang and Daozhan served as scribes. It is titled *Ru Lengqie Jing* (入楞伽経).
+　　　　End of the Six Sūtras
 
 ---
 
-**Page 143 (Sequential number: 19)**
+**I. *Yúqié shīdì lùn* (瑜伽師地論, *Yogācārabhūmi-śāstra*), 100 fascicles** (Preached by Maitreya Bodhisattva; composed by Asaṅga [無著] Bodhisattva)
 
-**Upper Section:**
+　Translated by Tripiṭaka Master Xuanzang (玄奘) by imperial decree, beginning on the 15th day of the 5th month of the 20th year of Zhenguan (646) at the Translation Institute (翻経院) of Hongfu Temple (弘福寺), and completed on the 15th day of the 5th month of the 21st year (647). The śramaṇas Linghui (霊会), Mingjun (明濬), and others served as transcribers.
 
-3. In the Tang dynasty, Śikṣānanda from Khotan, together with Fuli and others, began translation on the fifth day of the fifth month of the first year of Jiushi (700 CE) at Sanyang Palace in the eastern capital, completing it on the fifth day of the first month of the fourth year of Chang'an (704 CE). This produced 7 fascicles, titled *Dasheng Ru Lengqie Jing* (大乘入楞伽経).
+**II. *Xiǎnyáng shèngjiào lùn* (顕揚聖教論, *Prakaraṇāryavācā-śāstra*)** (Root verses: 1 fascicle; Commentary: 20 fascicles) — Composed by Asaṅga Bodhisattva
 
-**VI. *Ghanavyūha-sūtra* (厚嚴経)**　　　Not yet translated.
+　Translated by Tripiṭaka Master Xuanzang on the 1st day of the 10th month of the 19th year of Zhenguan (645) at the Translation Institute of Hongfu Temple, completed on the 15th day of the 1st month of the 20th year (646). The śramaṇa Zhizheng (智証) and others served as transcribers.
 
-*(End of the Six Sūtras)*
+**III. *Dàchéng zhuāngyán jīng lùn* (大乗荘厳経論, *Mahāyānasūtrālaṃkāra*)** (13 fascicles, or 15 fascicles. Root verses preached by Maitreya Bodhisattva and composed by Asaṅga; Commentary composed by Vasubandhu Bodhisattva)
 
----
+　Translated in the summer of the 4th year of Zhenguan (630) at Shengyuan Temple (勝元寺) by the śramaṇa Prabhākaramitra (波羅頗迦羅密多羅; translated into Tang Chinese as *Zuòmíng zhīshi* 作明知識, "Luminous Good Friend"), simultaneously with the *Prajñādīpa-śāstra* (般若燈論), and completed in the spring of the 7th year (633).
 
-**I. *Yogācārabhūmi-śāstra*, 100 fascicles**　　　*(Expounded by Maitreya Bodhisattva; composed by Asaṅga Bodhisattva)*
+**IV. *Jíliàng lùn* (集量論, *Pramāṇasamuccaya*)** (4 fascicles; listed as a lost text [*quēběn* 闕本] in the Kaiyuan Catalogue; two translations exist) — Composed by Dignāga (陳那) Bodhisattva
 
-Tripiṭaka master Xuanzang began translation under imperial decree at the Translation Academy of Hongfu Monastery on the fifteenth day of the fifth month of the twentieth year of Zhenguan (646 CE), completing it on the fifteenth day of the fifth month of the twenty-first year (647 CE). The śramaṇas Linghui, Mingjun, and others served as scribes.
+　1. In the second year of Daqing (大清) of the Liang dynasty (548), translated by Tripiṭaka Master Paramārtha (眞諦).
 
-**II. *Prakaraṇāryavācā-śāstra* (顯揚聖教論)**　*(Root verses: 1 fascicle; Commentary: 20 fascicles)*　Composed by Asaṅga Bodhisattva.
+## [Left Page, Lower Section]
 
-Tripiṭaka master Xuanzang translated it at the Translation Academy of Hongfu Monastery, beginning on the first day of the tenth month of the nineteenth year of Zhenguan (645 CE) and completing it on the fifteenth day of the first month of the twentieth year (646 CE). The śramaṇa Zhizheng and others served as scribes.
+　2. In the second year of Jingyun (景雲) of the Tang dynasty (711), translated by the śramaṇa Yijing (義浄).
 
-**III. *Mahāyānasūtrālaṃkāra-śāstra* (大乘莊嚴経論)**
-*(13 fascicles, or 15 fascicles. Root verses expounded by Maitreya Bodhisattva, composed by Asaṅga Bodhisattva; commentary composed by Vasubandhu Bodhisattva.)*
+**V. *Shè dàchéng lùn* (攝大乗論, *Mahāyānasaṃgraha*)** (Three translations exist) — Composed by Asaṅga Bodhisattva
 
-In the summer of the fourth year of Zhenguan (630 CE) at Shengyuan Monastery, the śramaṇa Prabhākaramitra (rendered in Tang Chinese as "Zuòmíng zhīshi" / 作明知識, "Lamp-maker of Knowledge") translated it simultaneously with the *Prajñādīpa-śāstra*, completing it in the spring of the seventh year (633 CE).
+　1. Translated by the Chen dynasty Indian Tripiṭaka Master Paramārtha (眞諦), producing 3 fascicles.
+　2. Translated by the Northern Wei Indian Tripiṭaka Master Buddhayaśas (仏陀扇多), producing 2 fascicles.
+　3. Translated by Tang Tripiṭaka Master Xuanzang on the 26th day of the intercalary 12th month of the 22nd year of Zhenguan (648) at the Western Hongfa Institute (西弘法院) of the Ziwei Hall (紫微殿) north of the [palace] gates, completed on the 17th day of the 6th month of the 23rd year (649) at Ci'en Temple (慈恩寺). Dasheng Wei (大乗巍) served as transcriber.
 
-**IV. *Pramāṇasamuccaya* (集量論)**　*(4 fascicles; the Kaiyuan Catalogue records it as [□] recension; two translations exist.)*　Composed by Dignāga Bodhisattva.
+**Commentary on the *Mahāyānasaṃgraha* (摂大乗論釈)** (Composed by Vasubandhu Bodhisattva / Composed by Asvabhāva Bodhisattva)
 
-1. In the second year of Daqing of the Liang dynasty (548 CE), Tripiṭaka master Paramārtha translated it.
+　1. Commentary by Vasubandhu Bodhisattva. Translated by the Chen dynasty Indian Tripiṭaka Master Paramārtha (眞諦), producing 10 or 15 fascicles. Since Dharma Master Paramārtha lived through both the Chen and Liang dynasties, various texts label [this translation] as the "Liang treatise" (*Liang lùn* 梁論).
 
-**Lower Section:**
+　2. Commentary by Vasubandhu Bodhisattva. Translated by the Sui dynasty Indian Tripiṭaka Master Dharmagupta (達磨笈多), producing 10 fascicles.
 
-2. In the second year of Jingyun of the Tang dynasty (711 CE), the śramaṇa Yijing translated it.
+　3. Commentary by Vasubandhu Bodhisattva. Translated by Tang Tripiṭaka Master Xuanzang beginning on the 8th day of the 2nd month of the 22nd year of Zhenguan (648) at the Hongfa Institute north of the [palace] gates, completed on the 17th day of the 6th month of the 23rd year (649) at Ci'en Temple. Dasheng Wei (大乗巍) served as transcriber, producing 10 fascicles.
 
-**V. *Mahāyānasaṃgraha* (攝大乘論)**　*(Three translations exist.)*　Composed by Asaṅga Bodhisattva.
-
-1. Tripiṭaka master Paramārtha from India translated it during the Chen dynasty, producing 3 fascicles.
-2. Tripiṭaka master Buddhafanta from India translated it during the Northern Wei, producing 2 fascicles.
-3. Tang Tripiṭaka master Xuanzang began translation on the twenty-sixth day of the intercalary twelfth month of the twenty-second year of Zhenguan (648 CE) at the Western Hongfa Academy of Ziwei Hall north of the palace, completing it on the seventeenth day of the sixth month of the twenty-third year (649 CE) at Ci'en Monastery. Dasheng Wei served as scribe.
-
-***Mahāyānasaṃgraha-bhāṣya* (攝大乘論釈)**　*(Composed by Vasubandhu Bodhisattva; composed by Asvabhāva Bodhisattva)*
-
-1. Commentary by Vasubandhu Bodhisattva. Translated by Tripiṭaka master Paramārtha from India during the Chen dynasty, producing 10 fascicles (or 15 fascicles). Since Dharma master Paramārtha was active during both the Chen and Liang dynasties, various texts label it the "Liang treatise."
-
-2. Commentary by Vasubandhu Bodhisattva. Translated by Tripiṭaka master Dharmagupta from India during the Sui dynasty, producing 10 fascicles.
-
-3. Commentary by Vasubandhu Bodhisattva. Tang Tripiṭaka master Xuanzang began translation on the eighth day of the second month of the twenty-second year of Zhenguan (648 CE) at the Hongfa Academy north of the palace, completing it on the seventeenth day of the sixth month of the twenty-third year (649 CE) at Ci'en Monastery. Dasheng Wei served as scribe, producing 10 fascicles.
-
-4. Commentary by Asvabhāva Bodhisattva. Tang Tripiṭaka master Xuanzang began translation on the first day of the third month of the twenty-first year of Zhenguan (647 CE) at the Translation Academy of Hongfu Monastery, completing it on the seventeenth day of the sixth month of the twenty-third year (649 CE) at the Translation Academy of Ci'en Monastery. The śramaṇas Dasheng Wei, Dasheng Lin, and others served as scribes, producing... *(continued on the next page)*
+　4. Commentary by Asvabhāva (無性) Bodhisattva. Translated by Tang Tripiṭaka Master Xuanzang beginning on the 1st day of the 3rd month of the 21st year of Zhenguan (647) at the Translation Institute of Hongfu Temple, completed on the 17th day of the 6th month of the 23rd year (649) at the Translation Institute of Ci'en Temple. The śramaṇas Dasheng Wei (大乗巍), Dasheng Lin (大乗林), and others served as transcribers, producing [continued on next page]

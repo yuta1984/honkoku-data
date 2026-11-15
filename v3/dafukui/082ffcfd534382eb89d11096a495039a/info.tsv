@@ -1,7 +1,7 @@
 filename	status	image
-001.txt	initiated	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146432/full/full/0/default.jpg
-002.txt	initiated	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146433/full/full/0/default.jpg
-003.txt	initiated	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146434/full/full/0/default.jpg
+001.txt	completed	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146432/full/full/0/default.jpg
+002.txt	completed	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146433/full/full/0/default.jpg
+003.txt	completed	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146434/full/full/0/default.jpg
 004.txt	initiated	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146435/full/full/0/default.jpg
 005.txt	initiated	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146436/full/full/0/default.jpg
 006.txt	initiated	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146437/full/full/0/default.jpg
@@ -18,8 +18,8 @@ filename	status	image
 017.txt	initiated	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146448/full/full/0/default.jpg
 018.txt	initiated	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146449/full/full/0/default.jpg
 019.txt	initiated	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146450/full/full/0/default.jpg
-020.txt	default	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146451/full/full/0/default.jpg
-021.txt	default	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146452/full/full/0/default.jpg
+020.txt	initiated	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146451/full/full/0/default.jpg
+021.txt	initiated	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146452/full/full/0/default.jpg
 022.txt	default	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146453/full/full/0/default.jpg
 023.txt	default	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146454/full/full/0/default.jpg
 024.txt	default	https://www.digital-archives.pref.fukui.lg.jp/iiif/2/1146455/full/full/0/default.jpg

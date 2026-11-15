@@ -1,47 +1,66 @@
-【Page 70】
-【Upper section】
-Paper collation by Jōbō, Provisional Great Prelate (Original Vow of Kinzōin) investigated
+## Page Seventy
 
-From the twenty-fifth day of the eighth month of the first year of Eiroku (1558, Year of the Earth Horse) to the first day of the ninth month, work completed
-　　　　　　　　　　　　　　　　Scribe: Shunsin Kiyotane
+### [Upper Section]
 
-【Lower section】
-Table of Contents for Saishō Mondōshō, Fascicle Nine
+The paper materials (*ryōshi*, 料紙) were procured and managed by the Senior Administrator (*gonno-daisōzu*, 権大僧都) Jōbō (of the Kinzōin hongan office).
 
-Fascicle Nine
-Question: Can the agent of prophecy extend to those of fixed nature in the two vehicles?
-Question: Does the third incalculable eon actually have the meaning of transcending eons?
-Question: When manifesting the eight aspects in the causal stage, does one give prophecies of country, eon, and name for those being taught?
-Question: Is the quantity of the Bhadrakalpa twenty intermediate eons?
-Question: In the Compendium of Mahāyāna text "to attract one class and maintain the remainder," does the remainder class include sudden-awakening bodhisattvas?
-Question: Is the name "provisional cognition" limited only to inferential cognition?
-Question: Do the verses "All uphold offerings to Buddha Jeweled Topknot, etc." explain Dharma jewel offerings?
-Question: Do bodhisattvas with transformed bodies in lower realms see divided bodies in upper realms?
-Question: Was the former King Sujāta a wheel-turning king?
-Question: Do bodhisattvas from the first ground onward have types who fear afflictions?
-Question: Does the text "If there are faithful good men and good women who, regarding past, future, and present buddhas" explain deliberative thought?
-Question: What practice among the ten dharma practices does the sūtra text "extensively expound and circulate for sentient beings, and those who hear the Dharma" explain?
+From the twenty-fifth day of the eighth month of Eiroku 1 (1558, the year of the Mushi, i.e., Wù-wǔ), to the first day of the ninth month — the work was completed and finished.
+　　　　　　　　　　　　　　　　Scribe (Harushige): Kiyotane
 
-【Page 71】
-【Upper section】
-Question: In the sūtra text "seeing my honored muni," which of the three bodies is this?
-Question: How does the commentary master explain the sūtra text "Vaiśravaṇa of great shoulders"?
-Question: Is Buddha Victorious Contemplation the same as Buddha Puṣya?
-Question: When King Sujāta appears in the world as a wheel-turning king, does he actually undergo rebirth?
-Question: Is Śākyamuni Bodhisattva one in whom compassion predominates?
-Question: Is Śākyamuni's transcending eons limited to forty eons?
-Question: Does the substance of what is prophesied extend to the three bodies?
-Question: Are maṇi jewels and wish-fulfilling jewels the same substance?
-Question: Regarding Wonderful Banner's stage.
-Question: Are the offerings "All uphold offerings to Buddha Jeweled Topknot, etc." the sixth type of joint offerings?
+---
 
-【Lower section】
-Saishō Mondōshō, Volume Nine
+### [Lower Section]
 
-Volume Nine
-Question: Regarding the sūtra text's clarification of prophecy characteristics, can the agent of prophecy extend to those of fixed nature in the two vehicles?
-Answer: There are two explanations. Regarding the commentary's latter explanation, it is unclear. Those of fixed nature in the two vehicles do not themselves become buddhas. How would they know of others becoming buddhas? Based on this, in the Lotus Sūtra Profound Meanings, when listing agents of one-vehicle prophecy, only two categories of buddhas and bodhisattvas are mentioned, stating "In all sūtras, agents of prophecy do not exceed these two." We know it does not extend to those of fixed nature in the two vehicles. How is this?
+**Table of Contents: *Saishō Mondō Shō*, Fascicle Nine**
 
-In my view: Though the explanation has two interpretations, that the agent of prophecy does not extend to those of fixed nature in the two vehicles should be taken as the correct explanation. However, if one were to establish the meaning of the inclusive explanation through one aspect, the commentary immediately explains this: those of fixed nature in the two vehicles who are not of the foolish dharma type and who believe in the existence of Mahāyāna can also be recorded through general characteristics, but this does not extend to detailed recording of countries, eons, names, etc. The evidence is in the Bodhisattva Precepts Sūtra: "Once there was an arhat who, leading a novice to generate the great mind and produce reverence, gave prophecy that he would become a buddha." However, regarding explanations in texts like the Profound Meanings, this is discussed in terms of the majority. Next, regarding the explanation that it does not extend to those of fixed nature in the two vehicles, perhaps the Bodhisattva Precepts Sūtra explains this concerning expedient two-vehicle practitioners.
+**Fascicle Nine**
 
-The commentary states:
+- Question: Can the subject of the one who confers a prediction (*nō-juki-tai*, 能授記体) also extend to the two vehicles of determinate nature (*jōshō-nijō*, 定性二乗)?
+- Question: Is there truly a "transcending of kalpas" (*chōkō*, 超劫) in the third asaṃkhyeya-kalpa (*dai-san-sōgi*, 第三阿僧祇)?
+- Question: When, in the stage of cause (*inni*, 因位), the eight aspects (of a Buddha's life, *hassō*, 八相) are manifested, is a prediction (*juki*, 授記) of country, kalpa, and name (*koku-kō-myōgō*, 国劫名号) conferred upon those to be transformed (*shoke*, 所化)?
+- Question: Does the measure of the Bhadrakalpa (*Kengō*, 賢劫) amount to twenty abiding-kalpas (*jūkō*, 住劫)?
+- Question: Regarding the *Mahāyānasaṃgraha*'s statement "for drawing in one type and sustaining the remainder (text)": does the category of "the remainder" (*shojo-rui*, 所余類) include bodhisattvas of sudden awakening (*tongo-bosatsu*, 頓悟菩薩)?
+- Question: Is the name "conventional wisdom" (*kachi*, 假智) limited exclusively to inferential wisdom (*hiryo-chi*, 比量智)?
+- Question: Does the verse stating "Kanjiji (*Xiánchí*, 咸持) made offerings to Ratnacūḍa Buddha (*hōkei-butsu*, 宝髻仏), etc." teach offerings to the Dharma-jewel (*hōbō-kuyō*, 法寶供養)?
+- Question: Can a bodhisattva of a lower realm (*gech*i, 下地) in a transformational body (*hen'eki-shin*, 変易身) see (a bodhisattva in) a segmented body (*bundan-shin*, 分段身) of a higher realm (*jōchi*, 上地)?
+- Question: Was the former King Supriya (*Zenshō-ō*, 善生王) a wheel-turning king (*tenrin-ō*, 転輪王)?
+- Question: Among bodhisattvas who have entered the (bodhisattva) stages (*nyūchi-ijō*, 入地以去), is there a type that fears the passions (*bonnō*, 煩悩)?
+- Question: The passage "If a faithful (*jōshin*, 淨信) man of good faith or woman of good faith wishes (to draw close to) all buddhas of the past, present, and future (text)" — does this explain the "deliberative thought" (*shinryo-shi*, 審慮思)?
+- Question: "The sūtra (teaches that) one broadly expounds and disseminates for the sake of sentient beings; those who hear the Dharma (text)" — which of the ten dharma practices (*jippōgyō*, 十法行) does (this refer to)?
+
+---
+
+## Page Seventy-One
+
+### [Upper Section]
+
+(Which) practice (does it describe)?
+
+- Question: The sūtra's statement "seeing my honoured Muni (*waga-muni-son*, 我が牟尼尊) (text)" — which of the three bodies (*sanshin*, 三身) does this refer to?
+- Question: The sūtra's (Sanskrit name) "Vaiśramaṇa Great-shouldered" (*Haishutsudo-daiken*, 吠率怒大肩) (text) — how does the commentary master interpret this?
+- Question: Is Suvarnadarśana (*Shōkan-butsu*, 勝観仏) identical with Puṣya Buddha (*Fusha-butsu*, 弗沙仏)?
+- Question: When it is said that King Supriya (*Zenshō-ō*, 善生王) appeared in the world as a wheel-turning king, did he truly take rebirth (*jussho*, 受生)?
+- Question: Was the bodhisattva Śākyamuni one whose compassion (*hi*, 悲) was predominant (i.e., a compassion-predominant bodhisattva, *hizō-bosatsu*, 悲増菩薩)?
+- Question: Is Śākyamuni's transcending of kalpas (*chōkō*, 超劫) limited to forty kalpas?
+- Question: Does the subject of the prediction conferred (*juki-tai*, 授記体) extend to all three bodies (*sanshin*, 三身)?
+- Question: Are *maṇi* (wish-fulfilling jewel) and *nyoi* (as-desired jewel) the same entity?
+- Question: Concerning the stage (*chii*, 地位) of Myōdō (*Sudhvaja*, 妙幢).
+- Question: Is the offering by Kanjiji (*Xiánchí*, 咸持) to Ratnacūḍa Buddha (*hōkei-butsu*, 宝髻仏) and so forth the sixth type, namely "offering together" (*ku-kuyō*, 倶供養)?
+
+---
+
+### [Lower Section]
+
+**Saishō Mondō Shō, Fascicle Nine**
+
+**Fascicle Nine**
+
+**Question:** Regarding the sūtra passage that clarifies the characteristics of prediction (*juki-sō*, 授記相) — can the subject of the one who confers a prediction (*nō-juki-tai*, 能授記体) extend also to the two vehicles of determinate nature (*jōshō-nijō*, 定性二乗)? (This question was posed by Shiki Nagatoshi.)
+
+**Answer:** There are two interpretations. Following the latter interpretation in the commentary, (the matter) is not clear. Since those of the two vehicles of determinate nature do not themselves attain buddhahood, how can they know that another (being) will attain buddhahood?
+
+Based on this, in the *Lotus Sūtra* (*Hokke-gensan*, 法華玄贊 — i.e., Kuiji's *Fahuajing xuanzan*), when listing the subject of one-vehicle prediction (*ichijō-juki-tai*, 一乗授記体), it lists only the two categories of buddhas and bodhisattvas, stating: "In the various sūtras, those who confer predictions do not exceed these two (etc.)." This shows that (the ability to confer predictions) does not extend to the two vehicles of determinate nature. What is to be said?
+
+**Personal view:** Even though there are two interpretations, one should take as the correct interpretation the view that the subject of the one who confers predictions does *not* extend to the two vehicles of determinate nature. However, in the case where one constructs a unified interpretation (*issō-tsū-shaku*, 一相通釈), the commentary itself interprets it as follows: "Those of the two vehicles of determinate nature who are not of the foolish-dharma type (*guhō*, 愚法) and who believe that the great vehicle exists — for such a type, a prediction is also given in general terms (*sōsō*, 総相), without going so far as to give a detailed prediction (*isashiku shirusu*, 委しく記す) of country, kalpa, name, and so forth. The evidence for this is found in the *Bodhisattva Precepts Sūtra* (*Bosatsukaikikyō*, 菩薩戒経): In former times there was an arhat (*rakan*, 羅漢) who, together with a novice monk (*shami*, 沙彌), (witnessed the novice) arouse the great aspiration (*daishin*, 大心) and generate reverence (for the Buddha); and so (the arhat) conferred upon (the novice) the prediction that he would attain buddhahood (etc.)." However, interpretations such as that in the *Xuanzan* discuss (this matter) with respect to the majority of cases (*taihen*, 多分). Next, regarding the intent of the interpretation that (the ability to confer predictions) does *not* extend to the two vehicles of determinate nature: the *Bodhisattva Precepts Sūtra* is perhaps speaking about provisionally-transformed two-vehicle beings (*gon'ke-nijō*, 権化二乗)?
+
+The commentary states: (continues on the following page)

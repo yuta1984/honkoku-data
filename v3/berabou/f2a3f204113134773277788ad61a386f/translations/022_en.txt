@@ -1,0 +1,13 @@
+"What establishment is this?" [Tea-house attendant] [Stepping back from behind the entourage, avoiding the signboards and lanterns] "Yes, this here is the Tsuchiya, one of the top one or two houses in this Shinmachi quarter. If you like, why not settle on this one? Before long, the better courtesans will be making their appearance."
+
+[Customer] "No, let us look around a bit more." [This fellow is terribly indecisive. Again, the sound of a koto being strummed—] *Charan, charan, charan...*
+
+[Just at this moment, a commotion breaks out at the front: "Look out—a fight!"—Kamiya Chūbei, deeply intimate with the courtesan Umegawa, has had a quarrel picked with him by local street toughs.]
+
+[Chūbei] [Grabbing the hand that had seized him by the collar] "What do you think you're doing?!" [He shakes free.]
+
+[Tough "Tei"] "Your face is just so damned big, this Tei-sama can't help being drawn to it!"
+
+[His companion "Tetsu"] "It's because whelps like you sneak into this quarter that even when we stand at the lattice, it's all this fuss about the slatted floor and the konnyaku—we'll twist that pale mug of yours till it looks like a Kurombō checking his moxa points, you damned monkey-foreigner!"
+
+[Tei] "If you rattle that jaw-box of yours carelessly..."

@@ -53,9 +53,9 @@ filename	status	image
 052.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F052.tif/info.json
 053.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F053.tif/info.json
 054.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F054.tif/info.json
-055.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F055.tif/info.json
-056.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F056.tif/info.json
-057.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F057.tif/info.json
+055.txt	completed	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F055.tif/info.json
+056.txt	completed	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F056.tif/info.json
+057.txt	completed	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F057.tif/info.json
 058.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F058.tif/info.json
 059.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F059.tif/info.json
 060.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F336_hi_07%2F060.tif/info.json

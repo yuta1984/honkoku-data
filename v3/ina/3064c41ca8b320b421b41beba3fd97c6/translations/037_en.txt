@@ -1,0 +1,11 @@
+Item: 486 mon　　　Kanaya / Kihei
+Item: 486 mon　　　Nakaya / Kametarō
+Item: 486 mon　　　Makakuya / Yoshibei
+Item: 486 mon　　　Masudaya / Kisuke
+Item: 486 mon　　　Yamaya / Moshichi
+Item: 486 mon　　　Takeya / Risuke
+Item: 486 mon　　　Daikokuya / Mohei
+Item: 486 mon　　　Akabane Jinzaemon
+Item: 486 mon　　　Kokuya / Monzaemon
+Item: 486 mon　　　Makiya / Magohachi
+Item: 486 mon　　　Onoya / Hatsuzaemon
