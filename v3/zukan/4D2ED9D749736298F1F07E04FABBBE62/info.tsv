@@ -9,8 +9,8 @@ filename	status	image
 008.txt	completed	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000008/full/full/0/default.jpg
 009.txt	completed	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000009/full/full/0/default.jpg
 010.txt	completed	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000010/full/full/0/default.jpg
-011.txt	initiated	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000011/full/full/0/default.jpg
-012.txt	initiated	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000012/full/full/0/default.jpg
+011.txt	completed	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000011/full/full/0/default.jpg
+012.txt	completed	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000012/full/full/0/default.jpg
 013.txt	completed	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000013/full/full/0/default.jpg
 014.txt	initiated	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000014/full/full/0/default.jpg
 015.txt	completed	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000015/full/full/0/default.jpg
@@ -26,7 +26,7 @@ filename	status	image
 025.txt	initiated	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000025/full/full/0/default.jpg
 026.txt	completed	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000026/full/full/0/default.jpg
 027.txt	initiated	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000027/full/full/0/default.jpg
-028.txt	initiated	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000028/full/full/0/default.jpg
+028.txt	completed	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000028/full/full/0/default.jpg
 029.txt	initiated	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000029/full/full/0/default.jpg
 030.txt	initiated	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000030/full/full/0/default.jpg
 031.txt	initiated	https://www.dl.ndl.go.jp/api/iiif/2550775/R0000031/full/full/0/default.jpg

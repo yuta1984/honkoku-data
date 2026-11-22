@@ -1,26 +1,32 @@
-7th Month, 8th Day
+8th day of the 7th month
 
-Regarding the year Bunka 5 (1808), the Year of the Dragon:
-On the 19th day of the 12th month, Amenomori Genshirō informed us that he had official business to communicate and requested our attendance. Upon proceeding to his residence, the following written document was handed over:
+Item: Bunka 5th Year, Year of the Dragon (1808)
 
-　　　　[Name] Squad/Unit
+On the 19th day of the 12th month, Amemori Genshirō communicated that there was an official matter to convey, and requested that [the author] come to him. Upon visiting Amemori's residence, the following written document was handed over:
 
-　　　　　　　Squad Leader (Kogashira)
-　　　　　　　Deceased　　　[Name]
+---
 
-　　　　　　　　　　　　[Name]
-　　　　　　　　　　　　[Name (surname only)]　　※Surname change
+　　　　Unit of Nanno Naniemon
 
-　　　　　　　　　　　　[Name]
-　　　　　　　　　　　　Died of illness — no successor
+　　　　　　　Sub-unit head (小頭)
+　　　　　　　Deceased:　　　　Nanno Naniemon
 
-　　　　　　　　　　　　[Name]
-　　　　　　　　　　　　[Name]　　Both surname and given name changed
+　　　　　　　　　　　　　　　Nanno Naniemon
+　　　　　　　　　　　　　　　Nanno　　　　　　　　*(surname change)*
+
+　　　　　　　　　　　　　　　Nanno Naniemon
+　　　　　　　　　　　　　　　Died of illness — no successor ■
+
+　　　　　　　　　　　　　　　Nanno Naniemon
+　　　　　　　　　　　　　　　Nanno Naniemon　　*(both surname and name changed)*
 
 　　　　　　　Promoted to
-　　　　　　　Squad Leader　　[Name]
+　　　　　　　sub-unit head:　　Nanno Naniemon
 
-　　　　　　　　　　　　[Name]
-　　　　　　　　　　　　[Given name only]　　※Given name change
+　　　　　　　　　　　　　　　Nanno Naniemon
+　　　　　　　　　　　　　　　　　　Naniemon　　*(given name change)*
 
-　　　　　　　　　　　　[Name]
+　　　　　　　　　　　　　　　Nanno Naniemon
+
+---
+[Note: This document constitutes a **template/specimen** (雛形) illustrating the standard format to be used when recording personnel changes within a unit (組), including deaths, surname changes, given name changes, and promotions to sub-unit head. "Nanno Naniemon" (何野何右衛門) is not a real person's name but a placeholder equivalent to "So-and-so" or "John Doe," used to demonstrate the format.]

@@ -1,30 +1,34 @@
 【Right Page】
 
-Carpenters' Total Labor:
-　　　161.8 person-days　　Master carpenter (tōryō): Kisuke
-　　　287.6 person-days　　Matasichi
-　　　163.7 person-days　　Kaidzuki: Kichibei
-　　　130.7 person-days　　Household worker (same group): Tokubei
-　　　159.2 person-days　　Wahei's younger brother: Fumikichi
-　　　　　0.88 person-days　Kaidzuki: Tsugisuke
-　　　　　　　　　　　　　　[Rate for the above:] 150 mon each
-　　　150 person-days　　　Tora-matsu
-　　　　　　　　　　　　　　[Rate:] 3 mon paid out
+Carpenters (Daiku) — Total Labor
 
-Grand total: 1,090.5 person-days
+　One entry: 161 persons, 8 parts — Master Carpenter (Tōryō): Kisuke
+　One entry: 287 persons, 6 parts — Matasichi
+　　　　　　　　　　　　　　　　 Kichibē
+　One entry: 163 persons, 7 parts — Household worker from Kainan (Minatozuki): [unnamed]
+　One entry: 130 persons, 7 parts — Same [Kainan]: Tokubē
+　One entry: 159 persons, 2 parts — Wahē's younger brother
+　One entry: 188 parts — Fumikichi
+　One entry: 151 persons, 9 parts — Kainan: Jisuke
+　　　　　　　　For this group: 150 mon per person
+　One entry: 150 persons — Toromatsu
+　　　　　　　　Compensation: 3 mon paid out
 
-Amount: □□810 kan, 3 bu 1 rin
-Fixed wage rate
+Grand Total: 1,090 persons and a half
+
+Total cost: 3 kan, 810 monme, 3 bu, 1 rin
+　　　　　(Fixed daily labor rate applied)
 
 【Left Page】
 
-Saw-men's (honhiki) Total Labor:
-　　　176 person-days　　　Hirooka: Kinzaemon
-　　　117.5 person-days　　Same (Hirooka): Tarōbei
-　　　　13 person-days　　　Off-cut sawyer (hashiki-hiki)
-　　　121.3 person-days　　Shinzaemon
+Sawyers (Honhiki) — Total Labor
 
-Grand total: 457.8 person-days
+　One entry: 176 persons — Hirooka Kinzaemon
+　One entry: 117 persons and a half — Same [Hirooka]: Tarōbē
+　One entry: 13 persons — End-wood sawyers (Hashakihiki)
+　One entry: 121 persons, 3 parts — Shinzaemon
 
-Amount: 686 monme 7 bu
-Fixed wage rate: 150 mon each
+Grand Total: 457 persons, 8 parts
+
+Total cost: 686 monme, 7 bu
+　　　　　(Fixed daily labor rate: 150 mon per person)

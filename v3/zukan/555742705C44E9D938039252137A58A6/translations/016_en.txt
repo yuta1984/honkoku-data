@@ -1,15 +1,17 @@
-○The Tsukihi-gai (月日介, "Moon-and-Sun Shell") is what is known as a "black star joint" (黒星合, kurohoshi-gō). It refers to those shells that join together with only the black star markings, without hinge teeth (牙歯). Care must be taken not to confuse these with shells such as the Mirukui, Omote-gai, and Umigiku (sea chrysanthemum shell), which have both hinge teeth and black star markings.
+○ The tsukihigai (月日介, the saucer scallop or a related species) corresponds to what is called the "kokusei-gō" (黒星合, black-spot joint). This term refers to shells that join together by means of black spots (ligament attachment points) alone, without hinge teeth (牙歯, gashi). One must not confuse these with shells such as the mirukui (ミルクイ, the giant gaper clam), the omotegai (面介), and the umigiku (海菊, literally "sea chrysanthemum," a type of pectinid/scallop), which possess both hinge teeth and black spots.
 
-【Right folio】
-【Upper diagram: Part names for the outer surface (operculum/lid side)】
-Sode (sleeve) · Mimi (ear) · Kashira (head) · Kuchibiru (lip)
+【Right Folio】
 
-【Lower diagram: Part names for the inner surface (body side)】
-Hana (nose) · Kurohoshi (black star) · Body side · Nikujū (inner mantle) · Hashira (adductor muscle column)
+【Upper figure — labels for the exterior/operculum side (厴の方):】
+Sode 袖 (Wing/Sleeve — lateral extension near the margin)　　Mimi 耳 (Ear — auricle near the umbo)　　Kashira 頭 (Head — the anterior region)　　Kuchibiru 唇 (Lip — the shell margin)
 
-【Left folio】
-【Upper diagram: Part names for the outer surface (operculum/lid side)】
-Sode (sleeve) · Hana (nose) · Se (back), also called Kō (shell/carapace) · Operculum side · Kuchibiru (lip)
+【Lower figure — labels for the interior/body side (身の方):】
+Hana 鼻 (Nose — the umbo/beak)　　Kokusei 黒星 (Black spot — the resilium/ligament attachment point)　　Mi no kata 身の方 (Body/inner valve side)　　Nikujū 肉住 (Inner flesh attachment area)　　Hashira 柱 (Pillar/Column — the adductor muscle)
 
-【Lower diagram: Part names for the inner surface (body side)】
-Mimi (ear) · Kurohoshi-gō (black star joint) · Body side · Nikujū (inner mantle) · Nikugai (outer mantle) · Hashiraato (adductor muscle scar)
+【Left Folio】
+
+【Upper figure — labels for the exterior/operculum side (厴の方):】
+Sode 袖 (Wing/Sleeve)　　Hana 鼻 (Nose — umbo/beak)　　Se, also called Kō 背・甲 (Back/Dorsal surface, also called "shell")　　Futa no kata 厴の方 (Operculum/upper valve side)　　Kuchibiru 唇 (Lip — shell margin)
+
+【Lower figure — labels for the interior/body side (身の方):】
+Mimi 耳 (Ear — auricle)　　Kokusei-gō 黒星合 (Black-spot joint — ligament-based hinge connection)　　Mi no kata 身の方 (Body/inner valve side)　　Nikujū 肉住 (Inner flesh attachment area)　　Niku-gai 肉外 (Outer flesh area)　　Hashira-ato 柱跡 (Adductor muscle scar)

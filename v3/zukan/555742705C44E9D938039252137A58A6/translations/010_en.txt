@@ -1,17 +1,41 @@
-37. Black salt shell　　38. White bird shell　　39. Seaweed salt shell　　40. Heron shell
-41. Fifth-rank heron　42. Bustard shell　　43. Deutzia flower　44. Short-necked clam
-45. White pheasant　　46. Quail spotted　　47. Red short-necked clam　48. Mountain rose
-49. Azuma roller　50. Fawn shell　51. Ripple shell　　52. Jewel roll
-53. Snow shell　　54. Corbicula clam　　55. White corbicula　　56. Yellow corbicula
-57. Sumida corbicula　58. River corbicula　　59. Island corbicula　　60. Bean corbicula
-61. Earthen corbicula　62. Offshore corbicula　　63. Rocky shore corbicula　　64. Blackened shell
-65. Wisteria wave　　66. Purple shell　　67. Oyster　　68. Iris shell
-69. Dish shell
+37. Kuro-shio-gai (Black Salt Shell)
+38. Shiratori-gai (White Bird Shell)
+39. Moshio-gai (Seaweed Salt Shell)
+40. Sagi-gai (Heron Shell)
+41. Goisagi (Black-Crowned Night Heron Shell)
+42. Toki-gai (Ibis Shell)
+43. Uno-hana (Deutzia Blossom Shell)
+44. Asari (Japanese Littleneck Clam)
+45. Hakkan (Silver Pheasant Shell)
+46. Uzura-madara (Speckled Quail Shell)
+47. Beni-asari (Crimson Asari Clam)
+48. Yamabuki (Yellow Rose Shell)
+49. Azuma-korogashi (Eastern Rolling Shell)
+50. Kanoko-gai (Fawn-Spotted Shell)
+51. Tadayoi-gai (Drifting Shell)
+52. Tamamaki (Jewel-Wrapped Shell)
+53. Yuki-gai (Snow Shell)
+54. Shijimi (Freshwater Clam)
+55. Shiro-shijimi (White Freshwater Clam)
+56. Ki-shijimi (Yellow Freshwater Clam)
+57. Seta-shijimi (Seta Freshwater Clam)
+58. Kawa-shijimi (River Freshwater Clam)
+59. Shima-shijimi (Island/Striped Freshwater Clam)
+60. Mame-shijimi (Bean-Sized Freshwater Clam)
+61. Tsuchioishijimi (Earth-Carrying Freshwater Clam)
+62. Oki-shijimi (Offshore Freshwater Clam)
+63. Iso-shijimi (Rocky-Shore Freshwater Clam)
+64. Mayuzumi-gai (Eyebrow Ink Shell)
+65. Fujinami (Wisteria Wave Shell)
+66. Murasaki-gai (Purple Shell)
+67. Owaka (Young Male Shell)
+68. Shōbu-gai (Iris Shell)
+69. Sara-gai (Plate/Dish Shell)
 
-General Principles
-[Library seal: Imperial Library Collection]
-○I have been collecting shells for a long time. The items I now possess number several hundred varieties. However, many are unnamed, and showing them to fellow enthusiasts to identify each one individually is inefficient. When I previously surveyed the shell sections in various books, I found that commonly known specimens had multiple names for a single variety, which was extremely confusing. Moreover, unnamed specimens were most numerous. Therefore, I have now provisionally named them according to their forms and await correction by future scholars.
+Preface (Hanrei)
 
-○The term "kai" (shell creatures) refers to these seven types: clams, snails, shells, crabs, shrimp, turtles, and soft-shelled turtles. Those creatures that have flesh inside and hard parts outside are all called "kai." Cowrie shells and false angel wing shells and their varieties are called "gai" (shells). "Clams" refers generally to those with two shells that fit together. Coiled ones are called "spiral shells."
+○ I have been collecting shells for a long time, and what I now have in my collection amounts to several hundred varieties. However, many of them lack names, and it is exceedingly laborious to show them to fellow enthusiasts and explain each one individually. Having consulted the sections on shells (介部) in various books, I found that even those known to the general public often have multiple names for a single specimen, which is most vexing. Moreover, there are even more items with no names at all. Therefore, I have provisionally assigned names to them based on their forms and appearances, and I await the corrections of those who come after me.
 
-○There are also circular forms like moon-and-sun shells and sea mirrors, or horizontally elongated ones like blind shells and reed blinds, or vertically elongated ones like straw raincoat shells and feather shells, or those bent at knee-like angles like razor clams and mussels
+○ Furthermore, what is called "kai" (介) refers to these seven kinds: hamaguri (clams), nishi (spiral shells), kai (shells), kani (crabs), ebi (shrimp), kame (turtles), and suppon (soft-shelled turtles). All creatures that keep their flesh on the inside and their bones (shells) on the outside are called "kai." Additionally, the group including takarabgai (cowrie shells) and ko-yasugai (money cowries) are called "kai" (貝). The term "hamaguri-bō" (蛤蚌) refers generally to those with two valves that join together, while those that are coiled are called "nishi" or "ra" (螺・蠃).
+
+○ Furthermore, among shells: those that are circular in form like the Tsukihi-gai or Kaikyō; those that are horizontally elongated like the Kan-gai or Sudare-gai; those that are vertically elongated like the Mino-gai or Hane-gai; those that are angled at the hinge (chōtsugai) like the Batō (razor clam) or Mūru (mussel)…

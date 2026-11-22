@@ -1,43 +1,46 @@
 ## [Section Four: Things Prohibited When Taking Medicine, continued]
 
-The *Honzō-kyō* (本草経, *Classic of Materia Medica* [*Shennong Bencao Jing*]) states: When taking medicine, one must not eat large quantities of raw *ōhiru* (葫, large garlic, *Allium sativum*), *kohiru* (蒜, small garlic / wild garlic, *Allium bakeri* or similar), or various kinds of raw vegetables.
+The *Honzōkyō* (本草経, *Classic of Materia Medica* / *Shennong Bencao Jing*) states: When taking medicine, one must not eat large quantities of raw *ōhiru* (葫, garlic, *Allium sativum*), *kohiru* (蒜, wild garlic / field garlic, *Allium macrostemon*), or various kinds of raw greens.
 
-It also states: When taking medicine, one must not eat any slippery or slimy foods (*nameritaru mono*), fruits, or vegetables.
+It also states: When taking medicine, one must not eat any slippery or mucilaginous foods, fruits, or vegetables.
 
-It also states: When taking medicine, one must not eat large quantities of the fatty flesh of pigs or dogs, fatty thick soups (*atsumono*), or fish prepared as *namasu* (膾, raw fish dressed with vinegar). [Note: The character 膾 is read *sō*, or alternatively read by the *fanqie* spelling *so-rō-han*; the Japanese reading is *tsukusaki*.]
+It also states: When taking medicine, one must not eat large quantities of the meat of fat pigs or dogs, rich fatty broth (*atsumono*), or raw fish dishes (*namasu*) [the character 膾 is read with the sound *sō*, or by the *fanqie* spelling *so-rō-han*; also read *tsukusaki*].
 
-It also states: When taking medicine, one should in all cases avoid exposure to corpses, women in childbirth, and all manner of defiling and unclean (*en-wai*, 淹穢) things and events.
+It also states: When taking medicine, one should in general avoid seeing dead bodies, women in childbirth, or any manner of filthy and defiling things.
 
-It also states: If a medicine contains *jutsu* (术, *Atractylodes* rhizome), do not eat peaches, plums, sparrow meat, large garlic (*ōhiru*), small garlic (*kohiru*), or pickled fish (*sushi*) made from young green-tinged fish. If it contains *Croton* seeds (*hazo*, 巴豆), do not eat soup made from reed shoots (*taka-muna*, young *Phragmites* sprouts) or pork.
-[Note: Consulting the *Han Wang Fang* (范汪方, *Formulary of Fan Wang*), it states: "Eating these will cause a person to suffer *shuku-san* (縮産, contraction/difficult delivery), and the medicine will not go down [be absorbed], so the illness will not be cured." The same source also states: "Essence (*sei*, 精) will leak out and [the person] will have few children."]
+It also states: If the medicine contains *jutsu* (朮, *atractylodes*), one must not eat peaches, plums, sparrow meat, garlic (*ōhiru*), wild garlic (*kohiru*), or *ao-zakana no sushi* (青魚の鮓, fermented salted fish made from green-blue fish).
 
-If a medicine contains *ōren* (黄連, *Coptis* rhizome; Japanese reading: *kakumakusa* or *amana*) or *kikkyō* (桔梗, *Platycodon* root; Japanese reading: *arino-hifuki*), do not eat pork.
-[Note: Consulting the *Han Wang Fang*, it states: "Eating this will cause a person's essence to become contracted and to leak, will cause them to have few children, the medicine will not be absorbed even if swallowed, and the illness will not be cured."]
+If the medicine contains *hazo* (巴豆, croton seeds, *Croton tiglium*), one must not eat broth made from reed (*Phragmites*) shoots or pig meat.
+[Note: Upon examining the *Han Wang Fang* (范汪方, *Formulary of Fan Wang*), it states: Eating these will cause *shukusan* (縮産, contraction/shrinkage of reproductive function) in a person, the medicine will not descend [work as a purgative], and the illness will not be cured. The *Han Wang Fang* also states: Eating these will cause seminal leakage and reduce fertility (lit. "few children").]
 
-If a medicine contains *hange* (半夏, *Pinellia* rhizome; Japanese reading: *hosokusa*) or *shōbu* (昌蒲, *Acorus calamus* / sweet flag; Japanese reading: *ayame-kusa*), do not eat malt sugar (*ame*, 飴糖) or mutton.
-[Note: Consulting the *Han Wang Fang*, it states: "The person's illness will not be cured." The *Zempukei* (膳夫経, *Classic of the Chef*) states: "For three days, do not eat glutinous rice (*mochi-gome*, 糯)."]
+If the medicine contains *ōren* (黄連, *Coptis japonica*, goldthread) or *kikyō* (桔梗, *Platycodon grandiflorus*, balloon flower root), one must not eat pig meat.
+[Note: Upon examining the *Han Wang Fang*, it states: Eating these will cause seminal leakage, reduce fertility, prevent the medicine from descending, and leave the illness uncured.]
 
-If a medicine contains *saishin* (細辛, *Asarum* root; Japanese reading: *ara no ne-kusa*), do not eat raw vegetables.
-[Note: Consulting the *Han Wang Fang*, it states: "Eating this will increase the illness."]
+If the medicine contains *hange* (半夏, *Pinellia ternata*, pinellia tuber) or *shōbu* (昌蒲, *Acorus calamus*, sweet flag/calamus), one must not eat *ame* (飴糖, malt sugar / sweet rice candy) or mutton.
+[Note: Upon examining the *Han Wang Fang*, it states: The illness will not be cured. The *Zenpu-kyō* (膳夫経, *Classic of the Royal Chef*) states: For three days, one must not eat *mochi-awa* (糯, glutinous grain / sticky rice).]
 
-If a medicine contains *kanzō* (甘草, liquorice root; Japanese reading: *amaki-kusa*), do not eat *takanana* / *karashi-na* (菘, a type of mustard green / *Brassica*).
-[Note: Consulting the *Han Wang Fang*, it states: "If the medicine contains *kanzō*, do not eat *takana* for three days; the illness will not be cured." The *Zempukei* states: "Do not eat *bui* (蕪荑, elm-seed paste) or *tade* (蓼, smartweed/knotweed). Violating this will cause the person to become thin and will damage their *yōdō* (陽道, male reproductive function/vitality)."]
+If the medicine contains *saishin* (細辛, *Asarum sieboldii*, Chinese wild ginger / Siebold's wild ginger), one must not eat raw greens.
+[Note: Upon examining the *Han Wang Fang*, it states: Eating these will cause the illness to worsen.]
 
-If a medicine contains *reiro* (䔧蘆; Japanese reading: *yama-ubara*, a type of veratrum or similar plant), do not eat raccoon dog (*tanuki*) meat.
-[Note: Consulting the *Han Wang Fang*, it states: "Eating this will cause the person's *suidō* (水道, urinary tract/waterways of the body) to reverse upward, resulting in abdominal bloating (*fuku-chō*, 腹脹)."]
+If the medicine contains *kanzō* (甘草, *Glycyrrhiza uralensis*, licorice root), one must not eat *takana* (菘, leaf mustard / *Brassica* greens).
+[Note: Upon examining the *Han Wang Fang*, it states: When the medicine contains licorice, eating *takana* greens for three days will prevent the illness from being cured. The *Zenpu-kyō* states: One must not eat *bui* (蕪荑, *Ulmus* seeds / elm seed paste) or *tade* (蓼, smartweed / *Polygonum*). Eating these together will cause a person to become thin and damage their *yōdō* (陽道, virile/reproductive function).]
 
-If a medicine contains *botan* (牡丹, tree peony root bark), do not eat raw large garlic (*ōhiru*) or *namomi* (葈, *Xanthium* / cocklebur).
-[Note: Consulting the *Han Wang Fang*, it states: "Do not eat garlic (*hiru*) for one day; the illness will increase." The *Zempukei* states: "Do not eat raw small garlic (*kohiru*) for two days; the illness will increase."]
+If the medicine contains *rei-ro* (䔧蘆, *Veratrum* spp., false hellebore / black hellebore), one must not eat raccoon-dog (*tanuki*) meat.
+[Note: Upon examining the *Han Wang Fang*, it states: Eating this will cause the urinary passages (*suidō*, 水道) to reverse their flow upward in a person, bringing about abdominal distension.]
 
-If a medicine contains *kōzan* (恒山, *Dichroa febrifuga*; Japanese reading: *kusaki*), do not eat raw scallions (*nagi*, 葱) or vegetables.
-[Note: Consulting the *Han Wang Fang*, it states: "Eating these will increase the illness."]
+If the medicine contains *botan* (牡丹, *Paeonia suffruticosa*, tree peony root bark), one must not eat raw garlic (*ōhiru*) or *namomi* (葈, *Xanthium strumarium*, cocklebur).
+[The character 葈 does not appear in the *Shinshū Honzō* (新修本草, *Newly Revised Materia Medica*).]
+[Note: Upon examining the *Han Wang Fang*, it states: Eating garlic for one day will cause the illness to worsen. The *Zenpu-kyō* states: Eating raw wild garlic for two days will cause the illness to worsen.]
 
-If a medicine contains *kūsei* (空青, azurite) or *shusha* (朱沙, cinnabar), do not eat things with raw blood.
-[Note: Consulting the *Yōjō-yōshū* (養生要集, *Essential Compendium of Health Cultivation*), it states: "The illness will not be cured."]
+If the medicine contains *jōzan* (恒山, *Dichroa febrifuga*, blue evergreen hydrangea root), one must not eat raw, pungent-smelling greens.
+[Note: Upon examining the *Han Wang Fang*, it states: Eating these will cause the illness to worsen.]
 
-If a medicine contains *bukuryō* (伏苓, *Poria cocos* / tuckahoe fungus; Japanese reading: *matsuhodo*), do not eat any sour (*sukki*) things.
-[Note: Consulting the *Zempukei*, it states: "Do not eat anything sour or hot." The *Gyokuhako-hō* (玉箱方, *Formulary of the Jade Box*) states: "*Bukuryō* is incompatible with (*imashimu*, 忌む) carp (*koi*)."]
+If the medicine contains *kūsei* (空青, azurite, a blue copper mineral) or *shusha* (朱沙, cinnabar, mercuric sulfide), one must not eat raw-blood foods (raw meat or blood products).
+[Note: Upon examining the *Yōjō Yōshū* (養生要集, *Essentials of Nourishing Life*), it states: The illness will not be cured.]
 
-The *Yōjō-yōshū* (養生要集) states: When taking medicine, one must not eat any slippery or slimy foods, fruits, vegetables, oil, flour-based foods (*mukiko*, 麺), raw and cold things, or sour things.
+If the medicine contains *bukuryō* (伏苓, *Poria cocos* / hoelen, a fungal medicine), one must not eat any sour or acidic foods.
+[Note: Upon examining the *Zenpu-kyō*, it states: One must not eat any sour or hot foods. The *Gyokusō-hō* (玉箱方, *Formulary of the Jade Box*) states: *Bukuryō* is incompatible with (*koi no sakana*, 鯉魚) carp.]
 
-It also states: When taking medicine, one must not eat large quantities of raw large garlic (*ōhiru*), small garlic (*kohiru*), various raw vegetables, or pork… [Continues on the next page.]
+The *Yōjō Yōshū* (養生要集, *Essentials of Nourishing Life*) states: When taking medicine, one must not eat slippery or mucilaginous foods, fruits, vegetables, oil, flour-based foods (*mukiko*, noodles or other wheat-flour preparations), raw cold foods, or sour/acidic things.
+
+It also states: When taking medicine, one must not eat large quantities of raw garlic (*ōhiru*), wild garlic (*kohiru*), various raw greens, or pig meat…

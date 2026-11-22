@@ -38,8 +38,8 @@ filename	status	image
 037.txt	initiated	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f37/full/full/0/default.jpg
 038.txt	initiated	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f38/full/full/0/default.jpg
 039.txt	default	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f39/full/full/0/default.jpg
-040.txt	default	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f40/full/full/0/default.jpg
-041.txt	default	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f41/full/full/0/default.jpg
-042.txt	default	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f42/full/full/0/default.jpg
-043.txt	default	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f43/full/full/0/default.jpg
-044.txt	default	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f44/full/full/0/default.jpg
+040.txt	completed	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f40/full/full/0/default.jpg
+041.txt	completed	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f41/full/full/0/default.jpg
+042.txt	completed	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f42/full/full/0/default.jpg
+043.txt	completed	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f43/full/full/0/default.jpg
+044.txt	completed	https://gallica.bnf.fr/iiif/ark:/12148/btv1b10508700f/f44/full/full/0/default.jpg

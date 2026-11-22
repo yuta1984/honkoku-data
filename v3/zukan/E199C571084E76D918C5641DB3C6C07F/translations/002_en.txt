@@ -1,11 +1,12 @@
-[Right folio, paste-down/flyleaf]
+[Right page – flyleaf/paste-down]
+(Blank)
 
-[Left folio]
-[Label affixed to upper right corner]
-[Red seal] Special/Tokubetsu
+[Left page]
+[Slip of paper affixed to the upper right corner]
+[Red seal] Special
 ni
 31
 25
 
-[Title slip]
-Honzō Zufu (Illustrated Compendium of Natural History), Fruits Section (Kabu), Volume 72
+[Title label affixed to cover]
+Honzō Zufu (Illustrated Compendium of Natural History), Fruits Section, Volume 72

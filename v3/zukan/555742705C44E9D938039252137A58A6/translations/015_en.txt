@@ -1,26 +1,25 @@
-Red, purple, and yellow are considered the natural base colors. The species group of dofu-gai (burden shells), freshwater clams (shijimi), and mussels (tansu/hiitaga) have black as their base color. Among those with green as their base color, the matsubagai (pine-needle shell) is one; those with bluish-green coloring are dofu-gai. All other shells with a greenish tinge have acquired that color from the rust of seawater. The blue turban shell (aonishi/seisarabo), when its outer skin is peeled, reveals blue color — that is its true base color.
+(Continued from previous page)…… Red (紅色), purple (紫色), and yellow (黄色) are considered the natural base colors. The species group of the dobugai (土負介, freshwater mussels of the Unionidae family), the shijimi (蜆, freshwater clams), and the tanuki-gai/淡菜 (igai, mussels) have black as their natural base color. Among those whose natural base color is green, aside from the matsubagai (松葉介), those with a blue-green tinge are dobugai. The remaining shells that display green coloration have all acquired it through oxidation (rust) from seawater. The aonishi (青螺, a type of marine gastropod) reveals its true blue color when one outer layer is removed — that is its natural base color.
 
-○ Also, for the classification of clams (hamaguri), freshwater mussels (bivalves), and oysters, it is convenient to establish names for each part to distinguish form, patterns, spots, and grain. All of the countless shell varieties can be categorized within these ten forms. Those that remain are listed in the section on unusual forms.
+○ Furthermore, regarding the class of hamaguri (蛤, clams), dobugai (蚌, freshwater mussels), and kaki (牡蛎, oysters), designated terms for specific parts of the shell are established as a guide to distinguishing their forms, patterns, markings, and structural features. All shells can, in general, be classified into these ten forms. Those that do not conform are listed under the section on unusual forms (異形の部).
 
-○ In general, among all species of clams, the growth of the shell occurs by sending vital fluid from the adductor muscle (column), and after the passage of many years, the shell reaches its full, mature size.
+○ In general, regarding all species in the hamaguri group, the growth of the shell occurs as the adductor muscle (柱) sends secretory fluids (精液) throughout the shell; over the passage of many years, the shell ultimately matures and reaches its full size.
 
-○ Regarding the reproduction of bivalve species, there should be both those that are oviparous (egg-laying) and those that are viviparous (live-bearing). This has not yet been fully determined.
-
-In general, when distinguishing the size of clams and freshwater mussels by measurement, without regard to vertical or horizontal orientation, the measurement is taken along the longest point. The rest can be understood accordingly. #1
-
-　　　　　　○ The hamaguri (文蛤) group: those with dentate hinge teeth (牙歯合).
-　　　　　　　All others are the same in this regard.
+○ Furthermore, in the reproduction of bivalve (合介) species, there must be both oviparous (egg-laying) and viviparous (live-bearing) forms. This matter has not yet been fully clarified.
+In general, when categorizing the size of clams and freshwater mussels as large or small, measurements are taken using units of length (寸法); regardless of whether one is measuring lengthwise or widthwise, the size is determined by the longest dimension, and other measurements should be understood accordingly.
 
 【Left folio】
-【Upper diagram】　　　　　　　　　　　　　　　　　　【Lower diagram】
+　　　　　　　　　　　　　○ This is of the Bungo-gai (文蛤) group, specifically the type with gashi-gō (牙歯合, hinge teeth). All others are the same in this regard.
 
-　　　　Sode (sleeve/wing)
-　　　Mimi (ear/auricle)　　　　　　　　　　　　　　　　　　　　Hashira-ato (muscle scar)
-Kurohoshi (black spot)　　　　Futa no kata (operculum side)　　　　　　　　Mi no kata (body side)
+【Anatomical diagram — labels for the upper figure (exterior/operculum side) and lower figure (interior/body side):】
 
-Hana (nose/beak)　　　　　　　　　　Kuchibiru (lip)　　　　Kukkyoku (flexure)　　　Niku-jū (flesh socket)
+Upper figure:
+　　　　Sode 袖 (Wing/Sleeve — the lateral extension of the shell margin)
+　　Mimi 耳 (Ear — the auricle/ear-shaped projection near the umbo)　　　　　　　　　　Hashira-ato 柱跡 (Adductor muscle scar)
+Kokusei 黒星 (Black spot)　　　Futa no kata 厴の方 (Operculum/upper valve side)　　　　　　　　Mi no kata 身の方 (Body/lower valve side)
 
-Kurohoshi (black spot)　　　　Se / Kō (back/carapace)　　　　　　　　　　　　　　　　Niku-soto (flesh exterior)
+Hana 鼻 (Nose — the umbo/beak of the shell)　　　　Kuchibiru 唇 (Lip — the shell margin/lip)　　　　Kusshitsu 屈膝 (Knee — a curved or bent structural feature)　　Nikujū 肉住 (Inner flesh attachment area)
 
-　　　Mimi (ear/auricle)　　　　　　　　　　　　　　　　　　　　Hashira-ato (muscle scar)
-　　　　Sode (sleeve/wing)　　　　　　　　　　　　　　　　Gashi-ai (dentate hinge)
+Kokusei 黒星 (Black spot)　　　Se, also called Kō 背・甲 (Back/Dorsal surface, also called "shell")　　　　　　　　　　　　　　　Niku-gai 肉外 (Outer flesh area)
+
+　　Mimi 耳 (Ear — auricle)
+　　　　Sode 袖 (Wing/Sleeve)　　　　　　　　　　　　　　　　　Gashi-gō 牙歯合 (Hinge teeth joint)

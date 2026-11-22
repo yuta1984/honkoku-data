@@ -1,19 +1,24 @@
-**[Right folio]**
-○ The *Bencao Tujing* (Illustrated Classic of Materia Medica) states: "Those whose shells face left are female, while those that face right are oysters (male)."
+【Right Folio】
 
-○ All shell varieties classified as oyster-type (牡蛎面介) are grouped here accordingly.
+○ The Bencao Tujing (本草図経, Illustrated Classic of Materia Medica) states: "Those whose shells turn to the left are female (hime/mesu), and those that turn to the right are called kaki (oyster/牡蛎)."
 
-**[Right figure]**
-○ Left-facing (左顧)
-○ Inner side (身の方)
-　Ridge · Nose · Hinge · Lip
+○ The oyster (kaki/牡蛎), mengai (面介), and related species.
+　All are classified under this category.
 
-**[Left figure]**
-○ Right-facing (右顧)
-○ Same (inner side)
-　Ridge · Nose · Ear · Hinge · Sleeve · Sleeve · Lip
+【Right figure — labels (Left-turning / Body side):】
+○ Sako 左顧 (Left-facing / left-turning)
+○ Mi no kata 身の方 (Body side — interior valve)
+　Oka 岡 (Ridge/Hill)　　Hana 鼻 (Nose — umbo)　　Kibāi 牙合 (Tooth joint — hinge teeth)　　Kuchibiru 唇 (Lip — shell margin)
 
-**[Left folio]**
-○ Furthermore, there are many places throughout the provinces that produce shells. Although servants were dispatched to nearby provinces to collect them, fine specimens were difficult to obtain. However, as several varieties and several bales were kindly gifted by the lords of various provinces, I was able to acquire many rare shells from ports and bays throughout the land.
+【Left figure — labels (Right-turning / Same):】
+○ Uko 右顧 (Right-facing / right-turning)
+○ Onaji 同 (Same — i.e., also the body side)
+　Oka 岡 (Ridge/Hill)　　Hana 鼻 (Nose — umbo)　　Mimi 耳 (Ear — auricle)　　Kibāi 牙合 (Tooth joint — hinge teeth)　　Sode 袖 (Wing/Sleeve)　　Sode 袖 (Wing/Sleeve)　　Kuchibiru 唇 (Lip — shell margin)
 
-○ Furthermore, although shells are produced throughout the various provinces, in many cases it is not possible to identify the place of production simply by looking at the shell. Nevertheless, there are shells that are produced nowhere outside their home province. Examples include: from Kishū's Wakanoura and Kumano Bay — *kingyokai* (goldfish shell), *gingyokai* (silverfish shell), and *ichokai* (ginkgo shell); *bashōkai* (banana shell); *shokkōra* (Shu crimson conch); from Etchū's Ninagawa — *nina* (pipe shell) and *bai*; *monoarakai*; from Hizen's Yanagawa — *onnakansha* (female crown shell); *mirukui* (razor clam); from the same province's Sasari Village, Tateishi Beach, and Shiohama — *kurikai* (chestnut shell); *kasen chidori* (poetry-sage plover shell); *washi no hane* (eagle feather shell); from Sagami Province's Miura Misaki — *kaikokai* (cowrie types), *tsutakai*, and *toshunora*; from Satsuma Province — *shako* (giant clam), *yakōgai* (Turbo marmoratus), and *Satsuma tsumuri*; from Chikuzen Province — *chichihaka*, *fumikai*, and *byōbukai* (folding-screen shell); from Unshū — *ōshiokai*; from the Ryūkyū Islands — *hoshitakara* (star cowrie), *suijiikai* (water-character shell), *kumokai* (spider shell), *mai no sode* (dancing sleeve shell), *manbōkō*, and *imohachi*; from Ōshima — *hachijō uni* (Hachijō sea urchin) and *hachijō takara* (Hachijō cowrie). These can have their place of production identified by examining the shell itself. However…
+---
+
+【Left Folio】
+
+○ Furthermore, shells are produced in abundance across many provinces. Although I sent retainers to visit the nearby provinces, fine specimens were difficult to obtain. However, through the generosity of lords of various provinces, who gifted me several varieties and bales of shells, I was able to acquire rare and precious specimens from harbors and inlets throughout the land.
+
+○ Furthermore, although shells of various kinds are produced throughout the provinces, it is not always possible to identify the place of origin simply by looking at the shell. Nevertheless, there are shells that are found nowhere outside their own province of origin. Among these: the kingyokai (金魚介, goldfish shell), gingyokai (銀魚介, silverfish shell), and ichokai (銀杏介, ginkgo shell) from Kishū, Wakanoura, and Kumanonōura; the bashōkai (芭蕉介, banana leaf shell); the shokkōra (蜀紅螺, Sichuan red spiral); from Etchū, Ninagawa, the nina [marginal note: a pipe-shell (kiseru-gai)] and bai; or the monoarai-gai (物荒介); from Hizen, Yanagawa, the onnakaja (女冠者, woman-crown shell); or the umitake (海笋, piddock/shipworm shell); and from the same province, Sasarimura, the Tateishi Beach shiohamaguri (塩濱栗, salt beach clam); or the kasen-chidori (歌仙千鳥, poetry-master plover shell); or the washi no ha (鵰の羽, eagle feather shell); from Sōshū (Sagami Province), Miura, and Misaki, the kaigorui (貝子類, cowrie types), tsutagai (蔦介, ivy shell), and shunbira (俊尾螺); from Satsuma Province: the shakō (車渠, giant clam/Tridacna), yakō (夜光, turban shell/Turbo), and Satsuma-tsumuri; from Chikuzen Province: the chichiha-gai (チチハ介), fumi-gai (文介, lettered shell), and byōbu-gai (屏風介, folding-screen shell); from Unshū (Izumo Province): the ōshio-gai (大塩介); from Ryūkyū (the Ryukyu Islands): the hoshi-takara (星宝, star cowrie), suiji-gai (水字介, spider conch/Lambis), kumo-gai (蜘蛛介, spider shell), mai no sode (舞の袖, dancing sleeve shell), manpō (満宝), and beniimohachi (紅芋八); from Ōshima: the hachijō-uni (八丈雲丹, Hachijō sea urchin) and hachijō-takara (八丈宝, Hachijō cowrie) — all of these can be identified by sight as to their place of origin. However… (continued on next page)
