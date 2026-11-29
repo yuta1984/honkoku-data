@@ -1,36 +1,38 @@
-[Folio 181]
-[Double-page spread illustration]
+## [Frame 181]
+### Double-Page Spread Illustration (Right and Left Pages)
 
-[Right page]
-Miwa Shrine (三輪社)
+#### [Right Page] Heading
+**Miwa Shrine** (三輪社, *Miwa-sha*)
 
-[Place names and facilities shown in the illustration]
+#### [Labels in Illustration — Right Page]
 - Byōdō-ji Temple (平等寺)
-- Chokushi-den (Imperial Messenger Hall) (勅使殿)
-- Haiden (Worship Hall) (拝殿)
-- Gate Cedar (門杦)
-- Robe-Hanging Cedar (衣掛杦)
-- Shrine Priests' Residences (社家ノ家)
-- Cut-Hanging Cedar (切掛杦)
-- Husband-and-Wife Stones (フウフ石)
-- Twin Cedars (二本杦)
-- Purification Hall (祓殿)
-- Shrine Priests' Quarter (社家)
+- Chokushi-den — Hall for Imperial Envoys (勅使殿)
+- Haiden — Worship Hall (拝殿)
+- Kadosugi — Gate Cedar (門杦)
+- Kinukake-sugi — Robe-Hanging Cedar (衣掛杦)
+- Sha-ke no Ya — Shrine Priest's Residence (社家ノヤ)
+- Kirikake-sugi — Cut-Hanging Cedar (切掛杦)
+- Fūfu-ishi — Husband-and-Wife Stones (フウフ石)
+- Nihon-sugi — Twin Cedar Trees (二本杦)
+- Haraiden — Purification Hall (祓殿)
+- Sha-ke — Shrine Priest's House(s) (社家)
 
-[Left page]
-Ōmiwa-dera Temple (大三輪寺)
-　　Inner Shrine (若宮)
+---
 
-[Place names and facilities shown in the illustration]
-- Jizō (地藏, Buddhist guardian deity)
-- East Chamber (東のシツ)
-- Sacred Water Shrine / Birth Stone (御水宮・誕生石)
-- Bell Tower (鐘楼)
-- Odamaki Cedar (おだ巻杦)
-- Young Shrine (若宮)
-- Kannon (観音, Bodhisattva of Compassion)
-- Aizen (愛染, Aizen Myōō)
-- Main Entrance (玄関)
+#### [Left Page] Heading
+**Ōmiwa-dera Temple** (大三輪寺)
+　　**Jingū** — Shrine/Sacred Hall (𠰥宮)
 
-[Lower left corner]
-Continued on next page…
+#### [Labels in Illustration — Left Page]
+- Jizō — Stone image of Jizō Bodhisattva (地藏)
+- Higashi no Shitsu — Eastern Chamber (東ノ室)
+- Isui-no-miya / Tanjō-seki — Sacred Well Shrine / Birth Stone (い水宮・誕生石)
+- Shōrō — Bell Tower (鐘楼)
+- Odamaki-sugi — Odamaki Cedar (おだ巻杦)
+- Wakamiya — Young Deity Shrine (若宮)
+- Kannon — Bodhisattva Kannon (観音)
+- Aizen — Aizen Myōō (愛染)
+- Genkan — Entrance Hall (玄関)
+
+#### [Lower Left Corner]
+Continues on next page □ ※#1

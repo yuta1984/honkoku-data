@@ -1,31 +1,37 @@
-[Folio 182]
-[Double-page spread illustration]
+## [Frame 182]
+### Double-Page Spread Illustration (Right and Left Pages)
 
-[Right page]
-The First Torii Gate of Miwa (三輪一の鳥居)
+#### [Right Page] Heading
+**Miwa Ichinotorii** — The First Great Torii Gate of Miwa (三輪一の鳥居)
 
-From the *Shoku Gosen Wakashū* (Continued Later Collection of Japanese Poems):
+#### [Right Page] Waka poem (from *Shoku Gosen Wakashū*)
 
-The shimenawa rope stretched across
-　　the cedar groves of Miwa—
-　　　　how ancient they are!
-　　Surely this must be
-　　　a sign
-　　　　from the age of the gods
+The *shimenawa* rope is stretched across —
+　　the cedar grove of Miwa
+　　　　remains as it was in ancient times.
+Could this be
+　　a sign
+　　　　left over
+　　　　　from the Age of the Gods?
 
-　　　　　　　　Fujiwara no Tamei-e
+　　　　　　　　*Fujiwara no Tameie*
 
-[Left page]
-From the *Kokin Wakashū* (Collection of Poems Ancient and Modern):
+---
 
-　My humble hermitage
-　　　lies at the foot of Mount Miwa—
-　　　　if you should long for me,
-　　　　　come and visit:
-　　　　　　　look for the gate where cedars stand
+#### [Left Page] Waka poem (from *Kokin Wakashū*)
 
-　　　　　　　　　　Anonymous (読人しらず)
+My humble hermitage
+　　is at the foot of Mount Miwa —
+　　　if you long for me,
+　　　come and visit:
+　　　　the gate marked by standing cedars.
 
-　　Chōja Yashiki (Long-established Manor / Wealthy Resident's Estate)
-[In the illustration]
-Odamaki Cedar (おだ巻杉)
+　　　　　　　　*Anonymous* (Yomibito shirazu)
+
+---
+
+#### [Left Page] Place Name Label
+**Chōja Yashiki** — The Wealthy Landowner's Residence (長者屋敷)
+
+#### [Label in Illustration]
+**Odamaki-sugi** — Odamaki Cedar Tree (おだ巻杦)

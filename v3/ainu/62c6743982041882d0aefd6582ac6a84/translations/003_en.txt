@@ -1,16 +1,18 @@
-Birds, Beasts, Fish, and Insects
+## Birds, Beasts, Fish, and Insects
 
-Beast　　　　　　ChiramanDepu▲KimotsuPe
-Bear　　　　　　HokuyuKu
-Fox　　　　　　ChironNoPu▲ShiyuMaRe▲Fū-ShitsuPe
-Dog　　　　　　Shita▲Seta▲Heku
-Deer　　　　　　Yū-Ku (Male: ApuKa▲BinneRau | Female: MoManBe▲Hon□Ku)
-Strange beast like deer　TsunAkai (from Karafuto Island)
-Mole　　　　　　ItsuchiKeRe
-Domesticated bear　　BeuRepu▲SeBeri〳〵
-Raccoon dog　　　MoyuKu▲NumaRi
-Rabbit　　　　　IshiYaBo▲IseBo
-Mouse　　　　　　IriMo▲IriMu▲WeRuMu
-Squirrel　　　　NiuFu▲NiuYo
-Wolf　　　　　　Wō-SeKaMoi
-Dog-sized animal like female deer　RikonKaMoi (from Karafuto)
+| Japanese | Ainu Language |
+|----------|---------------|
+| Beast (kemono) | Chiramandep / Kimotsuppe |
+| Bear | Hokuyuku |
+| Fox | Chironnop / Shiumare / Fūretsupu |
+| Dog | Shita / Seta / Heku |
+| Deer | Yūku　[Male: Apuka / Binnerau　Female: Momanbe / Honyuku] |
+| A strange beast resembling a deer | Tsunakai [Karafuto/Sakhalin Island] |
+| Mole | Itsuchikere |
+| A bear kept in captivity | Beurepu / Seberiseberi |
+| Raccoon dog (tanuki) | Moyuku / Numari |
+| Hare/Rabbit | Ishiyabo / Isebo |
+| Mouse/Rat | Irimo / Irimu / Erumu |
+| Squirrel | Niufu / Niuyo |
+| Wolf | Wōsekamoi |
+| A beast resembling a doe, about the size of a dog | Rikonkamoi [Karafuto/Sakhalin] |

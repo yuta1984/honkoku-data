@@ -1,47 +1,46 @@
-## [Continuation from previous entry]
+## Kanabisha (Goby), continued
 
-…below [a certain size], specimens of one to two *sun* have fine black spotted markings. Their tails are not forked. In the Kyoto vernacular they are called "*kana-hishiya*" (金狗, "gold dog"). [A side note reads: "略乎 (abbreviated?)"] People of Shikoku call them "*shimusoku*" (meaning unclear, uninvestigated). Specimens of four to five *sun* have not been observed.
-
----
-
-## Stone Gudgeon / *Ishifushi* (石斑魚)
-
-**Stone Gudgeon (石斑魚); High Fish (高魚)**
-- Common name: *Ishifushi* (石伏, "stone-lurker")
-- 䱌: Listed in the *Wamyōshō*
-- 鯼: Used in the *Fubokushū*, but this is incorrect
-
-### Description
-
-According to the *Bencao Gangmu* (*Honzō Kōmoku*), the stone gudgeon inhabits streams and mountain valleys in southern regions. It is several *sun* in length, with white scales and black spots. It floats and swims near the water's surface, but upon hearing a human voice, immediately dives into the depths. Larger specimens exceed one *shaku* in length, with tiger-like markings. It is said to be licentious in nature, mating with lizards (*tokage*) in spring and undergoing transformation. Therefore, its young (eggs/fry) are said to be poisonous.
-
-△ [Author's note]: The stone gudgeon resembles the *haze* (mudskipper/goby, 弾塗魚) in shape, but has a larger head and thinner tail. It has whiskers and hard dorsal fin spines. It has fine scales, though they appear almost absent. The dorsal markings are dark grayish-black, and the belly is white. The largest specimens reach three to four *sun*. Because they habitually rest between rocks, they are called *ishifushi* ("stone-lurker"). Those that are black on both the back and belly are called "*dangibōzu*" ("sermon monk").
-
-> [Fubokushū, by Nakazane]:
-> *"Tare ka sate / ami no me misete / sukuubeki / fuchi ni shizumeru / ishifushi no mi wo"*
-> ("Is there anyone who, showing me the mesh of a net, will save me — this stone gudgeon sunk in the depths?")
+The underside of the body is about one to two *sun* (approximately 3–6 cm) in length, with fine black spotted markings. The tail is not forked. In Kyoto it is called *kanabishi-ya* (金杓, possibly an abbreviation meaning "golden ladle"). People in Shikoku call it *shimusoku* (the meaning of the name has not been investigated). I have never seen one that reaches four or five *sun* in length.
 
 ---
 
-## Father-crosser Fish / *Donho / Tonko* (渡父魚)
+## Ishibushi (石斑魚, Stone-lurking Fish)
 
-**Dufu Fish (杜父魚, *toshi*); Yellow Gong Fish (黄䱂魚); Anchor Fish (船矴魚); Crouching Fish (伏念魚)**
-- Reading: *Tombo* / *Donho* (止牟保)
-- Common name: *Tonko* (止牟古)
+**Also known as:** Sekibangyo, Kōgyo
+**Common name:** Ishibushi (石伏, "stone-lurker")
+The character 䱌 is used in the *Wamyōshō* (Japanese-Chinese character glossary).
+The character 鯼 is used in the *Fubokushū* (poetry anthology), but this is incorrect.
 
-### Description
+**[From the Bencao Gangmu (本草綱目)]:**
+The stone-speckled fish inhabits the streams and valley rivers of southern regions. It measures several *sun* in length, with white scales and black spots, and swims near the water's surface. Upon hearing a human voice, it instantly dives deep. Larger specimens exceed one *shaku* (approx. 30 cm) in length, with tiger-like markings. It is lascivious in nature, and in spring mates with lizards (*tokage*); therefore its eggs/offspring are poisonous.
 
-According to the *Bencao Gangmu*, the *dufu* fish inhabits mountain streams and valleys. It is two to three *sun* in length, resembling the sand-blowing fish (*kana-hishiya*) in shape but shorter. Its tail is forked, with a large head and wide mouth. Its coloring is yellow-black with spots. It has spiny dorsal fin rays that can sting a person. When it spots a person, it drives its snout into the mud, like a ship's anchor.
+**[Author's observation]:**
+The stone-speckled fish resembles the mudskipper (*haze*) in shape, but has a large head and a thin tail. It has whiskers, stiff dorsal fin spines, and fine scales that are so small as to appear almost absent. The dorsal markings are a pale black, and the belly is white. Large specimens reach three to four *sun*. Because it habitually rests among rocks, it is called *ishibushi* ("stone-lurker"). Those with black coloring on both back and belly are called *dangi-bōzu* ("sermon monk," likely referring to their dark, monk-like appearance).
 
-△ [Author's note]: The *dufu* fish is found everywhere, and its appearance is as described above.
+**[Poem from the Fubokushū, by Nakazane]:**
+> *Dare ka sate ami no me misete sukufu beki / fuchi ni shizumeru ishibushi no mi wo*
+> (Who will show me the net's mesh and save me? — I am like a stone-lurker, sunk to the depths of a pool.)
 
 ---
 
-## *Bandai* Fish (番代魚)
+## Dombo / Tonko (渡父魚, Father-of-the-Ford Fish)
 
-**Correct character form: Unknown**
-- Common name: *Hamutai* (波牟太伊)
+**Also known as:** Tofu-gyo, Kōkō-gyo (黄䱂魚, pron. *kō*), Funakari-gyo (船矴魚), Fukunen-gyo (伏念魚)
+Read as *Tomuho* (止牟保).
+Commonly also called *Tomuko* (止牟古).
 
-### Description
+**[From the Bencao Gangmu]:**
+The *tofu-gyo* inhabits mountain streams and valley rivers. It measures two to three *sun* in length, and in shape resembles the *kanabisha* (sand-blowing goby), but is shorter. Its tail is forked, its head is large, and its mouth is wide. Its color is yellowish-black with spots. It has spiny fin rays on its dorsal surface that can sting people. When it spots a person, it inserts its snout into the mud, just like a ship's anchor (*ikari*).
 
-△ [Author's note]: The *bandai* fish inhabits ponds, marshes, and river currents. It first appears in the beginning of the third to fourth month [of the lunar calendar], and is no longer seen by the ninth to tenth month.
+**[Author's observation]:**
+The *tofu-gyo* is found everywhere. Its form is as described above.
+
+---
+
+## Bandai-gyo (番代魚, "Turn-taking Fish")
+
+The correct character form is unknown.
+Commonly called *Hamutai* (波牟太伊).
+
+**[Author's observation]:**
+The *bandai-gyo* inhabits ponds, marshes, and rivers. It first appears in the third and fourth months (spring), and is no longer seen by the ninth and tenth months (autumn).

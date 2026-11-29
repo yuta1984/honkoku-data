@@ -1,0 +1,23 @@
+## Kōwa Gyofu (Imperial Japanese Fish Compendium), Volume One
+
+Compiled by Master Kurimoto Tanshu
+　　　　　　　Grandson: Ōbuchi Tsunenori
+　　　　　　　Grandnephew: Tamura Tominori　— Reviewed and Recorded
+　　　　　　　Disciple: Shimura Tomotaka
+
+---
+
+### Freshwater Fish (River Fish Category) — A total of fifty-one species
+
+There are fish that dwell in rivers but do not dwell in the sea; the carp (*koi*) and crucian carp (*funa*) are of this kind. Between rivers and the sea, and between fresh water and salt water, the environments of origin are already distinct, and so too are the nature and flavors of the fish. Yet in the various writings of earlier scholars, these distinctions were largely not recognized, and errors and oversights were unavoidable. Therefore, I have now selected those species that live in rivers, lakes, ponds, and marshes — fifty-one species in all — and compiled them as the "Freshwater Fish Category."
+
+---
+
+| Japanese Name | Chinese/Classical Name |
+|---|---|
+| Koi (carp) | 鯉魚 (*rigyō*) |
+| Hi-goi (scarlet/golden carp) | 金鯉 (*kinri*) |
+| Kingyo (goldfish) | 金魚 (*kingyo*) |
+| Funa (crucian carp) | 鯽魚 (*shokugyō*) |
+| Tanago (bitterling) | 䲙魚 (*hekigyō*) |
+| Oshikiuo | 魴魚 (*hōgyō*) |

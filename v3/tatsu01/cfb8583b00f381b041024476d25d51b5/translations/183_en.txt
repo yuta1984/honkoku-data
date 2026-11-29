@@ -1,69 +1,55 @@
-[Folio 183]
+## [Frame 183]
 
-[Right page]
+### [Right Page]
 
-**Mihayama (神岳山)** [Annotation: This is the same mountain as Mount Miwa (三輪山). It is noted in the *Shirin Saiyō*.] **Kamiyama, Mikakiyama (三垣山), Kaminabiyama (神辺山)** [Annotation: All these names refer to the same mountain; all appear in the *Man'yōshū*.]
-
-[*Man'yōshū*]
-　Must you hide Mount Miwa so?
-　O clouds, have you no heart at all—
-　　that you should veil it thus?
-
-[Same]
-　Gazing upon Miwa, sacred mountain of Mimoro,
-　　I am moved to think of the cypress groves
-　　　of Hatsuse, deep in the valley
-
-[*Kokin Wakashū*]
-　Do you hide Mount Miwa so completely?
-　O spring haze—
-　　perhaps unseen flowers are blooming there,
-　　　unknown to any
-　　　　　　　*Ki no Tsurayuki*
-
-[Same]
-　O Mount Miwa—how long must I wait and watch for you?
-　For the years pass, and I fear
-　　no one will come to seek me out
-　　　　　　　*Ise*
-
-[*Shūi Wakashū*]
-　The marking cedar of Mount Miwa still stands,
-　　yet the one who guided me here is gone—
-　　　through how many ages now?
-　　　　　　　*Motosuke*
-
-[Same]
-　Did those who lived in ages past
-　　do as I do now—
-　　　breaking branches to tuck in their hair
-　　　　there in the cypress groves of Miwa?
-　　　　　　　*Hitomaro*
-
-[*Goshūi Wakashū*]
-　I go to visit my old home at the foot of Mount Miwa,
-　　but not even the light of the moon
-　　　filters through the cedar boughs
-　　　　　　　*Soi Hōshi*
-
-[*Senzai Wakashū*]
-　When spring comes, even the cedar marker disappears from sight—
-　　nothing but rising mist
-　　　at the foot of Mount Miwa
-　　　　　　　*Gyōbu-kyō Yorisuke*
-
-[*Shin Gosen Wakashū*]
-　How many years did they break branches for their hair—
-　　those people of old—
-　　　along the mossy paths of Miwa's cypress groves?
-　　　　　　　*Teika*
+**Mihayama** (神岳山) [Side note: This is the same mountain as Miwayama. Referenced in *Shirin Saiyō*] — also called **Kamiyama** (神山), **Mikakiyama** (三垣山), and **Kamanabiyama** (神辺山) [Side note: All are the same mountain; all appear in the *Man'yōshū*]
 
 ---
 
-**The Marker Cedar (しるしの杉)** [Annotation: The basis for poems about Mount Miwa and the "marker cedar" can be found in the *Kenchū Mikkan*.]
+#### Waka Poems
 
-Long ago, there was a man living in Ago District (奄藝郡) of Ise Province, who went deep into the mountains to wait for deer. The wind began to blow and the rain to fall, and something came toward him with an ominous presence. It was dark in form, tall in stature, and its eyes shone like stars.
+[*Man'yōshū*]
+> Why do you hide Mount Miwa so? Even the clouds — if they had hearts — should surely not conceal it so.
 
-[Left page]
+[Same]
+> Looking upon the sacred Mount Miwa, I am reminded of the cypress groves of Hatsuse, hidden deep in its sheltering waters.
 
-The hunter aimed and shot it with an arrow. Though struck, the creature ran off with the arrow still in it. Following the trail of blood, the hunter searched until he found, in a field not far from a distant mountain, a burial mound, into which the creature had retreated. Before the mound stood a divine woman (神女, *shinjō*), who beckoned to the hunter. He drew closer with bow and arrow readied, but the divine woman showed no sign of fear and said: "What you have shot is a demon that has long inhabited this mound. I was taken captive by this demon and have lived in this mound for many years. I ask that you shoot this demon dead." The hunter gathered brushwood from the surroundings, piled it at the entrance of the mound, set it alight, and burned the creature to death. Afterward, he brought the divine woman home with him, and they lived together for three years. The hunter grew prosperous and they had one child together. One day, while the man had stepped out briefly, the woman vanished. He wept and grieved and went searching for her, but could not discover where she had gone. Then the child too disappeared, and his sorrow deepened further. When he looked at the place where the woman had always sat, he found written there: *"At the foot of Mount Miwa — seek the gate where cedars stand."* Following this clue, he traveled to Yamato Province and visited the shrine of the great deity of Miwa, praying to be reunited with the woman. The sacred doors of the shrine were opened, and she appeared before him. The child appeared as well. Because of the depth and sincerity of this man's devotion…
+[*Kokin Wakashū*]
+> Even so does the spring haze conceal Mount Miwa — perhaps unknown flowers are blooming there, unseen by human eyes.
+　　　　　　**Ki no Tsurayuki**
+
+[Same]
+> How shall I wait and watch for Mount Miwa? No matter how many years pass, I think no one will come seeking it.
+　　　　　　**Ise**
+
+[*Shūi Wakashū*]
+> The sacred cedar of Miwa still stands as a sign, yet the one who taught me of it is gone — through how many ages now?
+　　　　　　**Kiyohara no Motosuke**
+
+[Same]
+> Did the people of old do as I do — plucking sprigs for their hair in the cypress groves of Miwa?
+　　　　　　**Kakinomoto no Hitomaro**
+
+[*Goshūi Wakashū*]
+> When I go to seek the hillside of my old home at Miwa, not even the shadow of the moon filters through the cedar boughs.
+　　　　　　**Soi Hōshi**
+
+[*Senzai Wakashū*]
+> When spring comes, even the cedar marker cannot be seen — only mist rises at the foot of Miwa.
+　　　　　　**Gyōbukyō Yorisuke**
+
+[*Shin Gosen Wakashū*]
+> How many years did they come to pluck sprigs for their hair? — the mossy path through the ancient cypress grove of Miwa.
+　　　　　　**Fujiwara no Teika**
+
+---
+
+[Furigana gloss: 𭅳杦 = *shirushi no sugi*, "the cedar of the sign/symbol"] [Side note: The source for poems about visiting Mount Miwa and the cedar marker is found in *Kenchū Mikkan*]
+
+Long ago, there lived a man in Ameki District (奄藝郡) of Ise Province. He went deep into the mountains to wait for deer, when the wind began to blow and rain fell, and something approached with an ominous presence. Its form was black, its stature tall, and its eyes gleamed like stars.
+
+---
+
+### [Left Page]
+
+The hunter took aim and shot it with one arrow. Despite being struck by the arrow, the creature ran and fled. Following the trail of blood, the hunter searched until he came upon a distant mountainside, and in a field slightly apart from it, he found a burial mound (塚). The creature had hidden itself inside. Before the mound stood a divine woman (神女), who beckoned to the hunter. When he approached with his bow at the ready, the divine woman showed no sign of fear and spoke: "What you have shot is a demon (鬼) that has long dwelt in this mound. I was taken captive by this demon and have lived in this mound for many years. You must shoot this demon dead." The hunter gathered brushwood from the surroundings, placed it at the entrance to the mound, set it alight, and burned the creature to death. Afterward, he took the divine woman home and they lived together for three years. The hunter grew prosperous and they had one child. One day, the man went out briefly on some errand, and in that short time the woman disappeared. Weeping in grief, he searched for her, but could not discover where she had gone. Then even the child disappeared. As his sorrow deepened, he looked at the place where the woman had always sat, and found written there: "At the foot of Mount Miwa — the gate where cedars stand." Following this clue, he traveled to Yamato Province and visited the shrine of the great deity of Miwa (三輪明神), praying to be reunited with the woman. At that, the sacred doors of the shrine opened, and she appeared before him. The child appeared as well. So deeply sincere was this man's devotion that— [*continued on the next page*]
