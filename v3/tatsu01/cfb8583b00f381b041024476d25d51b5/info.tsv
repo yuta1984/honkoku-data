@@ -44,7 +44,7 @@ filename	status	image
 043.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01038.tif/full/full/0/default.jpg
 044.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01039.tif/full/full/0/default.jpg
 045.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01040.tif/full/full/0/default.jpg
-046.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01041.tif/full/full/0/default.jpg
+046.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01041.tif/full/full/0/default.jpg
 047.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01042.tif/full/full/0/default.jpg
 048.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01043.tif/full/full/0/default.jpg
 049.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01044.tif/full/full/0/default.jpg
@@ -127,7 +127,7 @@ filename	status	image
 126.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01121.tif/full/full/0/default.jpg
 127.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01122.tif/full/full/0/default.jpg
 128.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01123.tif/full/full/0/default.jpg
-129.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01124.tif/full/full/0/default.jpg
+129.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01124.tif/full/full/0/default.jpg
 130.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01125.tif/full/full/0/default.jpg
 131.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01126.tif/full/full/0/default.jpg
 132.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01127.tif/full/full/0/default.jpg
@@ -145,8 +145,8 @@ filename	status	image
 144.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01139.tif/full/full/0/default.jpg
 145.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01140.tif/full/full/0/default.jpg
 146.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01141.tif/full/full/0/default.jpg
-147.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01142.tif/full/full/0/default.jpg
-148.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01143.tif/full/full/0/default.jpg
+147.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01142.tif/full/full/0/default.jpg
+148.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01143.tif/full/full/0/default.jpg
 149.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01144.tif/full/full/0/default.jpg
 150.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01145.tif/full/full/0/default.jpg
 151.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01146.tif/full/full/0/default.jpg
@@ -173,9 +173,9 @@ filename	status	image
 172.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01167.tif/full/full/0/default.jpg
 173.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01168.tif/full/full/0/default.jpg
 174.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01169.tif/full/full/0/default.jpg
-175.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01170.tif/full/full/0/default.jpg
+175.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01170.tif/full/full/0/default.jpg
 176.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01171.tif/full/full/0/default.jpg
-177.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01172.tif/full/full/0/default.jpg
+177.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01172.tif/full/full/0/default.jpg
 178.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01173.tif/full/full/0/default.jpg
 179.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01174.tif/full/full/0/default.jpg
 180.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01175.tif/full/full/0/default.jpg
@@ -282,7 +282,7 @@ filename	status	image
 281.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01276.tif/full/full/0/default.jpg
 282.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01277.tif/full/full/0/default.jpg
 283.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01278.tif/full/full/0/default.jpg
-284.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01279.tif/full/full/0/default.jpg
+284.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01279.tif/full/full/0/default.jpg
 285.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01280.tif/full/full/0/default.jpg
 286.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01281.tif/full/full/0/default.jpg
 287.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200013147/v4/NIIP/YA6-0260/YA6-0260-01282.tif/full/full/0/default.jpg

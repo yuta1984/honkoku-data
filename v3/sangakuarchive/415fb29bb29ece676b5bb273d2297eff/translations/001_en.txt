@@ -1,0 +1,24 @@
+○ On the Subject of the Sangaku Tablet Dedicated at Ogiku Inari Shrine, Shinjuku Post Town on the Nakasendō Highway
+
+**Problem 1:**
+As shown in the figure, suppose there exist two equal cones intersecting in a cross formation. Given the height of the cone and the diameter of the cone's base, what is the method for finding the perimeter of their intersection (the "交周," *kōshū*)?
+
+*Answer:* As shown to the left.
+
+*Method:* Divide the cube of half the cone's base diameter by the cone's height; subtract one (1) from the result; divide the cone's base diameter by this remainder to obtain the minor axis. Multiply by the oblique ratio (方斜率) to obtain the major axis. Apply the standard method to find the perimeter of the ellipse, which gives the perimeter of the intersection. This satisfies the problem.
+
+---
+
+**Problem 2:**
+As shown in the figure, inside a box there are several stacked spheres (*ruikyū*, shown as four spheres in the illustrative figure) and a spherical cap (*kyūketsu*) arranged in a continuous ring — that is, the spherical cap and each stacked sphere are mutually tangent to their neighbors, and also tangent to the front face and bottom face of the box. Given the diameter and sagitta (height) of the spherical cap, what is the method for finding the number of stacked spheres (where the first and last spheres do not overlap/intersect each other)?
+
+*Answer:* As shown to the left.
+
+*Method:* Subtract the sagitta from half the diameter of the spherical cap; square the remainder; divide by the product of the spherical cap's diameter and the sagitta; halve the result to obtain the value representing the square of the chord (*genmeki*). Take one (1) as the circle's diameter; apply the standard method to find the arc length (*kobai*); divide by π (if not evenly divisible, multiply accordingly) to obtain the number of stacked spheres. This satisfies the problem.
+
+---
+
+Disciple of Teacher Saitō:
+Yasuhara Kihachirō Chikakata, of Chokushigahara Village, Kami District, Musashi Province
+
+Eighth month of the year Mizunoto-U (癸卯), the fourteenth year of Tenpō [1843]

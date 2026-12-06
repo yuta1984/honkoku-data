@@ -1,0 +1,41 @@
+(Each row holds two dishes, one on the left and one on the right. They are given here row by row, left then right.)
+
+Row 1
+Left: Hōbō (gurnard). Opened, tail and head removed, grilled with a soy-sauce marinade (tsuke-yaki). Pepper (as accompaniment).
+Right: Hōbō. Opened, tail and head removed, sansho-miso dengaku.
+
+Row 2
+Left: Mebaru (rockfish). Opened; central bone removed; tail and head removed; tsuke-yaki. Sansho (as accompaniment).
+Right: Mebaru. Likewise, sansho-miso dengaku.
+
+Row 3
+Left: Itoyori (threadfin bream). Lightly dried (nama-boshi), salt-grilled.
+Right: Itoyori. Iri-tsuke (pan-roasted and glazed).
+
+Row 4
+Left: Itoyori. With thick starchy sauce (ankake); wasabi.
+Right: Itoyori. Wasabi miso, steamed in a wrapping.
+
+Row 5
+Left: Eso (lizardfish). Opened along the back, lightly dried.
+Right: Eso. Opened along the back, salt-grilled.
+
+Row 6
+Left: Eso. Bone-cut (hone-kiri), plain-grilled (shiro-yaki), sansho soy sauce.
+Right: Eso. Bone-cut and simmered, miso poured over.
+
+Row 7
+Left: Eso. Bone-cut, chili-pepper miso dengaku.
+Right: Boramullet (bora, grey mullet). Sansho-miso dengaku.
+
+Row 8
+Left: Bora. Sansho soy sauce, tsuke-yaki.
+Right: Bora. Plain-grilled, with butterbur-sprout miso (fuki-miso) poured over.
+
+Row 9
+Left: Bora. Steamed, with wasabi miso poured over.
+Right: Kamasu (barracuda). Lightly dried.
+
+Row 10
+Left: Kamasu. Tail and head removed, iri-tsuke.
+Right: Kamasu. Tail and head removed, salt-grilled.

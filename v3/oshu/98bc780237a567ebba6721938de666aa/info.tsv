@@ -1,4 +1,4 @@
 filename	status	image
-001.txt	default	https://khirin-a.rekihaku.ac.jp/iiif/2/shimoiizakake%2FC-01-022%2FC-01-022-001.tif/full/full/0/default.jpg
-002.txt	default	https://khirin-a.rekihaku.ac.jp/iiif/2/shimoiizakake%2FC-01-022%2FC-01-022-002.tif/full/full/0/default.jpg
-003.txt	default	https://khirin-a.rekihaku.ac.jp/iiif/2/shimoiizakake%2FC-01-022%2FC-01-022-003.tif/full/full/0/default.jpg
+001.txt	default	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=shimoiizakake/C-01-022/C-01-022-001.tif/info.json
+002.txt	default	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=shimoiizakake/C-01-022/C-01-022-002.tif/info.json
+003.txt	default	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=shimoiizakake/C-01-022/C-01-022-003.tif/info.json

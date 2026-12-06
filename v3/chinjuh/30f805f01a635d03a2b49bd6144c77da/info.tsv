@@ -74,9 +74,9 @@ filename	status	image
 073.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200005294/v4/image/110_0866/00000004/00000073.tif/full/full/0/default.jpg
 074.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200005294/v4/image/110_0866/00000004/00000074.tif/full/full/0/default.jpg
 075.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200005294/v4/image/110_0866/00000004/00000075.tif/full/full/0/default.jpg
-076.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200005294/v4/image/110_0866/00000004/00000076.tif/full/full/0/default.jpg
+076.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200005294/v4/image/110_0866/00000004/00000076.tif/full/full/0/default.jpg
 077.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200005294/v4/image/110_0866/00000004/00000077.tif/full/full/0/default.jpg
-078.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200005294/v4/image/110_0866/00000004/00000078.tif/full/full/0/default.jpg
+078.txt	completed	https://kokusho.nijl.ac.jp/api/iiif/200005294/v4/image/110_0866/00000004/00000078.tif/full/full/0/default.jpg
 079.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200005294/v4/image/110_0866/00000004/00000079.tif/full/full/0/default.jpg
 080.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200005294/v4/image/110_0866/00000004/00000080.tif/full/full/0/default.jpg
 081.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200005294/v4/image/110_0866/00000004/00000081.tif/full/full/0/default.jpg

@@ -1,32 +1,18 @@
 [Right folio]
 
-| **Precautions** | **Natural Smallpox** (*Tenkō-tō*) | **Human Variolation** (*Shū jin-tō*) | **Cowpox Vaccination** (*Shū gyū-tō*) |
-|---|---|---|---|
-| | Although there are various methods, medicines, and dietary regimens said to suppress smallpox, none of them have proven effective. | Attention must be paid to diet and medicine, as well as to extreme cold or intense heat, the very elderly, pregnant women, infants, newborns, and those who are teething. | Beyond ordinary health maintenance, there is nothing particular that requires attention. |
-
-| **Treatment** | **Natural Smallpox** | **Human Variolation** | **Cowpox Vaccination** |
-|---|---|---|---|
-| | Appropriate medical treatment is required both during and after the illness. | Medical care and careful convalescence are indispensable. | Medical treatment is not necessary. |
-
-| **Disfigurement** | **Natural Smallpox** | **Human Variolation** | **Cowpox Vaccination** |
-|---|---|---|---|
-| | Scars and blemishes form on the face and body, and in some cases the appearance is permanently disfigured. | In the occasional severe case, it is no different from natural smallpox. | No disfigurement is caused. |
-
-| **Sequelae (After-effects)** | **Natural Smallpox** | **Human Variolation** | **Cowpox Vaccination** |
-|---|---|---|---|
-| | Ulcers in various parts of the body, skin diseases, scrofula (*senbyō*), blindness, deafness, and others too numerous to list. | No different from natural smallpox, though the occurrence of such sequelae is rare. | Absolutely no after-effects whatsoever. |
+| Category | Natural Smallpox (Tenkō-tō) | Variolation (Tane-nintō) | Cowpox Vaccination (Tane-gyūtō) |
+|----------|-----------------------------|--------------------------|----------------------------------|
+| **Precautions** | Although various methods and medicaments to prevent or treat smallpox exist, none have proven effective. | Attention must be paid to diet, medicine, extreme cold and heat, the very elderly, pregnant women, infants, newborns, and those who are teething. | Beyond ordinary health maintenance, there is nothing requiring special attention. |
+| **Treatment** | Appropriate medical treatment is required both during and after the illness. | Medicine and careful nursing are indispensable. | No medical treatment is necessary. |
+| **Disfigurement** | Scars and blemishes form on the face and body, and in some cases deformity results. | If one happens to suffer a severe case, it is no different from natural smallpox. | No disfigurement results. |
+| **Sequelae (Residual Ailments)** | Ulcers in various parts of the body, skin diseases, scrofula, blindness, deafness, and others too numerous to count. | No different from natural smallpox; however, occurrence is rare. | Absolutely no sequelae whatsoever. |
 
 ---
 
 [Left folio]
 
-The *Gyūtō Shinsho* (New Book on Cowpox Vaccination) states: There is no calamity more severe than the poison of smallpox in laying waste to prosperous lands and slaughtering innocent people. It is entirely to Jenner's credit that he devised an effective strategy to eliminate this affliction of a thousand years. Who among those who look upon the records of the severe and deadly epidemic cases of that era could fail to be struck with shock and dread? Ah — his benevolence flows on through a hundred generations, and his celebrated name shines across ten thousand nations. How could one fail to engrave this in one's heart and render thanks?
+The *Gyūtō Shinsho* [New Book on Cowpox] states: There is no calamity that devastates a prosperous land and slaughters innocent people more grievously than the poison of smallpox. The person who devised a sound strategy against it and eliminated this affliction of a thousand years is none other than Jenner, solely through his achievements. Who among those who look upon the records of the dreadful and relentless epidemics of that era could fail to be struck with astonishment and terror? Ah — his beneficence flows through a hundred generations, and his honored name shines throughout all nations. How could one not engrave this upon one's heart and render deepest gratitude?
 
----
+**Question:** Why is it that variolation [human smallpox inoculation] transmits easily, while cowpox vaccination does not transmit at all?
 
-**Question:** Why is it that human variolation readily spreads contagion, while cowpox vaccination does not?
-
-**Answer:** The *Gyūtō Shinsho* states: Among all contagious diseases, human variolation is the most severe. Clothing… *(continues on the next page)*
-
-[Spine/Column text]
-Twenty-six
+**Answer:** The *Gyūtō Shinsho* states: Among all contagious diseases, human smallpox [variolation] is considered the most virulent. Clothing — (continues on the next page)

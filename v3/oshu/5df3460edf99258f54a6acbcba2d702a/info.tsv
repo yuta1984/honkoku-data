@@ -1,4 +1,4 @@
 filename	status	image
-001.txt	completed	https://khirin-a.rekihaku.ac.jp/iiif/2/yanagawadateke%2F10-16%2F10-16-001.tif/full/full/0/default.jpg
-002.txt	completed	https://khirin-a.rekihaku.ac.jp/iiif/2/yanagawadateke%2F10-16%2F10-16-002.tif/full/full/0/default.jpg
-003.txt	completed	https://khirin-a.rekihaku.ac.jp/iiif/2/yanagawadateke%2F10-16%2F10-16-003.tif/full/full/0/default.jpg
+001.txt	completed	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=yanagawadateke/10-16/10-16-001.tif/info.json
+002.txt	completed	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=yanagawadateke/10-16/10-16-002.tif/info.json
+003.txt	completed	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=yanagawadateke/10-16/10-16-003.tif/info.json

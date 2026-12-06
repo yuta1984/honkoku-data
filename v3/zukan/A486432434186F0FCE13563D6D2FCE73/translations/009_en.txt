@@ -1,63 +1,104 @@
-## Notes on Eel (*Unagi*)
+## Records Concerning Unagi (Eel)
 
-There is one theory that eels give birth to young through their mouths.
+---
 
-Observed at a sandy beach in Shinagawa, upon seeing an eel's burrow: When placed directly into fresh water, eels die. It is best to keep them out of water, or give them just a little. It is also said that eels carry eggs inside their swim bladders.
+### On the Reproduction of Eels
 
-Eel bones are used as feed for *shamo* (gamecocks) at the Hosokawa clan's residence. The head is simmered by a surgeon named Hachiya. The piece of meat with the head attached is called "*kama*"; it is blanched, cooked with daikon radish, and eaten.
+There is one theory that eels give birth to their young through their mouths.
 
-The eel caught at Choshi is mistakenly called "*iwashi*" (sardine). The fins at the sides of the mouth and those under the belly are red, and the skin color is poor. Those from Nishi-ura in Hitachi Province are good. An eel weighing over 170–180 *monme* (approx. 675 g) is called "*botsuka*" (a term from Satsuma and the river regions).
+This was observed by looking at an eel's burrow at the sandy shore of Shinagawa. If placed directly in fresh water, 〔the eel〕 dies. It should be kept with the water drained away, or with only a little water. It is also said that eels carry their eggs inside their swim bladders 〔though this remains uncertain〕.
+
+---
+
+### Uses and Culinary Notes on Eels
+
+Eel bones are used as feed for *shamo* (gamecocks) at the Hosokawa clan's residence. The head is said to be boiled and used 〔medicinally〕 at a surgeon's shop called Hachiya. The portion of flesh with the head still attached is called *kama*; it is parboiled, cooked with daikon radish, and eaten.
+
+The eel caught at Choshi is called *iwashi* 〔sardine〕 by some. The area around the snout, and the underside of the pectoral fins, is red, and the skin color is poor. Those from Nishiura in Hitachi Province are considered good.
+
+Eels weighing 170–180 *monme* (approx. 640–675 g) or more are called *botsuka* — a term used in Satsuma and Kawachi.
 
 Eels bore round holes in the sand.
 
 Eels from Sendai have tough flesh.
 
-Body colors of eel (*munagi*): Purple 〔marginal note: the finest color; this judgment is good〕; pale blue-green (*asagi*) 〔marginal note: upper-middle grade〕; deep pale blue-green 〔marginal note: upper-lower grade〕; black 〔marginal note: lower grade〕; yellow 〔marginal note: lowest grade〕.
+---
 
-Eels living in the Yodo (Yodo River area) are invariably good. Those living in still pools (*yodomi*) of rivers are good. Those living in currents (*se*) are inferior.
+### Quality Assessment by Body Color
 
-An eel with ears has a slender head and has scales.
+The ranking of eels by body color:
+- **Purple**: Finest quality. The region that prizes the eel for its elegant color is considered to have good judgment. 〔Note #4〕
+- **Pale blue-green (*asagi*)**: Upper–middle grade
+- **Deep blue-green**: Upper–lower grade
+- **Black**: Lower grade
+- **Yellow**: Lowest grade
+
+Eels living in the Yodo 〔River or pond〕 are invariably good. Those living in rapid currents are poor.
+
+Eels that have ear-like features have narrow heads and bear scales.
 
 ---
 
-When you change the water and let the eel dry out, it makes a sound from around its gills when it emerges from its burrow. This is not the eel crying out but is likely respiration.
+### On Eel Breathing and Sound
 
-*Datsuko* (#2) are juvenile eels. They come 〔downriver〕 in autumn. ○ Eels born in the Shibaura area are approximately seven *sun* (approx. 21 cm) in length.
-
-*Datsuko* (also called *Sōmengo*): Around the third month, just before the water begins to rise, or after muddy water has been pushed out, they travel in groups along the bank and can be scooped up with a bamboo basket (*zaru*) submerged in the water. They are whiter than eels and tinged faintly pink. When these creatures appear, flooding invariably follows. ○ The *datsu* of the Tone River are the same in form, color, and size as eels. Length is two to three *sun* (approx. 6–9 cm). They gather along the banks of deep areas in the seventh and eighth months. Delicious. Some say they are juvenile eels.
-
-Juvenile eels: called "*amiyu*." They climb up riverbanks. They are not tasty in miso soup. Eels are most plentiful in summer. They are caught using a technique called "*mehori*."
-
-Eels around Takanawa lose their oil in winter.
-
-The *datsuko* of the Tone River are the very smallest eels. Caught with nets in the eighth month of autumn. Delicious.
-
-Yellow eels have two black spots on their backs. 〔Some〕 are released into the Benten Pond of Zōjō-ji Temple.
+When one changes the water and leaves the eel out of water, drawing it from its burrow, there is a sound near the gills. This is not crying; it is likely breathing.
 
 ---
 
-The *sawa-unagi* (marsh/stream eel) does not enter salt water. It is more slender and long than the ordinary eel, has more oil, and tastes better. This is said by people from Tsukui.
+### Datsuko / Dacco — Eel Fry
 
-〔Also from Tsukui〕 Eels that live in mountain streams have fine heads. Those living in still ponds have fat, well-developed flesh.
+*Datsuko* are the young of eels. They arrive in autumn. 〔Note #2〕
 
-〔From Tsukui〕 Large ones living nearby reach about three *shaku* (approx. 90 cm) in length, with a girth about the size of a teacup. Their teeth are sharp inside their mouths, like those of *yamame* (masu trout). They sometimes bite people.
+○ Eels born at Shibaura grow to about seven *sun* (approx. 21 cm) in length.
 
-Large eels sometimes have something that resembles ears — slightly raised protrusions — 〔text breaks off here〕.
+There is something called *datsuko*, also known as *sōmengo* (lit. "sōmen noodle fry"). Around the third month, just before the river water is about to rise, or after floodwater has pushed through, they proceed in schools along the bank and are scooped up with a bamboo sieve held in the water. They are whiter than eels, with a faint pinkish tinge. When these creatures appear, the river invariably floods afterward.
 
----
+○ *Datsu* of the Tone River: The form and color are the same as eels. Length is two to three *sun* (approx. 6–9 cm). They gather along the banks of deep spots in the seventh and eighth months. The flavor is excellent. Some people say they are eel fry.
 
-In Osaka, around springtime, juvenile eels are eaten as "*ankake*" (food served with a thick, starchy sauce).
-
-Eels caught descending rivers in autumn have tough flesh, excessive oil, and are of poor quality.
-
-*Datsuko* are juvenile eels. They come 〔downriver〕 in autumn. *Tatsu* (also called *Sōmengo*): Around the third month, just before the water begins to rise, or after muddy water has been pushed out, they travel in groups along the bank and can be scooped up with bamboo baskets (*zaru*) submerged in the water. They are whiter than eels and faintly tinged pink. When these creatures appear, flooding invariably follows.
-
-The *datsu* of the Tone River are the same in form, color, and taste as eels. Length is two to three *sun* (approx. 6–9 cm). They gather along deep riverbank areas in the seventh and eighth months. Delicious. Some say they are juvenile eels.
-
-The juvenile eels of the Kinu River are called "*amiko*." They climb riverbanks. They are not tasty in miso soup.
+Eel fry are called *amiyū*. They climb up riverbanks. They are not tasty even made into miso soup. Eels are most abundant in summer. They are caught using a technique called *mehori*.
 
 ---
 
-When eels are caught in autumn, their flesh is tough, the oil is excessive, and they taste poor.
+### Eels at Takanawa in Winter
 
-〔Eels are〕 best in places where water is still. Even those who say the fish of Takanawa are good — this is because the water there is stagnant. Fish from places where the terrain forms a bay-like curve are good.
+The eels around Takanawa lose their oil in winter.
+
+The *datsuko* of the Tone River are the smallest of eels. They are caught by net in the eighth month of autumn. The flavor is excellent.
+
+A yellow eel with two black spots on its back: 〔one〕 has been released into the Benten Pond of Zōjōji Temple.
+
+---
+
+### Sawa-unagi (Stream Eel)
+
+The *sawa-unagi* does not enter salt water. It is slimmer and longer than the ordinary eel, contains more oil, and tastes better. This is said by people from Tsukui 〔Tsukui District, Sagami Province〕.
+
+〔The same source says〕 Eels found in mountain streams and ravines have firm heads. Those that grow in stagnant water have fat, rich flesh.
+
+The large ones living near here reach about three *shaku* (approx. 90 cm) in length. Their girth is about the size of a tea bowl. Inside the mouth are sharp teeth, like those of a *yamame* (landlocked trout). They sometimes bite people.
+
+Large eels have something that becomes like an ear — slightly raised 〔the text breaks off here〕.
+
+---
+
+### Eel Dishes in Osaka; Autumn Eels
+
+In Osaka in spring, the young of eels are prepared as *ankake* 〔a dish with thickened sauce〕 and eaten.
+
+Eels that descend rivers in autumn have tough flesh, much oil, and are considered poor quality.
+
+---
+
+### Datsuko (Repeated / Revised Entry)
+
+*Datsuko* are the young of eels. They arrive in autumn. *Tatsu* 〔or *datsu*〕 is another name for *sōmengo*. Around the third month, just before the water rises, or after floodwater has pushed through, they proceed in schools along the bank. They are scooped with a bamboo sieve held in the water. They are whiter than eels, with a faint pinkish tinge. When these creatures appear, flooding invariably follows.
+
+The *datsu* of the Tone River has the same form, color, and flavor as the eel. Length is two to three *sun* (approx. 6–9 cm). They gather along the banks of deep spots in the seventh and eighth months. The taste is excellent. Some say they are eel fry.
+
+The young of eels in the Kinugawa River are called *amiko*. They climb up the riverbanks. They are not tasty even made into miso soup.
+
+---
+
+### Ideal Fishing Spots for Eels — Summary
+
+When eels are caught in autumn, the flesh is tough and the oil is excessive, making them poor quality. During 〔the best season〕, eels from places where the water is still and calm are best. It is said that fish from within Takanawa are good precisely because the water there is calm. Fish from places where the terrain forms a bay or curved enclosure are of superior quality.
