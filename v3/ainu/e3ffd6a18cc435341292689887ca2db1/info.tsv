@@ -1,6 +1,6 @@
 filename	status	image
 001.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/300138948/v4/DSSH/DSSH-50020/DSSH-50020-00001.tif/full/full/0/default.jpg
-002.txt	editing	https://kokusho.nijl.ac.jp/api/iiif/300138948/v4/DSSH/DSSH-50020/DSSH-50020-00002.tif/full/full/0/default.jpg
+002.txt	default	https://kokusho.nijl.ac.jp/api/iiif/300138948/v4/DSSH/DSSH-50020/DSSH-50020-00002.tif/full/full/0/default.jpg
 003.txt	default	https://kokusho.nijl.ac.jp/api/iiif/300138948/v4/DSSH/DSSH-50020/DSSH-50020-00003.tif/full/full/0/default.jpg
 004.txt	default	https://kokusho.nijl.ac.jp/api/iiif/300138948/v4/DSSH/DSSH-50020/DSSH-50020-00004.tif/full/full/0/default.jpg
 005.txt	default	https://kokusho.nijl.ac.jp/api/iiif/300138948/v4/DSSH/DSSH-50020/DSSH-50020-00005.tif/full/full/0/default.jpg

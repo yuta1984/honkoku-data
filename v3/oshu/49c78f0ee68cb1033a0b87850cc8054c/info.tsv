@@ -1,6 +1,6 @@
 filename	status	image
 001.txt	default	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=yanagawadateke/16-02-20/16-02-20-001.tif/info.json
-002.txt	default	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=yanagawadateke/16-02-20/16-02-20-002.tif/info.json
+002.txt	completed	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=yanagawadateke/16-02-20/16-02-20-002.tif/info.json
 003.txt	default	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=yanagawadateke/16-02-20/16-02-20-003.tif/info.json
 004.txt	default	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=yanagawadateke/16-02-20/16-02-20-004.tif/info.json
 005.txt	default	https://iiif.rekihaku.ac.jp/fcgi-bin/iipsrv.fcgi?IIIF=yanagawadateke/16-02-20/16-02-20-005.tif/info.json

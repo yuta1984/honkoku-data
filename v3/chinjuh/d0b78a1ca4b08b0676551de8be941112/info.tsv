@@ -1,5 +1,5 @@
 filename	status	image
-001.txt	default	https://dl.ndl.go.jp/api/iiif/2539817/R0000001/full/full/0/default.jpg
+001.txt	completed	https://dl.ndl.go.jp/api/iiif/2539817/R0000001/full/full/0/default.jpg
 002.txt	default	https://dl.ndl.go.jp/api/iiif/2539817/R0000002/full/full/0/default.jpg
 003.txt	default	https://dl.ndl.go.jp/api/iiif/2539817/R0000003/full/full/0/default.jpg
 004.txt	default	https://dl.ndl.go.jp/api/iiif/2539817/R0000004/full/full/0/default.jpg
@@ -13,4 +13,4 @@ filename	status	image
 012.txt	default	https://dl.ndl.go.jp/api/iiif/2539817/R0000012/full/full/0/default.jpg
 013.txt	default	https://dl.ndl.go.jp/api/iiif/2539817/R0000013/full/full/0/default.jpg
 014.txt	default	https://dl.ndl.go.jp/api/iiif/2539817/R0000014/full/full/0/default.jpg
-015.txt	default	https://dl.ndl.go.jp/api/iiif/2539817/R0000015/full/full/0/default.jpg
+015.txt	completed	https://dl.ndl.go.jp/api/iiif/2539817/R0000015/full/full/0/default.jpg

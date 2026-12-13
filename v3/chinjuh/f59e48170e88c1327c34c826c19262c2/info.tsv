@@ -1,5 +1,5 @@
 filename	status	image
-001.txt	default	https://iiif.dl.itc.u-tokyo.ac.jp/iiif/katei/0006/00060001.tif/full/full/0/default.jpg
+001.txt	completed	https://iiif.dl.itc.u-tokyo.ac.jp/iiif/katei/0006/00060001.tif/full/full/0/default.jpg
 002.txt	default	https://iiif.dl.itc.u-tokyo.ac.jp/iiif/katei/0006/00060002.tif/full/full/0/default.jpg
 003.txt	default	https://iiif.dl.itc.u-tokyo.ac.jp/iiif/katei/0006/00060003.tif/full/full/0/default.jpg
 004.txt	default	https://iiif.dl.itc.u-tokyo.ac.jp/iiif/katei/0006/00060004.tif/full/full/0/default.jpg
@@ -41,4 +41,4 @@ filename	status	image
 040.txt	default	https://iiif.dl.itc.u-tokyo.ac.jp/iiif/katei/0006/00060040.tif/full/full/0/default.jpg
 041.txt	default	https://iiif.dl.itc.u-tokyo.ac.jp/iiif/katei/0006/00060041.tif/full/full/0/default.jpg
 042.txt	default	https://iiif.dl.itc.u-tokyo.ac.jp/iiif/katei/0006/00060042.tif/full/full/0/default.jpg
-043.txt	default	https://iiif.dl.itc.u-tokyo.ac.jp/iiif/katei/0006/00060043.tif/full/full/0/default.jpg
+043.txt	completed	https://iiif.dl.itc.u-tokyo.ac.jp/iiif/katei/0006/00060043.tif/full/full/0/default.jpg

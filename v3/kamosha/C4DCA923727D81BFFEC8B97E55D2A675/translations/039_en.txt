@@ -1,0 +1,27 @@
+(The prefixes at the start of each line, such as "五一" and "九一", are kept as in the original; the top digit is written in red. Quantities are given in koku, to, sho, go, shaku and sai, with modern numerals.)
+
+5-1: 5 koku 7 to 2 sho 9 go 6 shaku — Kiyomi (清海)
+5-1: 5 koku 7 to 2 sho 2 go 2 shaku — △Motokiyo (元清), Ujitane (氏胤) (noted "appointment replaced") [△ in red]
+9-1: 5 koku 6 to 9 sho 1 go 2 shaku — Akiaki (斐顕), Kaho (价保) [sideline beside 斐顕]
+9-1: 5 koku 6 to 7 sho 4 go 2 shaku — △Suetaka (季孝) (red note: "appointed to office"), Hikiyo (比清) [△ in red]
+
+(Interlinear note: including a surplus of 2 to)
+5-1: 5 koku 6 to 5 sho 5 go 3 shaku 4 sai — Toshiaki (俊顕)
+7-1: 5 koku 6 to 3 sho 5 go — Suekō (季康), Chisei (致清) [sideline beside 季康]
+9-1: 5 koku 5 to 8 sho 5 go 8 shaku — ●aki (●顕) (noted "shikae-ate"), Tomiyasu (富保), Yumi (弓)
+10-1: 5 koku 5 to 1 sho 4 go 8 shaku — Enaki (演顕) (note "shikae-ate" attached to 演)
+7-1: 5 koku 4 to 9 sho 6 go — Akihiro (顕廣)
+3-1: 5 koku 4 to 5 sho 9 go 2 shaku — Kiyoe (清得) (note "shikae-ate" attached to 清), Mitsukiyo (盈清) [sideline beside 清得]
+
+3-1: 5 koku 4 to 4 sho 7 go 8 shaku 1 sai — Nobuyasu (宣保), Masaaki (当顕), Yasuuke (保受) [red sideline beside 宣保; ￮ in red]
+5-1: 5 koku 4 to 3 sho 8 go 3 shaku 2 sai — Tsunetate (経建), Tsunetsuchi (経土) [sideline beside 経建]
+5-1: 5 koku 4 to — Tsuneatsu (経敦) (note "shikae-ate" attached to 経), Toshishige (俊茂), Suezumi (季澄) [red sideline beside 経敦; ￮ in red]
+2-1: 5 koku 2 to 6 sho 2 go 8 shaku 8 sai — Ujihiro (氏啓), Yasutoki (保時), Akiho (顕穂) (red note "appointed to office"), Akitō (顕東), Harukiyo (治清) [red sidelines beside 氏啓 and 保時; ￮ in red]
+8-1: 5 koku 2 to 5 sho 7 shaku 8 sai — △Sueharu (季治), △Kazunao (萬直) (notes "shikae-ate" and "shikae"), Yasukata (保賢) [△ in red]
+9-1: 5 koku 2 to 4 sho 2 go 1 shaku 9 sai — △Suemasa (季昌), Akiaki (顕晃) (noted "appointment replaced"), Suemasa (季昌), Ujinori (氏徳), Kiyomasa (清雅) [red sideline beside 顕晃; sideline beside 季昌; △￮ in red]
+10-1: 5 koku 2 to 3 sho 9 go 3 shaku 5 sai — Yasunobu (保誠) (note "shikae-ate" attached to 保), Tsunekuni (経邦) [￮ in red]
+
+(Red note: commonly called "Kogane-menuki")
+1-1: 5 koku 1 to 3 sho 1 go 9 shaku 3 sai — Mitsutsune (光経), △Taji (多氏) (red note "appointed to office"), Haruuji (春氏), Suechika (季親) [red sidelines beside 光経 and 春氏; △ in red]
+7-1: 4 koku 8 to 3 sho 2 go 1 shaku — △Tomohira (誠平) (note "shikae-ate" attached to 誠), △Tsunehiro (経啓) (note "appointed to office"), Kiyomitsu (清光), Takekiyo (建清) [△￮ in red]
+6-1: 4 koku 7 to 7 go 7 shaku — Suetsugu (季続) (note "shikae-ate" attached to 季), △Kiyomasa (清雅), Suekō (季行) (note "shikae-ate" attached to 季) [red sideline beside 季続; △ in red]
