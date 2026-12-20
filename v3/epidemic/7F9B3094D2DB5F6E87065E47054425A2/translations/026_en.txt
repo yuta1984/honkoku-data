@@ -1,18 +1,36 @@
 [Right folio]
+(...the differences in difficulty and in harm and benefit) he compared and discussed, set them out in a chart, and published it to the world, thereby resolving the many doubts, guiding the multitudes of the ignorant, and leading them to abandon danger and take up safety. His earnestness was profound and thorough, leaving nothing unsaid.
 
-(Continuing from the previous page) — comparing and discussing [the differences], compiling them into a diagram and table, and publishing it to the world, in order to dispel the many doubts of the people, guide those who were blind [to the truth], and lead them to abandon what is dangerous and embrace what is safe. The depth of his care and consideration was complete and exhaustive.
+[Title]
+Discourse on the Relative Difficulty of the Three Poxes (Santō nan'i ben) (Interlinear note: Published by the secretary 伊福幾私 on the order of the head of the 応涅児 society.)
 
----
+[Table]
 
-**A Comparative Discussion of the Three Types of Smallpox** 〔Interlinear note: Published privately by the Secretary [Iefki / Privy Secretary], by order of the Director of the Jennerian Society.〕
+[Row: Symptoms]
+- Natural smallpox (tenkō-tō): It is a single contagious disease. Although there are occasionally mild cases, most are violent and painful, unbearably so. It first arose 1,200 years ago, and many of the people of the world have died of it.
+- Human-pox inoculation (shu jintō): It is contagious. Although, when inoculated with care, most cases are mild, there are sometimes cases that are fierce and painful, with dangerous and adverse symptoms. If it passes to another person, it is the same as natural smallpox, and some die.
+- Cowpox inoculation (shu gyūtō): It is not contagious and has never passed to another person. If it is inoculated, the course is always mild and safe, with decidedly no fear of danger; it guards against epidemic smallpox, and there is no second affliction.
 
-| Category | Natural Smallpox (Tenkō-tō) | Variolation (Tane-nintō) | Cowpox Vaccination (Tane-gyūtō) |
-|----------|-----------------------------|--------------------------|----------------------------------|
-| **Symptoms** | It is a contagious disease. Although there are occasionally mild cases, most are extremely violent, with suffering that cannot be endured. It first arose some twelve hundred years ago, and many people throughout the world have died because of it. | It is contagious. When administered with care, mild cases are common; however, there are occasional instances of severe suffering and dangerous or adverse reactions. When transmitted to others, it becomes the same as natural smallpox, and death may result. | It is not contagious and has never been transmitted to others. When administered, it is invariably mild and safe; there is absolutely no fear of danger, it prevents epidemic smallpox, and there is no recurrence. |
-| **Mortality** | One in six die. In London, three thousand die per year. In Prussia [Pritta-te], twenty-five thousand per year in a single country. | Roughly one in three hundred dies. In London, one in one hundred is lost. | Not a single person dies. |
-| **Danger** | One in three is brought into danger. | One in thirty to forty falls into danger. | Not a single person suffers a dangerous condition. |
-| **Pustulation** | Numerous pustules erupt across the entire body, producing such a foul odor that one cannot approach. | Largely the same as natural smallpox, though mild cases are more common. | Only a slight eruption occurs at the site of inoculation. |
-| **Time and Cost** | Varies depending on the severity of the case. | Somewhat less than natural smallpox. | The number of days required is very few, and there is no cost whatsoever. |
+[Left folio]
+[Row: Mortality]
+- Natural smallpox: One in six dies. In London, 3,000 die in a year; in the whole country of "Furittatai" (Britain), 25,000.
+- Human-pox: Generally one in 300 dies. In London, one in 100 is lost.
+- Cowpox: Not a single person dies.
+
+[Row: Danger]
+- Natural smallpox: One in three falls into danger.
+- Human-pox: One in thirty or forty falls into danger.
+- Cowpox: Not one has dangerous symptoms.
+
+[Row: Suppuration]
+- Natural smallpox: Numerous pustules break out over the whole body, and the foul stench is such that one cannot go near.
+- Human-pox: Generally the same as natural smallpox, though many cases are lighter.
+- Cowpox: It arises only slightly at the site of inoculation.
+
+[Row: Duration and expense]
+- Natural smallpox: Not the same; it varies with severity.
+- Human-pox: Somewhat less than natural smallpox.
+- Cowpox: The time required is very short, and there is no expense either.
 
 [Spine/Column text]
 Twenty-five

@@ -1,0 +1,41 @@
+[Folio 5, verso]
+
+Title: Survey Drawing
+
+Aza: Lot No. 69-43 Kō
+[Diagram using the triangulation (sansha) method]
+ Base: 4.0 (decimal part not written)
+ Height: 3.0 (same)
+ Product: 12.0 (same)
+ Area: divided by 2 = 6.0 (same)
+
+Aza: Lot No. 63-62
+[Diagram using the triangulation method]
+ Diagonal: 6.9
+ Perpendicular 1: 2.3
+ Perpendicular 2: 3.5
+ Product: 40.02
+ Area: divided by 2 = 20.01
+
+Aza: Lot No. 57-8-2
+[Diagram using the triangulation method]
+ Diagonal: 4.2
+ Perpendicular 1: 1.3
+ Perpendicular 2: 1.3
+ Product: 10.92
+ Area: divided by 2 = 5.46
+
+[Folio 6, recto]
+
+Title: Notification of Change of Land Category
+
+| Town/village | Ōaza | Aza / lot number | Former category | Current category | Grade or comparable parcel | Remarks |
+|---|---|---|---|---|---|---|
+| Kugisu Village | Taniuchi | 70-16-2 | Residential land (takuchi) | Moor/wasteland (genya) | 69-57 | (blank) |
+
+Taniuchi, Kugisu Village, Fugeshi District
+
+31 May, Meiji 43 (1910)
+Landowner: Ōkubo Seisaku
+
+To: The Head of Wajima Tax Office

@@ -1,0 +1,29 @@
+[Folio 6, verso]
+
+Title: Survey Drawing
+
+Aza: Lot No. 70-16-2
+[Diagram using the triangulation (sansha) method]
+ Diagonal: 12. (decimal part not written)
+ Perpendicular 1: 3.2
+ Perpendicular 2: 3.5
+ Product: 80.4
+ Area: divided by 2 = 40.2
+
+[Folio 7, recto]
+
+Title: Notification of Change of Land Category
+
+| Town/village | Ōaza | Aza / lot number | Former category | Current category | Grade or comparable parcel | Remarks |
+|---|---|---|---|---|---|---|
+| Kugisu Village | Taniuchi | 78-3 | Dry field (hata) | Paddy (ta) | 53-22 | (blank) |
+| (same) | (same) | 78-1 | Ditto | Ditto | Ditto | (blank) |
+| (same) | (same) | 53-31-1 | Ditto | Paddy (ta) | Ditto | (blank) |
+| (same) | (same) | 53-13-1 | Dry field (hata) | Residential land (takuchi) | 70-21 | (blank) |
+
+Taniuchi, Kugisu Village, Fugeshi District
+
+31 May, Meiji 43 (1910)
+Landowner: Iwasaki Kōhachi
+
+To: The Head of Wajima Tax Office

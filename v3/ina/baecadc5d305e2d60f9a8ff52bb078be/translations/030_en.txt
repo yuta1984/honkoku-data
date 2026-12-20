@@ -1,21 +1,23 @@
 [Left folio]
 
-　　　Memorandum
+Memorandum
 
-1. 1 bu [gold]　　　Monzaemon (Shimomo-machi district)
-1. 1 bu [gold]　　　Masahachi (same district)
-1. 1 bu [gold]　　　Umeji (Hokomochi-machi district)
-1. 1 bu [gold]　　　Jinzō (same district)
-1. 1 bu [gold]　　　Kichisaburō (Seri-machi district)
-1. 1 bu [gold]　　　Sakubei (Yokomachi district)
-1. 1 bu [gold]　　　Motojirō (apprentice of the same person [Sakubei])
-1. 1 bu [gold]　　　Isohachi (Shimomo-machi district, carried-over registration petition; guarantor: Mozaemon)
-1. 1 bu [gold]　　　Motoya (Honmachi district)
+- 1 bu in gold: Bunzaemon, Shimo-machi
+- 1 bu in gold: Masahachi, same town
+- 1 bu in gold: Umeya, Hokomochi-machi
+- 1 bu in gold: Jinzō, same town
+- 1 bu in gold: Kisaburō, Seri-machi
+- 1 bu in gold: Sakubei, Yokomachi
+- 1 bu in gold: Motojirō, Sakubei's apprentice
+  (This man was dismissed in the current Year of the Rat.)
+- 1 bu in gold: Isohachi, Shimo-machi
+  (He applied to take over the trade of Buzaemon.)
+- 1 bu in gold: Motoya, Hon-machi
+  (A petition to cease [the levy] was submitted in the 2nd month of the Year of the Rat.)
 
-　In the 2nd month of the year of the Rat, the formal petition was submitted.
-　Total: 2 ryō and 2 bu [gold]
+Total: 2 ryō 1 bu in gold
 
-The foregoing represents the settlement of accounts for the craftsmen's levy (*un'jō*) of this town, and it stands as stated above.
+The above is the result of our accounting of the levies collected from the various craftsmen of this town. Respectfully submitted.
 
-　　Year of the Boar　　Monthly duty officer
-　　12th month　　　　　Ikegami Riemon
+　　12th month of the Year of the Boar　　Monthly duty officer:
+　　　　　　　　　　Ikegami Riemon

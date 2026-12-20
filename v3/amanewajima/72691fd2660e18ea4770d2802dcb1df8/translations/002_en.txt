@@ -1,0 +1,30 @@
+[Folio 1, verso]
+
+Title: Survey Diagram
+
+Aza: Lot 60-45, Otsu (乙)
+
+[Diagram using the triangulation method]
+Diagonal (base line): 5.9
+Perpendicular 1: 1. (written as "一．", presumably 1.0)
+Perpendicular 2: 2.3
+Product: 19.47
+Area: after halving, 8.735 (the characters 「些除」 are probably a miswriting or misreading of 「半除」, "divide by half"; see notes)
+
+[Folio 2, recto]
+
+Title: Notification of Change of Land Category
+
+Town/village name: Kugui-su Village (鵠巣村)
+Ōaza name: Taniuchi (谷内)
+Aza / lot number: (Aza) 64-26
+Former land category: Dry field (hata)
+Current land category: Paddy field (ta)
+Grade or comparable parcel: 64-25
+Remarks: (blank)
+
+Taniuchi, Kugui-su Village, Fugeshi District
+31 May, Meiji 43 (1910)
+Landowner: Sugiyama Kōsaku (杦山幸作)
+
+To: The Head of Wajima Tax Office

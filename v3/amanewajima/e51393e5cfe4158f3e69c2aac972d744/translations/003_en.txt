@@ -1,0 +1,18 @@
+【Left leaf】
+(Attachment) Estimate
+
+Column headings: Name of material / Length (shaku) / Thickness (sun) / Width or diameter (sun) / Volume (koku) / Unit price (yen; the character 千 is also written) / Price (yen)
+
+| Material | Length (shaku) | Thickness (sun) | Width/diameter (sun) | Volume (koku) | Unit price (yen) | Price (yen) |
+|---|---|---|---|---|---|---|
+| Long posts (nagabashira) | 25 | (blank) | 5 | 3.75 | 1,800 | 6,750 |
+| Short posts (tanbashira) | 12 | (blank) | 5 | 12.60 | 1,200 | 15,120 |
+| Girths (dōsashi) | 28 | 15 | 6 | 20.16 | 3,850 | 77,616 |
+| Ditto (for 75 ken) | (written "75 ken's worth") | 6 | 6 | 16.20 | 1,200 | 19,440 |
+| Ceiling boards | 6 | written "2 bu, 3 chō" | (blank) | 60 ken's worth | (per 6-shaku piece) 150 | 9,000 |
+| Ceiling edge moldings (mawashibuchi) | (blank) | 2 | 2 | 70 ken's worth | (per piece) 200 | 6,600 |
+| Ceiling battens (tenjō-zao) | (blank) | 1.1 | 1.1 | 180 ken's worth | (per piece) 65 | 5,850 |
+| Second-floor rafters (taruki) | (180 ken's worth) | 4 | 2.5 | 10.80 | 1,000 | 10,800 |
+| Second-floor boards | (60 ken's worth) | 0.7 | (width) 5 | 12.60 | 1,000 | 12,600 |
+| Wainscot boards (koshi-ita) | (40 ken) | 0.6 | (width) 5 | 7.20 | 1,000 | 7,200 |
+| Lintels (kamoi) | (50 pieces) | 2 | (width) 4.5 | 2.70 | 1,200 | 3,240 |

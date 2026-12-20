@@ -1,0 +1,16 @@
+[Verso]
+(Attached sheet) Estimate
+
+Material name / Length (shaku) / Thickness (sun) / Diameter [or width] (sun) / Volume (koku) / Unit price (yen) / Price (yen)
+
+- Long posts: length 25 shaku; thickness not entered; 5 sun; volume 3.75 koku; unit price 1,800 yen; price 6,750 yen
+- Short posts: length 12 shaku; thickness not entered; 5 sun; volume 12.60 koku; unit price 1,200 yen; price 15,120 yen
+- Girths (dōsashi): length 28 shaku; thickness 15 sun; 6 sun; volume 20.16 koku; unit price 3,850 yen; price 77,616 yen
+- Ditto (girths): length (for 75 ken); thickness 6 sun; 6 sun; volume 16.20 koku; unit price 1,200 yen; price 19,440 yen
+- Ceiling boards: length 6 shaku; thickness (2 bu, 3 chō); not entered; for 60 ken; unit price (per 6-shaku piece) 150 yen; price 9,000 yen
+- Ceiling edge trim (mawari-buchi): length not entered; thickness 2 sun; 2 sun; for 70 ken; unit price (per piece) 200 yen; price 6,600 yen
+- Ceiling battens (tenjō-zao): length not entered; thickness 1.1 sun; 1.1 sun; for 180 ken; unit price (per piece) 65 yen; price 5,850 yen
+- Second-floor rafters: length (for 180 ken); thickness 4 sun; 2.5 sun; volume 10.80 koku; unit price 1,000 yen; price 10,800 yen
+- Second-floor boards: length (for 60 ken); thickness 0.7 sun; (width) 5 sun; volume 12.60 koku; unit price 1,000 yen; price 12,600 yen
+- Wainscot boards (koshi-ita): length (40 ken); thickness 0.6 sun; (width) 5 sun; volume 7.20 koku; unit price 1,000 yen; price 7,200 yen
+- Lintels (kamoi): length (50 pieces); thickness 2 sun; (width) 4.5 sun; volume 2.70 koku; unit price 1,200 yen; price 3,240 yen

@@ -1,0 +1,27 @@
+[Recto]
+(Continuation of the estimate table from the previous page; units are the same as before.)
+
+| Material | Length / quantity | Thickness | Diameter (width) | Volume | Unit price | Price |
+|---|---|---|---|---|---|---|
+| Sills (shikii) | (10 pieces) | 2 sun | (width) 4.5 sun | 0.54 koku | 1,200 yen | 648 yen |
+| Window frames | (for 15 locations) | – | – | 1.62 koku | 1,200 yen | 1,944 yen |
+| Wainscot base strips (habaki) | (for 70 ken) | 2 sun | (width) 5.5 sun | 7.80 koku | 1,200 yen | 9,360 yen |
+| Wainscot cap rails (koshi-ita kasa) | (for 70 ken) | – | – | 7.80 koku | 1,200 yen | 9,360 yen |
+| Window sashes (4-panel type; the original says "8-panel", see annotation) | 30 sets | – | – | – | – | 15,000 yen |
+| Ditto (4-panel type) | 16 sets | – | – | – | – | 5,200 yen |
+| Ditto (6-panel type) | 10 sets | – | – | – | – | 4,000 yen |
+| Eaves (noki) | (80 ken) | 2 sun | 1 sun | 0.90 koku | 1,700 yen | 1,500 yen |
+| Diagonal braces (sujikai) | (50 ken) | 3.5 sun | 2 sun | 2.10 koku | 1,200 yen | 2,550 yen |
+| Studs (mabashira) | (130 ken) | 2 sun | 1.5 sun | 2.80 koku | 1,200 yen | 3,360 yen |
+| Clapboard siding (shitamiita) | (30 tsubo) | – | – | 4.50 koku | 1,700 yen | 7,650 yen |
+| Walls | (70 tsubo) | – | – | – | 300 yen (per tsubo) | 21,000 yen |
+| Freight | (10 loads) | – | – | – | 1,200 yen (per load) | 12,000 yen |
+
+[Verso]
+(Column headings: Material / Length / Thickness / Diameter / Volume / Unit price / Price)
+
+| Item | Price |
+|---|---|
+| Labor | 58,750 yen |
+
+Total: 326,538 yen

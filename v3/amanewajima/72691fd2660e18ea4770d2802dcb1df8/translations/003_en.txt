@@ -1,0 +1,29 @@
+[Folio 2, verso]
+
+Title: Survey Diagram
+
+Aza: Lot No. 64-26
+
+[Diagram using the triangulation method]
+Base: 7.7
+Height: 3.3
+Product: 25.41
+Area: divided by two, 12.705 (the characters 「些除」 are probably a miswriting or misreading of 「二除」 or 「半除」; see notes)
+
+[Folio 3, recto]
+
+Title: Notification of Change of Land Category
+
+Town/village name: Kugui-su Village (鵠巣村)
+Ōaza name: Taniuchi (谷内)
+Aza / lot number: (Aza) 60-55-1, Kō (甲)
+Former land category: Building land (takuchi)
+Current land category: Dry field (hata)
+Grade or comparable parcel: 61-2
+Remarks: (blank)
+
+Taniuchi, Kugui-su Village, Fugeshi District
+31 May, Meiji 43 (1910)
+Landowner: Ujima Chūtarō (鵜島忠太郎)
+
+To: The Head of Wajima Tax Office

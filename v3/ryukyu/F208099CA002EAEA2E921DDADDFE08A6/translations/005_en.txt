@@ -1,0 +1,47 @@
+【Right leaf】
+Legend of the Symbols Used in the Map
+
+Regarding the outlines (square or round), coastlines, and the bends and straightness of routes for each province in this map: many maps of all Japan have circulated since ancient times. I closely examined those in my own collection, as well as the various maps expanded by gentlemen of recent times. Regardless of whether a province is large or small, wide or narrow, I put each on a single sheet. However, provinces such as Mutsu and Dewa required two or three sheets to be shown completely. Furthermore, within each province, and especially for Yamashiro and the neighbouring provinces, I personally examined in detail the bends of mountains and rivers, the distances of routes, and even the characters of place names. I exhausted my study and completed the additions. Nevertheless, since this concerns vast mountains and rivers and a great number of districts and villages, there must be many omissions, which lie beyond the reach of my poor wisdom. I only hope that gentlemen of later generations will supplement and correct it.
+○ The lengths of sea and land distances are omitted and not recorded.
+○ Village names are given in abbreviated characters or in katakana, and the character 村 (mura) is omitted throughout.
+
+【Symbols】
+Dotted line = district boundary. Double rectangle = district name. Thick double box = castle town. Double box = jin'ya (magistrate's or daimyo's administrative office). Circle = village. Circle with a dot = shinden (newly developed paddy land). Picture of a barrier = checkpoint (sekisho). Rectangle with chamfered corners = post station or market town. Plain rectangle = intermediate station or market town. Torii picture = Shinto shrine. House picture = Buddhist temple or hall. Solid line = road. Mountain picture = famous mountains, peaks, ranges. Double castle mark = old castle ruins. ▲ = famous places and historic sites. ● = port, boat landing, or ferry crossing. Dotted circle = hot spring. Water mark = lake. "ウ" = abbreviation of 浦 (bay/inlet). Inverted "V" = abbreviation of 嶋 (island). Mound picture = imperial mausoleum. Dash-dot broken line = sea route.
+Gen-ni-dō (probably Gengendō); written by Ryokuzan; copperplate engraving [seal].
+
+【Left leaf, front】
+○ Catalogue of district names, paddy acreage and rice yield (opening of the volume)
+
+○ Kinai (5 provinces)
+
+Yamashiro Province (upper-rank province, administers 8 districts; over 100 ri north to south)
+　Atago, Kadono, Otokuni, Kii, Uji, Kuse, Tsuzuki, Sōraku
+　Paddy area: 8,961 chō. Assessed yield (chigyōdaka): 216,070 koku.
+
+Yamato Province (upper-rank, 15 districts; over 100 ri north to south)
+　Soenokami, Soenoshimo, Heguri, Hirose, Kazuraki-kami, Kazuraki-shimo, Oshiumi, Uchi, Yoshino, Uda, Shikinokami, Shikinoshimo, Takechi, Tōchi, Yamanobe
+　Paddy area: 7,055 chō. Assessed yield: 444,030 koku.
+
+Kawachi Province (great province, 16 districts; two and a half days' journey east to west) (formerly 14 districts)
+　Nishikori, Ishikawa, Furuichi, Asuka, Ōagata, Takayasu, Kawachi, Sarara, Mamuta, Katano, Wakae, Shibukawa, Shiki, Tannan, Tanboku, Yakami
+　(Now added: the Tanhi portion of Yakami District has been divided into north and south.)
+　Paddy area: 10,957 chō. Assessed yield: 308,857 koku.
+
+Izumi Province (lower-rank, 4 districts; over 100 ri north to south) (formerly 3 districts)
+　Ōtori, Izumi, Hine, Sennan (Sennan District is a recent addition)
+　Paddy area: 4,126 chō. Assessed yield: 138,797 koku.
+
+Settsu Province (upper-rank, 12 districts; over 100 ri north to south) (formerly 13 districts)
+　Sumiyoshi, Nose, Higashinari, Nishinari, Shimagami, Shimoshima, Toyoshima, Kawabe, Muko, Ubara, Yabe, Arima
+　(Kudara District formerly existed but is now omitted.)
+　Paddy area: 16,537 chō. Assessed yield: 299,902 koku.
+
+○ Tōkaidō (15 provinces)
+
+Iga Province (lower-rank, 4 districts; one day's journey in each direction)
+　Ahai, Yamada, Iga, Nabari
+　Paddy area: 4,050 chō. Assessed yield: 99,554 koku.
+
+Ise Province (great province, 13 districts; over three days' journey north to south)
+　Kuwana, Inabe, Asake, Mie, Kawawa, Suzuka, Anoki (Anogi), Ano, Ichishi, Iitaka, Taki, Iino, Watarai
+　Paddy area: 19,024 chō. Assessed yield: 572,786 koku.

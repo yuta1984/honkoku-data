@@ -1,44 +1,48 @@
-Yuzuru-machi (Yuzuru District):
-　　Jinbei
-　　Genshichi
+[Right-hand leaf]
 
-Shimo-ichimachi (Lower First District):
-　　Heibei
-　　Ginjiro
-　　Isuke
-　　Tomoju
-　　Heibei
-　　Genemon
+Hokomochi-machi:
+　Nihei
+　Genshichi
 
-Kaeri-machi (Kaeri District):
-　　Wahei
-　　Tashichi
-　　Wahei
+Shimo-ichi-machi:
+　Heibei
+　Ginjirō
+　Isuke
+　Tomojū
+　Heibei
+　Gen'emon
 
-Fukuro-machi (Fukuro District):
-　　Kanegoro
-　　Hanemon
-　　Seizou
+Seri-machi:
+　Wahei
+　Tashichi
+　Wahei
 
-Shin-machi (New District):
-　　Yoshibei
-　　Iwataro
-　　Sakubei
-　　Kihachi
-　　Bunbei
+Fukuro-machi:
+　Kengorō
+　Han'emon
+　Seizō
 
-Yoko-machi (Yoko District):
-　　Sabei
-　　Ribei
-　　Kanemon
+Shin-machi:
+　Yohei
+　Iwatarō
+　Sakubei
+　Kihachi
+　Bunbei
 
-Shimizu-machi (Shimizu District):
-　　Sohachi
-　　Jikusuke
-　　Jushichi
-　　Sabei
+Yoko-machi:
+　Sahei
+　Rihei
+　Kan'emon
 
-Hon-machi (Main District):
-　　Rokubei
-　　Ribei
-　　Sobei
+Shimizu-machi:
+　Sōhachi
+　Jikusuke
+　Jūshichi
+　Sahei
+
+Hon-machi:
+　Rokubei
+　Rihei
+　Sōbei
+
+(The rest of the page is blank.)

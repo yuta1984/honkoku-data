@@ -1,15 +1,15 @@
-[Right folio]
-　Cost of the ship
-　　Total: 15 kan 539 monme 6 bu (of silver)
-　　Converted to gold: 239 ryō, 7 monme 7 rin
-　　　Rate: "per sai", 9 ryō and 43 monme 1 bu in ei (the notation of the exchange rate is unclear)
+【Right leaf】
+ Ship cost
+ Total: 15 kan 539 monme 6 bu (silver)
+ Converted to gold: 239 ryō, 7 monme 7 rin
+ (Rate: "per 才") 9 ryō, eiraku 43 monme 1 bu
 
-　　　　Section: Purchase of equipment and fittings
+ Section: Purchase of equipment
 
-[Left folio]
-　- 50 monme: Altar fittings and other items for the honzon (the ship's principal deity)
-　- 2 kan 40 monme: Jigusa, 120 kan in weight (at 17 monme per kan)
-　- 80 monme 8 bu: Two front flags (omote-hata)
-　- 842 monme 2 bu: Sail of 10 tan, 9 hiro in drop, of the same form; "242 me mawari, at 9 monme 3 bu 5 rin"
-　- 190 monme 4 bu 7 rin: Hōma "sōsō" (dried grass/straw), at 800 me per tan
-　- 170 monme: Two hinoki (cypress) ropes, 6 sun in circumference
+【Left leaf】
+- 50 monme: Equipment for the venerated principal image (the ship's tutelary deity)
+- 2 kan 40 monme: [illegible character] 120 kan in weight, at the rate of 17 monme per kan
+- 80 monme 8 bu: Two front banners
+- 842 monme 2 bu: Sail, 10 tan (bolts), hanging down 9 hiro, same form as before; 242 me in circumference (?), at an exchange rate of 9 monme 3.5 bu
+- 190 monme 4 bu 7 rin: Dried grass (?) for between the sails, 800 monme each per tan (bolt)
+- 170 monme: Two hinoki (cypress-bark) ropes, 6 sun in circumference

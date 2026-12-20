@@ -1,0 +1,12 @@
+[Left leaf]
+Notification of the Number of Plots with Changes
+
+Total: 1,439 plots
+Breakdown:
+- 207 plots: reclaimed land with no fixed (tax-exemption) term
+- 245 plots: land affected by map conversion (re-drawing of the maps)
+- 55 plots: incorporated into the main land
+- 302 plots: entered within the main land
+- 449 plots: omitted land (land missing from the registers and maps)
+- 37 plots: corrections of errors
+- 6 plots: splitting of plots that straddle a road

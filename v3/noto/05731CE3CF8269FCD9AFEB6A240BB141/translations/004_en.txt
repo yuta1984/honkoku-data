@@ -1,0 +1,17 @@
+[Right leaf]
+Same: Kurokawa Village; ditto: Nodera Village
+Same: Setomachi Village; ditto: Nakanuma Village
+Same: Futatsuya Village #1; ditto: Menden Village
+Same: Ōmikawajiri Village; ditto: Morishita Village
+Same: Natsuawa Village; ditto: Hachino Village
+Oshimizu Naka Estate: Tsuboyama Village; ditto: Masatomo Village
+Same: Kōyamachi Village; ditto: Higashima Village
+
+[Left leaf]
+Same: Otachi Village; ditto: Mikkaichi Village
+Same: Kamitade Village; ditto: Nakano Village
+Same: Ueda Village; ditto: Yamazaki Village
+Same: Hōdatsu Village; ditto: Kita-Kawajiri Village
+Same: Fuyuno Village; ditto: Higashino Village
+Oshimizu Kita Estate: Monzen Village; ditto: Kawara Village
+Same: Komede Village; ditto: Imahama Village

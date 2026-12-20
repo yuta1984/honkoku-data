@@ -1,0 +1,49 @@
+[Folio 4, verso]
+
+Title: Survey Diagram
+
+Aza: Lot No. 70-11, sub-lot 1
+
+[Diagram using the triangulation method]
+Diagonal: 10.0 (the transcription leaves the decimal digit blank)
+Perpendicular 1: 4.2
+Perpendicular 2: 4.2
+Product (diagonal × sum of the perpendiculars): 84.0
+Area: divided by two, 42.0
+
+[Folio 5, recto]
+
+Title: Notification of Change of Land Category
+
+(Table entries)
+
+Row 1
+Town/village name: Kugui-su Village (鵠巣村)
+Ōaza name: Taniuchi (谷内)
+Aza / lot number: 69-43, Kō (甲)
+Former land category: Dry field (hata)
+Current land category: Paddy field (den)
+Grade or comparable parcel: 69-42, Kō
+Remarks: (blank)
+
+Row 2
+Town/village and ōaza names: (same as above)
+Aza / lot number: 63-62
+Former land category: Building land (takuchi)
+Current land category: Dry field (hata)
+Grade or comparable parcel: 63-24
+Remarks: (blank)
+
+Row 3
+Town/village and ōaza names: (same as above)
+Aza / lot number: 57-8-2
+Former land category: Dry field (hata)
+Current land category: Paddy field (den)
+Grade or comparable parcel: 57-7-Kō
+Remarks: (blank)
+
+Taniuchi, Kugui-su Village, Fugeshi District
+31 May, Meiji 43 (1910)
+Landowner: Senba Hyōzō (千場兵藏)
+
+To: The Head of Wajima Tax Office

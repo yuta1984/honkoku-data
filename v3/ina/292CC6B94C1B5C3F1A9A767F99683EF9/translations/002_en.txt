@@ -1,9 +1,6 @@
-[Right folio]: Blank page
+[Right leaf] Blank page
 
-[Left folio]:
-
+[Left leaf]
 Regulations
-
-Article 1: Now that permission has been granted for woodcutters to enter the mountain as requested, all due care must be taken, and it is strictly prohibited to allow persons of unknown origin or those of bad character and misconduct to remain (on the mountain).
-
-Article 2: It is strictly forbidden to enter any part of the mountain outside of the contracted and designated areas that have not been included in the contract.
+1. Since the sawyers' petition to enter the mountain has now been heard and approved as requested, take thorough care. Do not keep in your employ anyone whose origin or background is unknown, anyone belonging to a band of ruffians, or anyone who is suspicious.
+2. Fell timber only at the designated places within the contracted mountain. Never enter the mountain at any place that is not covered by your contract.

@@ -1,24 +1,37 @@
 【Right folio】
 
-　　　Memorandum
+Memorandum
 
-One: 1 bu [gold] —ほこもち-machi district, Cooper: Aji
-One: 1 bu — Same district, Same [cooper]: Yohei
-One: 1 bu — Shimosato-machi district, Apprentice of Takeshichi, Same [cooper]: Zentarō
-One: 1 bu — Shimomo-machi district, Same [cooper]: Monzaemon
-One: 1 bu — Same district, Same [cooper]: Kichitarō
-One: 1 bu — Fukuro-machi district, Same [cooper]: Kihei
-One: 2 shu [gold] — Same district, Same [cooper]: Tōzaemon
-　　　　　　　(half-rate artisan)
-One: 1 bu — Shimizu-machi district, Same [cooper]: Jinpachi
-One: 1 bu ◯ — Seri-machi district, Guaranteed by Musashi, Same [cooper]: Rihei
-　　　　　　　[Note: 5th month of the Year of the Snake — petition from Jioka [?] village — officially resolved ■]
-One: 1 bu — Yoko-machi district, Sakubei
-One: 1 bu — Apprentice of the same person: Yoshizō
-One: 1 bu — Seri-machi district, Stonemason: Ichibei
-One: 1 bu — Shimosato-machi district, Apprentice of Takeshichi, Cooper: Seigōrō
-One: 1 bu — Apprentice of the same person, Cooper: Matsujirō [文]
+One: 1 bu in gold — Hokomochi-machi district, cooper, Umeji
 
-Total: 1 ryō, 1 bu, 2 shu [gold]
+One: 1 bu in gold — Same district, cooper (same trade), Yohei
 
-The above represents the collected tax assessment (un'jō) for all artisans of this town, calculated as stated. Respectfully submitted.
+One: 1 bu in gold — Shimosato-machi district, cooper (same trade), Zentarō, apprentice of Bushichi
+
+One: 1 bu in gold — Shimomo-machi district, cooper (same trade), Monzaemon
+
+One: 1 bu in gold — Same district, cooper (same trade), Kichitarō
+
+One: 1 bu in gold — Fukuro-machi district, cooper (same trade), Kihei
+
+One: 2 shu in gold — Same district, cooper (same trade), Tōzaemon
+　　(half-time worker [hence half rate])
+
+One: 1 bu in gold — Shimizu-machi district, cooper (same trade), Toyohachi
+
+One: 1 bu in gold — Seri-machi district, cooper (same trade), Rihei, under the guarantee of Musashi
+　　(His petition to return to his home village in the 5th month of the Year of the Snake was granted.)
+
+One: 1 bu in gold — Yoko-machi district, Sakubei
+
+One: 1 bu in gold — Apprentice of the same person, Torazō
+
+One: 1 bu in gold — Seri-machi district, stonemason, Ichiemon
+
+One: 1 bu in gold — Shimosato-machi district, cooper, Asagorō, apprentice of Bushichi
+
+One: 1 bu in gold — Apprentice of the same person, cooper, Matsu(mata)jirō
+
+Total: 3 ryō, 1 bu, 2 shu in gold
+
+The above is the result of collecting and calculating the unjo (business tax) from the various artisans of this town. Respectfully submitted.

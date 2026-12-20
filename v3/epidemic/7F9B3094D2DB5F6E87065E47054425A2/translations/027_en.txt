@@ -1,18 +1,30 @@
 [Right folio]
+[Row: Precautions]
+- Natural smallpox: Although various methods, medicines, and diets for "lightening the pox" are claimed, none has ever been shown to be effective.
+- Human-pox inoculation: One must take care regarding food and medicine, severe cold and extreme heat, the very old, pregnant women, children, newborn infants, and the period of teething.
+- Cowpox inoculation: Apart from taking ordinary care of one's health, there is nothing to be cautious about.
 
-| Category | Natural Smallpox (Tenkō-tō) | Variolation (Tane-nintō) | Cowpox Vaccination (Tane-gyūtō) |
-|----------|-----------------------------|--------------------------|----------------------------------|
-| **Precautions** | Although various methods and medicaments to prevent or treat smallpox exist, none have proven effective. | Attention must be paid to diet, medicine, extreme cold and heat, the very elderly, pregnant women, infants, newborns, and those who are teething. | Beyond ordinary health maintenance, there is nothing requiring special attention. |
-| **Treatment** | Appropriate medical treatment is required both during and after the illness. | Medicine and careful nursing are indispensable. | No medical treatment is necessary. |
-| **Disfigurement** | Scars and blemishes form on the face and body, and in some cases deformity results. | If one happens to suffer a severe case, it is no different from natural smallpox. | No disfigurement results. |
-| **Sequelae (Residual Ailments)** | Ulcers in various parts of the body, skin diseases, scrofula, blindness, deafness, and others too numerous to count. | No different from natural smallpox; however, occurrence is rare. | Absolutely no sequelae whatsoever. |
+[Row: Treatment]
+- Natural smallpox: Appropriate medical treatment is required both during and after the illness.
+- Human-pox: Medicines, treatment, and nursing care are indispensable.
+- Cowpox: It is fine to use no medicine at all.
 
----
+[Row: Disfigurement]
+- Natural smallpox: Scars and blotches form on the face and the whole body, or the body is deformed.
+- Human-pox: If one happens to meet with a dangerous case, it is no different from natural smallpox.
+- Cowpox: It never leaves one disfigured.
+
+[Row: Aftereffects]
+- Natural smallpox: Ulcers in various parts, skin diseases, scrofula, blindness, deafness, and others too many to count.
+- Human-pox: No different from natural smallpox, but it occurs rarely.
+- Cowpox: No aftereffects whatsoever.
 
 [Left folio]
+The *Gyūtō shinsho* says: No calamity lays waste a rich land and slaughters innocent people more terribly than the smallpox poison. That someone devised an excellent remedy for it and eliminated a scourge of a thousand years is entirely the achievement of Jenner. Who, on seeing the records of the dangerous and malignant cases prevalent this year, would not be startled and chilled to the heart? Ah, his benefit flows down a hundred generations and his fame shines through ten thousand countries. How could one fail to engrave it on one's heart and give thanks?
 
-The *Gyūtō Shinsho* [New Book on Cowpox] states: There is no calamity that devastates a prosperous land and slaughters innocent people more grievously than the poison of smallpox. The person who devised a sound strategy against it and eliminated this affliction of a thousand years is none other than Jenner, solely through his achievements. Who among those who look upon the records of the dreadful and relentless epidemics of that era could fail to be struck with astonishment and terror? Ah — his beneficence flows through a hundred generations, and his honored name shines throughout all nations. How could one not engrave this upon one's heart and render deepest gratitude?
+Question: Human pox spreads readily, whereas cowpox does not spread. Why is that?
 
-**Question:** Why is it that variolation [human smallpox inoculation] transmits easily, while cowpox vaccination does not transmit at all?
+Answer: The *Gyūtō shinsho* says: Human pox is the most severe of all contagious diseases. Clothing (the text continues on the next page)...
 
-**Answer:** The *Gyūtō Shinsho* states: Among all contagious diseases, human smallpox [variolation] is considered the most virulent. Clothing — (continues on the next page)
+[Spine/Column text]
+Twenty-six

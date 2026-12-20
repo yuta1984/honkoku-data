@@ -1,7 +1,7 @@
 filename	status	image
-001.txt	initiated	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-001.tif/full/full/0/default.jpg
-002.txt	initiated	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-002.tif/full/full/0/default.jpg
-003.txt	initiated	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-003.tif/full/full/0/default.jpg
+001.txt	completed	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-001.tif/full/full/0/default.jpg
+002.txt	completed	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-002.tif/full/full/0/default.jpg
+003.txt	completed	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-003.tif/full/full/0/default.jpg
 004.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-004.tif/full/full/0/default.jpg
 005.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-005.tif/full/full/0/default.jpg
 006.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-006.tif/full/full/0/default.jpg
@@ -19,7 +19,7 @@ filename	status	image
 018.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-018.tif/full/full/0/default.jpg
 019.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-019.tif/full/full/0/default.jpg
 020.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-020.tif/full/full/0/default.jpg
-021.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-021.tif/full/full/0/default.jpg
+021.txt	completed	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-021.tif/full/full/0/default.jpg
 022.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-022.tif/full/full/0/default.jpg
 023.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-023.tif/full/full/0/default.jpg
 024.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-024.tif/full/full/0/default.jpg
@@ -110,11 +110,11 @@ filename	status	image
 109.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-109.tif/full/full/0/default.jpg
 110.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-110.tif/full/full/0/default.jpg
 111.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-111.tif/full/full/0/default.jpg
-112.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-112.tif/full/full/0/default.jpg
+112.txt	completed	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-112.tif/full/full/0/default.jpg
 113.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-113.tif/full/full/0/default.jpg
 114.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-114.tif/full/full/0/default.jpg
 115.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-115.tif/full/full/0/default.jpg
 116.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-116.tif/full/full/0/default.jpg
-117.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-117.tif/full/full/0/default.jpg
-118.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-118.tif/full/full/0/default.jpg
-119.txt	default	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-119.tif/full/full/0/default.jpg
+117.txt	completed	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-117.tif/full/full/0/default.jpg
+118.txt	completed	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-118.tif/full/full/0/default.jpg
+119.txt	completed	https://ourarchives.amane-project.jp/iipsrv/iipsrv.fcgi?IIIF=/img/ina/ikegami/ikegami01-164-01/ikegami01-164-01-119.tif/full/full/0/default.jpg

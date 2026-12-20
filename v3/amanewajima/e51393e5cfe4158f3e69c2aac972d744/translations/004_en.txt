@@ -1,0 +1,27 @@
+【Right leaf】
+
+| Material | Length | Thickness (sun) | Width/diameter (sun) | Volume (koku) | Unit price (yen) | Price (yen) |
+|---|---|---|---|---|---|---|
+| Sills (shikii) | (10 pieces) | 2 | (width) 4.5 | 0.54 | 1,200 | 648 |
+| Window frames | (for 15 locations) | (blank) | (blank) | 1.62 | 1,200 | 1,944 |
+| Wainscot baseboards (koshi-ita habaki) | (70 ken's worth) | 2 | (width) 5.5 | 7.80 | 1,200 | 9,360 |
+| Wainscot cap rails (koshi-ita kasa) | (70 ken's worth) | (blank) | (blank) | 7.80 | 1,200 | 9,360 |
+| Window sashes (madoto) | 8-pane type | 30 pieces | | | | 15,000 |
+| Ditto | 4-pane type | 16 pieces | | | | 5,200 |
+| Ditto | 6-pane type | 10 pieces | | | | 4,000 |
+| Eaves (noki) | (80 ken) | 2 | 1 | 0.90 | 1,700 | 1,500 |
+| Diagonal braces (sujikai) | (50 ken) | 3.5 | 2 | 2.10 | 1,200 | 2,550 |
+| Studs (mabashira) | (130 ken) | 2 | 1.5 | 2.80 | 1,200 | 3,360 |
+| Clapboard siding (shitami-ita) | (30 tsubo) | | | 4.50 | 1,700 | 7,650 |
+| Walls | (70 tsubo) | | | | (per tsubo) 300 | 21,000 |
+| Freight | (10 loads) | | | | (per load) 1,200 | 12,000 |
+
+【Left leaf】
+
+(Column headings repeated: Material / Length / Thickness / Width-diameter / Volume / Unit price / Price)
+
+| Material | Price (yen) |
+|---|---|
+| Labor (kōchin) | 58,750 |
+
+Total: 326,538 yen

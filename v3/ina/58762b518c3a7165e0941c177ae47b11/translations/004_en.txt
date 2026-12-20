@@ -1,0 +1,10 @@
+[Right leaf]
+Item: 1 shu in gold — Hikozaemon
+Item: 1 shu in gold — Kanzaemon
+Item: 1 bu and 2 shu in gold — Denzaemon
+Item: 1 bu in gold — Jinzaemon
+[Left leaf]
+Item: 1 bu in gold — Magozaemon
+Item: 1 bu in gold — Santarō
+Item: 1 bu in gold — Tamizō
+Item: 3 shu in gold — Kanjūrō
