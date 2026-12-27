@@ -1,0 +1,16 @@
+[Right-hand leaf]
+
+Item: Frontage 3 ken 2 shaku 5 sun;
+depth 22 ken. [Seal] Laborer service (jinsoku): half-duty. Yoshidaya Jirōemon (seal).
+
+Item: Frontage 2 ken 3 shaku 5 sun;
+depth 22 ken 3 shaku. [Seal] Laborer service: half-duty. Yoshidaya Kihē (seal).
+
+[Left-hand leaf]
+
+Item: Frontage 2 ken 3 shaku 5 sun;
+depth 22 ken 3 shaku. [Seal] Laborer service: half-duty. Komatsuya Kihē (seal).
+ Ichōya Jūzaburō (seal)
+
+Item: Frontage 6 ken 4 shaku;
+depth 6 ken. [Seal] Laborer service: 1 bu 6 rin 6 mō. Kamiya Jihē (seal).

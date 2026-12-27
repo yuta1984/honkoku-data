@@ -1,0 +1,23 @@
+Item: 1 telephone
+Item: 1 telegraph　　Yamashita Shōsaku
+　Amount: 8 sen
+
+Item: 2 telephones
+Item: 3 telegraphs　　Kamei Kyōhei
+　Amount: 20 sen
+
+Item: 3 telephones　　Yamazaki Ryōmatsu
+　Amount: 12 sen
+Total: 40 sen
+
+Item: 1 telephone
+Item: 1 telegraph　　Iwashita Matsutarō
+　Amount: 8 sen
+
+Item: 1 telegraph
+Item: 1 telephone　　Shuto Eitarō
+　Amount: 8 sen
+
+Item: 2 telegraphs　　Makita Zenzō
+　Amount: 4 sen
+Subtotal: 20 sen

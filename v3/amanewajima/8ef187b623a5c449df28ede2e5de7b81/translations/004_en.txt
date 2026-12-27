@@ -1,0 +1,33 @@
+One: 1 telephone line
+One: 1 telegraph line — Ikeda Kisuke
+　Amount: 8 sen
+
+One: 1 telephone line
+One: 1 telegraph line — Ushima Chūtarō
+　Amount: 8 sen
+
+One: 2 telephone lines
+One: 3 telegraph lines — Hoshiba Kizō
+　Amount: 20 sen
+
+One: 1 telephone line
+One: 2 telegraph lines — Yachie Yūtarō
+　Amount: 12 sen
+
+One: 1 telephone line — Yamashita Ishitarō
+　Amount: 4 sen
+
+One: 1 telephone line — Yamashita Motoyuki
+　Amount: 4 sen
+
+One: 1 telephone line — Taka Chūjirō
+　Amount: 4 sen
+
+One: 1 telephone line — Nakata Heitarō
+　Amount: 4 sen
+
+One: 1 telephone line — Sugiyama Kōsaku
+(No amount is written.)
+
+Total 《interlinear note: 37》
+　1 yen 52 sen

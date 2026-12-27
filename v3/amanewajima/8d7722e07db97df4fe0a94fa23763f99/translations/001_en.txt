@@ -1,0 +1,37 @@
+[Unit prices in the margin]
+- Successful reclamation (including unreported reclamation): 50 sen
+- Abandonment of reclamation: 20 sen
+- Change of land category (chimoku): 50 sen
+- Change of land type (chirui): 35 sen
+- Division: 40 sen
+- Merger: 20 sen
+- Attainment of tax exemption: 30 sen
+
+[Table]
+The columns are: Reclamation completed / Reclamation abandoned / Change of land category / Change of land type / Division / Merger / Tax exemption attained / Total / Name.
+
+1. Iwasaki Kōhachi (Iwasaki Sakari): reclamation completed (unreported), 2 parcels, 1 yen; reclamation abandoned, 2 parcels, 40 sen; land category change, 4 parcels (the original reads "王"), 2 yen; land type change, 2 parcels, 70 sen; merger, 1 parcel, 20 sen. Total 4,300.
+2. Iwasaki Shie: reclamation completed, 1 parcel, 50 sen; land type change, 1 parcel, 35 sen. Total 850.
+3. Iwasaki Senjirō: reclamation completed, 1 parcel, 50 sen; division, 1 parcel, 40 sen. Total 900.
+4. Kamei Kyōhei: land type change, 2 parcels, 70 sen. A "〇" mark appears in the division column. Total 700.
+5. Iwasaki Tomokichi: reclamation completed, 1 parcel, 50 sen. Total 500.
+6. Hashiride Tomokichi: reclamation completed, 1 parcel (marked "〇"). No amount or total is given.
+7. Higashi Kōemon: reclamation completed, 1 parcel, 50 sen. Total 500.
+8. Iwata Ryūzō: reclamation completed, 1 parcel, 50 sen. Total 500.
+9. Tokuda Hikoemon (Hikojūrō): reclamation completed (unreported), 2 parcels, 1 yen; land category change, 1 parcel, 50 sen; tax exemption attained, 1 parcel, 30 sen. Total 1,800.
+10. Kaneda Eimatsu: reclamation completed, 1 parcel, 50 sen. Total 500.
+11. Tsuchida Sakujirō: reclamation completed, 1 parcel, 50 sen. Total 500.
+
+(Double ruled line)
+
+12. Washigatake Kazumasa: reclamation completed, 2 parcels, 1 yen. Total 1,000.
+13. Washigatake Masumi: reclamation completed, 1 parcel, 50 sen; division, 1 parcel, 40 sen. Total 900.
+14. Mizuyachi Ginjirō (Kihachi): reclamation completed, 1 parcel, 50 sen; land category change, 1 parcel, 50 sen. Total 1,000.
+15. Yamaguchi Ryūsaku: reclamation completed, 1 parcel, 50 sen. Total 500.
+16. Maeda Otojirō: reclamation completed, 1 parcel, 50 sen. Total 500.
+17. Maeda Taichi: land type change, 5 parcels, 1 yen 75 sen. Total 1,750.
+18. Nakamura Mankichirō: reclamation completed, 1 parcel, 50 sen. Total [500] (boxed).
+19. Shintani Iwazō: reclamation completed, 2 parcels, 1 yen. Total [1,000] (boxed).
+20. Iwasaka Genjirō: reclamation completed, 1 parcel (marked "〇"). No amount or total is given.
+21. Hoba Matsugorō: reclamation completed, 1 parcel (marked "〇"). No amount or total is given.
+22. Nakata Heitarō: land type change, 2 parcels, 70 sen; tax exemption attained, 1 parcel, 30 sen. Total [1,000] (boxed).

@@ -78,9 +78,9 @@ filename	status	image
 077.txt	initiated	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F077.tif/info.json
 078.txt	initiated	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F078.tif/info.json
 079.txt	initiated	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F079.tif/info.json
-080.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F080.tif/info.json
-081.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F081.tif/info.json
-082.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F082.tif/info.json
+080.txt	completed	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F080.tif/info.json
+081.txt	completed	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F081.tif/info.json
+082.txt	completed	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F082.tif/info.json
 083.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F083.tif/info.json
 084.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F084.tif/info.json
 085.txt	default	https://iiif.adeac.jp/iiif/3/0720215100%2F165_na_07%2F085.tif/info.json

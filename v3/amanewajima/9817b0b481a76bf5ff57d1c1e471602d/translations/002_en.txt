@@ -1,0 +1,26 @@
+Notification of Change of Land Category
+
+(Table)
+Town/Village: Kugusu Village
+Ōaza: Yachi
+Aza / Lot number: No. 53-5-2 and No. 53-11 (merged)
+Former land category: Rice paddy (ta)
+Current land category: Residential land (takuchi)
+Land grade or comparable land: No. 87-17, residential land
+Remarks: (none)
+
+(Three further rows left blank.)
+
+Yachi, Kugusu Village, Fugeshi District
+23rd day, 8th month, Taishō 8 (1919). Landowner: Iwasaki Kōhachi
+
+To: Yamamoto Tomojirō, Chief of Wajima Tax Office
+
+Survey Diagram
+
+Aza lot 53, Nos. 5-2 and 11, merged
+(Diagram using the triangulation method)
+[1] Base 10.; height 6.1; height 7.1
+[2] Base 4.2; height 7.1
+Product: [1] 132.; [2] 29.82; total 161.82
+Area: divided by 2 = 80.91

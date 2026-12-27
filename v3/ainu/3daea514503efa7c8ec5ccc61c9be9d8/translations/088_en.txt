@@ -1,15 +1,15 @@
-Shrine (small)　　　　　　　　Motokichise
-Dwelling house　　　　　　　　Shiromachise
-Hunting hut　　　　　　　　　Oronchise
-Palace-style building　　　　　Yakata
-Stockade-enclosed building　　Chyaoronchise
-Single-story building / shop　　Machiya
-Pressing batten (wall trim)　　Kikararifu・Ishyamani
-Middle crossbeam　　　　　　　Barukaomani
-Skylight / window opening　　　Momu・Chyatsuri
-Penetrating tie beam　　　　　Sasuma
-Hearth　center seat (formal)　　Roro・Roroishyo
-　　　　front side　　　　　　　Ushyaroro
-　　　　left side　　　　　　　　Shiishyo
-　　　　right side　　　　　　　Arukishyo
-Plank / board　　　　　　　　　Ita
+Shrine (small shrine)　　　　　　Motokichise
+Dwelling house　　　　　　　　　Shiromachise
+Hunting hut　　　　　　　　　　Oronchise
+Mansion-style building　　　　　Yakata
+Fenced enclosure (house)　　　　Chayaoronchise
+Single-story house / shop-style building　Machiya
+Pressing batten (oshibuchi)　　　Kikarari fu・Ishiyamani
+Middle crosspiece　　　　　　　Barukaomani
+Vacant house　　　　　　　　　Momu・Chatsuri
+Through-bar (nuki, a tie beam)　Sasuma
+Hearth: main seat (head seat)　Ororo・Ororoisho
+　　front　　　　　　　　　　　Ushiyororo
+　　left　　　　　　　　　　　Shiisho
+　　right　　　　　　　　　　　Arukisho
+Board / plank　　　　　　　　　Ita

@@ -1,0 +1,15 @@
+[Right-hand leaf]
+
+Item: Frontage 3 ken;
+depth 20 ken. [Seal] Half-duty laborer service (jinsoku han'yaku). Nakamura Sōemon (seal).
+
+Item: Frontage 3 ken;
+depth 20 ken. [Seal] Half-duty laborer service (jinsoku han'yaku). Same person (seal).
+
+[Left-hand leaf]
+
+Item: Frontage 3 ken 5 sun;
+depth 22 ken. [Seal] Half-duty laborer service (jinsoku han'yaku). Shirokaneya Tōzaemon (seal).
+
+Item: Frontage 3 ken 5 sun;
+depth 22 ken. [Seal] Half-duty laborer service (jinsoku han'yaku). Same person (seal).

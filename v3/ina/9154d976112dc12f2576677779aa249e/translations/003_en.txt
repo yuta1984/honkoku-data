@@ -1,0 +1,15 @@
+[Right-hand leaf]
+
+Item: Frontage 2 ken 2 shaku 5 sun;
+depth 24 ken. [Seal] Half-duty laborer service (jinsoku han'yaku). Takeharaya Miyauchi (seal).
+
+Item: Frontage 2 ken 2 shaku 5 sun;
+depth 15 ken. [Seal] Half-duty laborer service (jinsoku han'yaku). Takedaya Jinshichi (seal).
+
+[Left-hand leaf]
+
+Item: Frontage 2 ken 3 shaku 5 sun;
+depth 18 ken 3 shaku. [Seal] Half-duty laborer service (jinsoku han'yaku). Shirokaneya Tōzaemon (seal).
+
+Item: Frontage 2 ken 3 shaku 5 sun;
+depth 18 ken 3 shaku. [Seal] Half-duty laborer service (jinsoku han'yaku). Same person (seal).

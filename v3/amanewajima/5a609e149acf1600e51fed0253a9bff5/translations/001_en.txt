@@ -1,0 +1,32 @@
+Map of the Fixed-Net Fishing Ground
+Scale: 1/6000
+Surveying instrument: theodolite
+
+Location of the fishing ground
+　Within Aza Yachinai, Kugui Village, Hōsu District, Ishikawa Prefecture
+
+Positions of the reference points
+　Base point Kō: Survey marker No. 11, Aza Yachinai, Kugui Village
+　Base point Otsu: Survey marker No. 10, same village and same aza
+　Point I, from Kō: 793°30′, 440 ken
+　Point I, from Otsu: 358°15′, 577 ken
+　Point RO, from Kō: 327°30′, 793 ken
+　Point RO, from Otsu: 347°40′, 902 ken
+
+Extent of the fishing ground
+　I–RO is a straight line of 350 ken. RO–HA is 50 ken, NI–HO is 20 ken, HO–HE is 10 ken, HE–TO is 50 ken, TO–CHI is 10 ken, and CHI–RI is 20 ken. The fishing ground is the water surface enclosed by a red solid line drawn 10 ken outside the line joining these points.
+
+Key points
+　I: the end of the shore-guide net (isogaki-ami)
+　RO: the bag (shitatsubo)
+　HA: the end of the wing (sode)
+
+[Map of the fishing ground]
+(Labels in the drawing)
+・Points TO, CHI, RI, RO, NI, HA, HE, HO and I are marked.
+・Base point Kō (survey marker No. 11) and base point Otsu (survey marker No. 10), both within Aza Yachinai, Kugui Village.
+・Notes on the survey lines: "327°30′, 793 ken"; "440 ken"; "338°15′, 577 ken"; "47°00′, 300 ken"; "347°40′, 902 ken".
+
+Submitted as above.
+Showa 18 (1943), May, (day blank)
+　　　　　　　　Director Matsuda Sahei

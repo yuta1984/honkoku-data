@@ -1,0 +1,28 @@
+Notification of Change of Land Category
+
+[Table]
+Town/Village name: Kugisu Village
+Ōaza name: Yachi
+Aza / lot number: Kō-re-no 2
+Former land category: Dry field (hata)
+Current land category: Forest (sanrin)
+Land grade or comparison parcel: Otsu-ku-no 25, forest
+Remarks: (blank)
+
+(The remaining rows are blank.)
+
+Yachi, Kugisu Village, Hōsu District
+23rd day of the 8th month, Taishō 8 (1919)
+Landowner: Iwasaki Shie
+
+To: Yamamoto Tomojirō, Head of the Wajima Tax Office
+
+Survey Map
+
+Aza Kō-re-no, Lot 2
+[Diagram in the triangulation method]
+Diagonal: 25.
+Perpendicular 1: 11.
+Perpendicular 2: 11.33
+Product: 558.
+Area: 2 se 27.9 bu ("二除二七九"; the reading is uncertain).

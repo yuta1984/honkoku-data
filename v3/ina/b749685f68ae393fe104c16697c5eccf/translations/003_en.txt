@@ -1,0 +1,16 @@
+[Left leaf]
+Kami-Yamada Village
+Item: (3) Gold, 1 ryō — Someemon
+Item: (3) Gold, 2 bu — Shirōzaemon
+Item: (3) Gold, 2 bu — Kanemon
+Item: (3) Gold, 2 bu — Hachizaemon
+Item: (3) Gold, 2 bu — Chūzaemon
+Item: (3) Gold, 2 bu — Mozaemon
+Item: (3) Gold, 2 bu — Gorobei
+Item: (3) Gold, 2 bu — Saemon (Sanemon)
+Item: (2) Gold, 1 bu — Gizaemon
+Item: Gold, 2 shu — Shōbei
+Item: Gold, 1 shu — Heizaemon
+Item: (for both this occasion and the other) Gold, 1 ryō — Shōbei (Katsubei)
+Item: Gold, 2 shu — Yaichi
+Item: (3) Gold, 3 bu — Sagoemon

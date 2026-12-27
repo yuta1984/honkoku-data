@@ -8,7 +8,7 @@ filename	status	image
 007.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01834.tif/full/full/0/default.jpg
 008.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01835.tif/full/full/0/default.jpg
 009.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01836.tif/full/full/0/default.jpg
-010.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01837.tif/full/full/0/default.jpg
+010.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01837.tif/full/full/0/default.jpg
 011.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01838.tif/full/full/0/default.jpg
 012.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01839.tif/full/full/0/default.jpg
 013.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01840.tif/full/full/0/default.jpg
@@ -141,7 +141,7 @@ filename	status	image
 140.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01967.tif/full/full/0/default.jpg
 141.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01968.tif/full/full/0/default.jpg
 142.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01969.tif/full/full/0/default.jpg
-143.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01970.tif/full/full/0/default.jpg
+143.txt	initiated	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01970.tif/full/full/0/default.jpg
 144.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01971.tif/full/full/0/default.jpg
 145.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01972.tif/full/full/0/default.jpg
 146.txt	default	https://kokusho.nijl.ac.jp/api/iiif/200013150/v4/NIIP/YA6-0260/YA6-0260-01973.tif/full/full/0/default.jpg

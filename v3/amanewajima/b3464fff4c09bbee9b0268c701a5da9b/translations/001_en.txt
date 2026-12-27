@@ -1,0 +1,13 @@
+Higuchi Mountain, Plot No. 1: Survey of Standing Trees
+
+No. | Girth (trunk circumference) | Species | Height | Remarks
+No. 1 | 6 shaku 4 sun | Itaya (maple) | 2.5 ken |
+No. 2 | 5 shaku | Ditto (Itaya) | 2.5 ken |
+No. 3 | 9 shaku 5 sun | Ditto (Itaya) | 4 ken |
+No. 4 | 7 shaku 5 sun | Beech | 5 ken |
+No. 5 | 9 shaku | Horse chestnut (Tochi) | 4.5 ken |
+No. 6 | 1 jō | Beech | 4.5 ken |
+No. 7 | 9 shaku 1 sun | Ditto (Beech) | 5 ken |
+No. 8 | 6 shaku | Ditto (Beech) | 6 ken |
+No. 9 | 7 shaku 9 sun | Ditto (Beech) | 4 ken |
+No. 10 | 6 shaku 4 sun | Ditto (Beech) | 3 ken |

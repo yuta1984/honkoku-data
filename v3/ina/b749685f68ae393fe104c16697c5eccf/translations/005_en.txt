@@ -1,0 +1,12 @@
+[Left leaf]
+Item: Gold, 3 shu — (Rokubei, Banemon)
+Item: Gold, 1 shu — (Kōzaemon, Genshichi, Sōzaemon)
+Item: Gold, 2 shu — (Shichizaemon, Matazaemon)
+Item: Gold, 1 shu — (■■, Chūzaemon, Kyūbei, Mokuemon)
+Item: Gold, 2 shu — (Wasaburō, Mojū, Izumizaemon)
+Item: Gold, 2 shu — (Kumeshichi, ■emon, ■emon, Magozō)
+Item: Gold, 1 shu — (■zaemon, Magoemon, Eizō)
+Item: Gold, 1 shu — Kazōji
+Item: Gold, 1 shu — (Genzaemon, Chōtarō, Koichi, Mamebei)
+
+Item: Gold, 1 shu — (Ichizaemon)

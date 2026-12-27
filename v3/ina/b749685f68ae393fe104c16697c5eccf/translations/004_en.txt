@@ -1,0 +1,32 @@
+[Right leaf]
+(3)
+Item: Gold, 3 bu — Magosaku
+Item: Gold, 1 bu — Zōzō (Masuzō)
+(2)
+Item: Gold, 1 bu — Seizaemon
+Item: Gold, 3 shu — Hikobei
+(2)
+Item: Gold, 1 bu — Okaemon (Okazaemon)
+(2)
+Item: Gold, 1 bu — Yoshibei
+(2)
+Item: Gold, 1 bu — Matabei
+(3)
+Item: Gold, 2 bu — Hikoemon
+(2)
+Item: Gold, 2 shu — Yozaemon
+(2)
+Item: Gold, 2 shu — Mosuke
+(2)
+Item: Gold, 1 bu — Kinya
+(2)
+Item: Gold, 2 shu — Jōzō
+(2)
+Item: Gold, 2 shu — Bunzō
+(2)
+Item: Gold, 2 shu — Dōzō
+Item: Gold, 2 shu — Jirobei
+Item: Gold, 1 shu — Shirōzaemon
+  — Katsuzaemon
+
+[Continued on the next frame]

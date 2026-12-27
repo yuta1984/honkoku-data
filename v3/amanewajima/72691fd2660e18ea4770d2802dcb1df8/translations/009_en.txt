@@ -1,0 +1,48 @@
+[Folio 8, verso]
+
+Title: Survey Drawing
+
+Aza: Lot No. 79-13-2
+ [Diagram using the triangulation (sansha) method]
+ [1] Base: 16.2; Height: 1.6
+ [2] Diagonal: 16.8; Perpendicular 1: 4.7; Perpendicular 2: 10. (decimal part not written)
+ [3] Base: 14.5; Height: 5.4
+ [4] Diagonal: 15.9; Perpendicular 1: 5.7; Perpendicular 2: 5.6
+ [5] Diagonal: 16.3; Perpendicular 1: 2.9; Perpendicular 2: 4.5
+ [6] Diagonal: 14.6; Perpendicular 1: 3. (decimal part not written); Perpendicular 2: 5.7
+ Products: [1] 25.92; [2] 246.96; [3] 78.3; [4] 179.67; [5] 120.62; [6] 127.02
+ Total: 778.49
+ Area: divided by 2 = 389.245
+
+Aza: Lot No. 65-33-1
+ [Diagram using the triangulation method]
+ Diagonal: 10. (decimal part not written); Perpendicular 1: 5.; Perpendicular 2: 2.2
+ Product: 72.; Area: divided by 2 = 36.
+
+Aza: Lot No. 65-33-3
+ [Diagram using the triangulation method]
+ [1] Diagonal: 7.4; Perpendicular 1: 3.; Perpendicular 2: 3.
+ [2] Base: 6.; Height: 3.4
+ Products: [1] 44.4; [2] 20.4
+ Total: 64.8
+ Area: divided by 2 = 32.4
+
+Aza: Lot No. 65-33-2
+ [Diagram using the triangulation method]
+ Diagonal: 6.; Perpendicular 1: 2.5; Perpendicular 2: 2.5
+ Product: 30.; Area: divided by 2 = 15.
+
+[Folio 9, recto]
+
+Title: Notification of Change of Land Category
+
+| Town/village | Ōaza | Aza / lot number | Former category | Current category | Grade or comparable parcel | Remarks |
+|---|---|---|---|---|---|---|
+| Kugisu Village | Taniuchi | Kō 80-9 | Dry field (hata) | Paddy field (den) | Kō 80-8, 80-11 and 80-12 (merged) | (blank) |
+
+Taniuchi, Kugisu Village, Fugeshi District
+
+31 May, Meiji 43 (1910)
+Landowner: Mizushiri Masutarō
+
+To: The Head of Wajima Tax Office

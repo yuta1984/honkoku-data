@@ -1,0 +1,6 @@
+Type and name of fishery | Type of catch | Fishing season
+
+Egona (egonori seaweed) fishery | Egona | From 1 May to 31 August
+Nori (laver) fishery | Nori | From 1 December to 31 May of the following year
+Habanori fishery | Habanori | From 1 December to 30 April of the following year
+Tengusa (agar-weed) fishery | Tengusa | From 1 April to 30 September

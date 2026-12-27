@@ -1,0 +1,8 @@
+1. Report on the total catch of the association members over the last five years
+
+| Type of fishery \ Year | Taisho 12 (1923) | Taisho 13 (1924) | Taisho 14 (1925) | Taisho 15 (1926) | Showa 2 (1927) |
+|---|---|---|---|---|---|
+| (Catch value; unit: yen) | | | | | |
+| Exclusive fishery | 455 yen | 385 yen | 355 yen | 580 yen | 675 yen |
+| Notified fisheries other than the exclusive fishery | 165 yen | 170 yen | 125 yen | 150 yen | 185 yen |
+| Total | 620 yen | 555 yen | 480 yen | 730 yen | 860 yen |

@@ -1,0 +1,44 @@
+#1
+Distance Survey Table for the Various Proposals on Consolidating and Abolishing Kuguisu Village Schools
+
+[Column headings]
+- Ōaza/Aza name
+- Hamlet name
+- Number of households
+- Proposal A, "with the site at Aza Nishi-Ōno, Komosawa": distance to the main school and the first branch school (excluding the distance for the branch school itself)
+- Proposal B, "with the site at Aza Sōryō, Honmura": distance to the main school and the second branch school (excluding the distance for the branch school itself)
+- Proposal C, "making the main school two schools" (one school near the Fukamigawa river in Aza Yachi, the other at Aza Inafune): distance
+- School currently attended
+
+[Aza Yachi (currently attends: Yachi School)]
+Hamlet / households / Proposal A / Proposal B / Proposal C
+- Sakai – 15 households – 2 ri – 1 ri 8 chō – 32 chō
+- Nōmi (Hosomi) – 9 households – 1 ri 25 chō – 33 chō – 21 chō
+- Washigatake – 11 households – 1 ri 18 chō – 26 chō – 14 chō
+- Ōyachi – 30 households – 1 ri 10 chō – 18 chō – 7 chō
+- Ichijō – 27 households – 2 ri – 1 ri 4 chō – 24 chō
+- Uchikoshi – 13 households – 1 ri – 10 chō – 5 chō
+- Myōzen – 6 households – 1 ri – 10 chō – 7 chō
+
+[Aza Sōryō (currently attends: Nishi-Ōno School)]
+- Honmura – 45 households – 28 chō – 1 chō – 19 chō
+- Ukazuka – 12 households – 20 chō – 13 chō – 27 chō
+
+[Aza Nishi-Ōno (currently attends: Nishi-Ōno School)]
+- Taura – 15 households – 10 chō – 19 chō – 15 chō
+- (Komosawa / Yabuki) – (no household count given)
+- Nagare – 33 households – 4 chō – 6 chō – 9 chō
+- (Inchū / Innai) – (no household count given)
+- Yanagikura – 23 households – 4 chō – 27 chō – 7 chō
+
+[Aza Kutegawa (currently attends: Kutegawa School)]
+- Furugomi – 13 households – 15 chō – 1 ri 4 chō – 5 chō
+- Demura – 23 households – 18 chō – 1 ri 7 chō – 6 chō
+- Zen-yachi – 9 households – 22 chō – 1 ri 11 chō – 11 chō
+- Taira – 6 households – 33 chō – 1 ri 22 chō – 22 chō
+
+[Aza Inafune (currently attends: Kutegawa School)]
+- Inafune – approx. 40 households – 13 chō – 1 ri 2 chō – 1 chō
+
+[Aza Tsukada (currently attends: Kutegawa School)]
+- Tsukada – 12 households – 14 chō – 1 ri 6 chō – 7 chō

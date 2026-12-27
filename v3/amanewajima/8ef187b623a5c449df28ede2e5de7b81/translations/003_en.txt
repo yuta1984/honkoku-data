@@ -1,0 +1,26 @@
+One: 1 telephone line
+One: 3 telegraph lines — Hashiride Tomokichi
+　Amount: 16 sen
+
+One: 1 telegraph line
+One: 2 telephone lines — Yamahara Matsukichi
+　Amount: 12 sen
+
+One: 1 telephone line
+One: 3 telegraph lines — Iwasaki Kōhachi
+　Amount: 16 sen
+
+One: 2 telephone lines
+One: 4 telegraph lines — Ishida Sen
+　Amount: 24 sen
+
+One: 2 telephone lines
+One: 1 telegraph line — Hirata Yosaburō
+　Amount: 12 sen
+
+One: 2 telegraph lines — Fukuhira Bunsaku
+(No amount is written.)
+
+One: 2 telephone lines
+One: 3 telegraph lines — Iwasaki Tomokichi
+　Amount: 20 sen

@@ -1,0 +1,25 @@
+[Right]
+Kitsunejima Village
+Item: 56 ryō in gold — Tanaka Kasuke (seal)
+　Interest on this: 9 ryō 1 shu in gold, plus 2 monme 2.25 bu of silver.
+　Calculated for 13 months, from October of last year (the Sheep year) to October of this year, at 15 percent.
+　Principal and interest together: 65 ryō 1 shu in gold, plus 2 monme 2.25 bu of silver.
+
+Same village
+Item: 36 ryō in gold — Makita Yoshie (seal)
+　Interest on this: 5 ryō 3 bu 1 shu in gold, plus 2 monme 2.25 bu of silver.
+　Calculated for 13 months, from October of last year (the Sheep year) to October of this year, at 15 percent.
+　Principal and interest together: 41 ryō 3 bu 1 shu in gold, plus 2 monme 2.25 bu of silver.
+
+[Left]
+Shimo-shinden Village
+Item: 41 ryō in gold — Matsuzawa Shin'ichirō (seal)
+　Interest on this: 6 ryō 2 bu 2 shu in gold, plus 2 monme 2.25 bu of silver.
+　Calculated for 13 months, from October of last year (the Sheep year) to October of this year, at 15 percent.
+　Principal and interest together: 90 ryō 2 bu 2 shu in gold, plus 2 monme 2.25 bu of silver. (As written in the original.)
+
+Hikage Village
+Item: 101 ryō in gold — Ikegami Kinai (seal)
+　Interest on this: 16 ryō 1 bu 2 shu in gold, plus 2 monme 2.25 bu of silver.
+　Calculated for 13 months, from October of last year (the Sheep year) to October of this year, at 15 percent.
+　Principal and interest together: 117 ryō 1 bu 2 shu in gold, plus 2 monme 2.25 bu of silver.

@@ -1,0 +1,15 @@
+[Right-hand leaf: blank]
+
+[Left-hand leaf]
+
+Takasago-machi, north side, starting from the east
+
+Item: Street frontage: 6 ken
+Depth: 10 ken 4 shaku
+Labor-service obligation: half service (hanyaku)
+Householder: Magoshichi, of the shop "Kawachiya"
+
+Item: Street frontage: 6 ken
+Depth: 14 ken 4 shaku
+(Seal) Labor-service obligation: full service (honyaku)
+Householder: Rihei, of the shop "Myōgaya" (seal)
